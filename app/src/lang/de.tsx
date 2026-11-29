@@ -303,8 +303,15 @@ const de: Record<TKey, ReactNode> = {
   "pr.eyebrow": "Ökosystem-Projekte",
   "pr.title": "GenePad-Ökosystem-Projekte",
   "pr.lead":
-    "Rund um die Werkzeugkette der molekularen Klonierung pflegt GenePad mehrere eigenständige Projekte — von einer nachvollziehbaren Bibliothek allgemeiner Plasmid-Elemente und einer Pipeline für gewebespezifische Codon-Statistiken bis zu einem Literatur-Frage-Antwort-Assistenten für die AAV-Forschung. Jedes Projekt steht für sich und lässt sich separat nutzen, um Forschenden und Entwicklern wiederkehrende Arbeit abzunehmen.",
+    "Rund um die Workflows für molekulare Klonierung und Literaturarbeit pflegt GenePad mehrere eigenständige Projekte — vom Zotero-KI-Plugin für Literaturbibliotheken über eine nachvollziehbare Bibliothek allgemeiner Plasmid-Elemente und eine Pipeline für gewebespezifische Codon-Statistiken bis zu einem Literatur-Frage-Antwort-Assistenten für die AAV-Forschung. Jedes Projekt steht für sich und lässt sich separat nutzen, um Forschenden und Entwicklern wiederkehrende Arbeit abzunehmen.",
   "pr.specs": "Datenspezifikationen",
+  "pr.zt.head": "Zotero-KI-Plugin",
+  "pr.zt.title": "KI-Literaturassistent in Zotero",
+  "pr.zt.desc":
+    "Ein Open-Source-Plugin, das DeepSeek (dsh) in Zotero integriert: eingebettetes KI-Chat-Fenster, ein Leseassistent pro Artikel, Streaming-Übersetzung von Textauswahlen und KI-gestütztes erneutes Abrufen von Metadaten, dazu KI-geschriebene Word-Dokumente mit echten Zitatfeldern. Alle Bibliotheksänderungen laufen über Zoteros eigene Schnittstellen.",
+  "pr.zt.featsTitle": "Highlights",
+  "pr.zt.usage":
+    "Installieren Sie die .xpi in Zotero über Tools → Plugins aus einer Datei, um loszulegen; der direkte Download erfolgt über diese Seite, eine ausführliche Vorstellung finden Sie auf der Übersichtsseite.",
   "pr.cf.head": "Allgemeine Plasmid-Elemente",
   "pr.cf.title": "Sequenzbibliothek allgemeiner Elemente für die Plasmidkonstruktion",
   "pr.cf.desc":

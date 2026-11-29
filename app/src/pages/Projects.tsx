@@ -4,7 +4,7 @@ import Footer from "../sections/Footer";
 import { useLang, usePageTitle, type Lang } from "../i18n";
 import { dismissBoot } from "../boot";
 
-/* 生态项目页：GenePad 的三个独立小项目（commonfeatures / CodonAtlas / AAV 文献助手）
+/* 生态项目页：GenePad 的四个独立小项目（dsh-in-zotero / AAV 文献助手 / commonfeatures / CodonAtlas）
    叙述文案走 i18n（pr.*），规格表与分类 chips 属于结构化数据，按语言记录在本文件内。
    这批术语性短标签只录了 zh/en：镜像语言回落英文（pick），要做翻译时补对应键即可 */
 
@@ -16,6 +16,8 @@ const CF_REPO = "https://github.com/GenePad/genepad-commonfeatures/";
 const CF_FEATURES = "https://github.com/GenePad/genepad-commonfeatures/blob/main/docs/FEATURES.md";
 const CA_REPO = "https://github.com/GenePad/GenePadCodonAtlas";
 const AAV_URL = "https://aav.genepad.cn/";
+const ZT_REPO = "https://github.com/Masterchiefm/dsh-in-zotero";
+const ZT_PAGE = "/dsh-in-zotero";
 const ORG_URL = "https://github.com/GenePad";
 
 const CF_CATS: { name: L; n: number }[] = [
@@ -172,6 +174,46 @@ const AAV_FEATS: L[] = [
   { zh: "官方托管 · 持续迭代", en: "Officially hosted · continuously updated" },
 ];
 
+const ZT_SPECS: { k: L; v: L }[] = [
+  {
+    k: { zh: "定位", en: "Focus" },
+    v: {
+      zh: "DeepSeek（dsh）× Zotero 的双向接入：Zotero 内嵌 AI 会话，dsh 也能直接操作文库",
+      en: "Two-way integration of DeepSeek (dsh) with Zotero: AI chats inside Zotero, and your dsh drives the library",
+    },
+  },
+  {
+    k: { zh: "工具", en: "Tools" },
+    v: {
+      zh: "21 个 zotero_* 工具：检索、入库、读全文、批注、定位高亮、阅读器操作、Word 引文",
+      en: "21 zotero_* tools: search, add items, full text, annotations, locating, reader actions, Word citations",
+    },
+  },
+  {
+    k: { zh: "宿主", en: "Host" },
+    v: {
+      zh: "Zotero 7 及以上（在 Zotero 10 上开发实测）",
+      en: "Zotero 7 and above (developed and tested on Zotero 10)",
+    },
+  },
+  {
+    k: { zh: "许可", en: "License" },
+    v: {
+      zh: "MIT 开源",
+      en: "MIT open source",
+    },
+  },
+];
+
+const ZT_FEATS: L[] = [
+  { zh: "内嵌 AI 会话窗", en: "Embedded AI chat window" },
+  { zh: "阅读器助手 · 按文献绑定会话", en: "Reader assistant · per-article sessions" },
+  { zh: "划词流式翻译", en: "Streaming selection translation" },
+  { zh: "AI 重新获取元数据", en: "AI metadata refetch" },
+  { zh: "AI 生成带引文的 Word 文档", en: "AI-generated Word documents with live citations" },
+  { zh: "文库整理 · 列表定位", en: "Library cleanup · list locating" },
+];
+
 function SpecTable({ rows, lang }: { rows: { k: L; v: L }[]; lang: Lang }) {
   return (
     <dl className="mt-4">
@@ -208,13 +250,182 @@ export default function Projects() {
           {t("pr.lead")}
         </SectionHead>
 
-        {/* 01 · 质粒通用元件库 */}
+        {/* 01 · Zotero AI 插件 */}
         <section className="mb-16">
           <Reveal>
             <div className="mb-8 flex items-end justify-between gap-6 border-t-2 border-ink pt-6">
               <h2 className="flex items-baseline gap-4">
                 <span className="font-mono text-[12px] font-medium tracking-[0.2em] text-gfp-deep">
                   01
+                </span>
+                <span className="text-[24px] font-bold leading-none tracking-tight md:text-[30px]">
+                  {t("pr.zt.head")}
+                </span>
+              </h2>
+              <span className="hidden pb-1 font-mono text-[11px] tracking-[0.3em] uppercase text-ink/45 sm:block">
+                DSH-IN-ZOTERO
+              </span>
+            </div>
+          </Reveal>
+
+          <Reveal>
+            <article className="border border-line bg-paper">
+              <div className="border-b border-line p-6 md:p-8">
+                <span className="font-mono text-[10px] tracking-[0.22em] text-gfp-deep">
+                  DEEPSEEK DSH × ZOTERO · 21 TOOLS · MIT OPEN SOURCE
+                </span>
+                <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1.5">
+                  <h3 className="text-[22px] font-bold tracking-tight md:text-[26px]">
+                    {t("pr.zt.title")}
+                  </h3>
+                  <span className="font-mono text-[12px] text-ink/50">dsh-in-zotero</span>
+                  <span className="border border-gfp-deep/40 px-1.5 py-0.5 font-mono text-[9.5px] tracking-[0.14em] text-gfp-deep">
+                    MIT · OPEN SOURCE
+                  </span>
+                </div>
+                <p className="mt-4 max-w-3xl text-[14px] leading-7 text-ink/70">{t("pr.zt.desc")}</p>
+              </div>
+
+              <div className="grid gap-px bg-line lg:grid-cols-2">
+                <div className="bg-paper p-6 md:p-8">
+                  <p className="font-mono text-[10px] tracking-[0.26em] uppercase text-ink/45">
+                    {t("pr.specs")}
+                  </p>
+                  <SpecTable rows={ZT_SPECS} lang={lang} />
+                </div>
+                <div className="flex flex-col bg-paper p-6 md:p-8">
+                  <p className="font-mono text-[10px] tracking-[0.26em] uppercase text-ink/45">
+                    {t("pr.zt.featsTitle")}
+                  </p>
+                  <ul className="mt-4 flex flex-wrap gap-2">
+                    {ZT_FEATS.map((f) => (
+                      <li
+                        key={f.en}
+                        className="border border-line-strong bg-ink/[0.02] px-2.5 py-1 text-[12px] text-ink/70"
+                      >
+                        {pick(f, lang)}
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="mt-auto pt-6">
+                    <div className="border-l-2 border-gfp-deep bg-ink/[0.03] px-4 py-3.5">
+                      <p className="text-[12.5px] leading-6 text-ink/70">{t("pr.zt.usage")}</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-x-8 gap-y-2 border-t border-line px-6 py-4 font-mono text-[11px] tracking-[0.16em] md:px-8">
+                <a
+                  href={ZT_PAGE}
+                  className="group inline-flex items-center gap-2 text-gfp-deep hover:underline"
+                >
+                  OVERVIEW · DSH-IN-ZOTERO
+                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                </a>
+                <a
+                  href={ZT_REPO}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group inline-flex items-center gap-2 text-gfp-deep hover:underline"
+                >
+                  GITHUB REPOSITORY
+                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                </a>
+              </div>
+            </article>
+          </Reveal>
+        </section>
+
+        {/* 02 · AAV 文献助手 */}
+        <section className="mb-16">
+          <Reveal>
+            <div className="mb-8 flex items-end justify-between gap-6 border-t-2 border-ink pt-6">
+              <h2 className="flex items-baseline gap-4">
+                <span className="font-mono text-[12px] font-medium tracking-[0.2em] text-gfp-deep">
+                  02
+                </span>
+                <span className="text-[24px] font-bold leading-none tracking-tight md:text-[30px]">
+                  {t("pr.aav.head")}
+                </span>
+              </h2>
+              <span className="hidden pb-1 font-mono text-[11px] tracking-[0.3em] uppercase text-ink/45 sm:block">
+                AAV ASSISTANT
+              </span>
+            </div>
+          </Reveal>
+
+          <Reveal>
+            <article className="border border-line bg-paper">
+              <div className="border-b border-line p-6 md:p-8">
+                <span className="font-mono text-[10px] tracking-[0.22em] text-gfp-deep">
+                  LITERATURE Q&amp;A · CONVERSATIONAL · ONLINE
+                </span>
+                <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1.5">
+                  <h3 className="text-[22px] font-bold tracking-tight md:text-[26px]">
+                    {t("pr.aav.title")}
+                  </h3>
+                  <span className="font-mono text-[12px] text-ink/50">aav.genepad.cn</span>
+                  <span className="border border-line-strong px-1.5 py-0.5 font-mono text-[9.5px] tracking-[0.14em] text-ink/55">
+                    ONLINE SERVICE
+                  </span>
+                </div>
+                <p className="mt-4 max-w-3xl text-[14px] leading-7 text-ink/70">
+                  {t("pr.aav.desc")}
+                </p>
+              </div>
+
+              <div className="grid gap-px bg-line lg:grid-cols-2">
+                <div className="bg-paper p-6 md:p-8">
+                  <p className="font-mono text-[10px] tracking-[0.26em] uppercase text-ink/45">
+                    {t("pr.specs")}
+                  </p>
+                  <SpecTable rows={AAV_SPECS} lang={lang} />
+                </div>
+                <div className="flex flex-col bg-paper p-6 md:p-8">
+                  <p className="font-mono text-[10px] tracking-[0.26em] uppercase text-ink/45">
+                    {t("pr.aav.featsTitle")}
+                  </p>
+                  <ul className="mt-4 flex flex-wrap gap-2">
+                    {AAV_FEATS.map((f) => (
+                      <li
+                        key={f.en}
+                        className="border border-line-strong bg-ink/[0.02] px-2.5 py-1 text-[12px] text-ink/70"
+                      >
+                        {pick(f, lang)}
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="mt-auto pt-6">
+                    <div className="border-l-2 border-gfp-deep bg-ink/[0.03] px-4 py-3.5">
+                      <p className="text-[12.5px] leading-6 text-ink/70">{t("pr.aav.usage")}</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-x-8 gap-y-2 border-t border-line px-6 py-4 font-mono text-[11px] tracking-[0.16em] md:px-8">
+                <a
+                  href={AAV_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group inline-flex items-center gap-2 text-gfp-deep hover:underline"
+                >
+                  OPEN TOOL · AAV.GENEPAD.CN
+                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                </a>
+              </div>
+            </article>
+          </Reveal>
+        </section>
+
+        {/* 03 · 质粒通用元件库 */}
+        <section className="mb-16">
+          <Reveal>
+            <div className="mb-8 flex items-end justify-between gap-6 border-t-2 border-ink pt-6">
+              <h2 className="flex items-baseline gap-4">
+                <span className="font-mono text-[12px] font-medium tracking-[0.2em] text-gfp-deep">
+                  03
                 </span>
                 <span className="text-[24px] font-bold leading-none tracking-tight md:text-[30px]">
                   {t("pr.cf.head")}
@@ -298,13 +509,13 @@ export default function Projects() {
           </Reveal>
         </section>
 
-        {/* 02 · 组织特异性密码子图谱 */}
+        {/* 04 · 组织特异性密码子图谱 */}
         <section className="mb-16">
           <Reveal>
             <div className="mb-8 flex items-end justify-between gap-6 border-t-2 border-ink pt-6">
               <h2 className="flex items-baseline gap-4">
                 <span className="font-mono text-[12px] font-medium tracking-[0.2em] text-gfp-deep">
-                  02
+                  04
                 </span>
                 <span className="text-[24px] font-bold leading-none tracking-tight md:text-[30px]">
                   {t("pr.ca.head")}
@@ -371,88 +582,6 @@ export default function Projects() {
                   className="group inline-flex items-center gap-2 text-gfp-deep hover:underline"
                 >
                   GITHUB REPOSITORY
-                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
-                </a>
-              </div>
-            </article>
-          </Reveal>
-        </section>
-
-        {/* 03 · AAV 文献助手 */}
-        <section className="mb-16">
-          <Reveal>
-            <div className="mb-8 flex items-end justify-between gap-6 border-t-2 border-ink pt-6">
-              <h2 className="flex items-baseline gap-4">
-                <span className="font-mono text-[12px] font-medium tracking-[0.2em] text-gfp-deep">
-                  03
-                </span>
-                <span className="text-[24px] font-bold leading-none tracking-tight md:text-[30px]">
-                  {t("pr.aav.head")}
-                </span>
-              </h2>
-              <span className="hidden pb-1 font-mono text-[11px] tracking-[0.3em] uppercase text-ink/45 sm:block">
-                AAV ASSISTANT
-              </span>
-            </div>
-          </Reveal>
-
-          <Reveal>
-            <article className="border border-line bg-paper">
-              <div className="border-b border-line p-6 md:p-8">
-                <span className="font-mono text-[10px] tracking-[0.22em] text-gfp-deep">
-                  LITERATURE Q&amp;A · CONVERSATIONAL · ONLINE
-                </span>
-                <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1.5">
-                  <h3 className="text-[22px] font-bold tracking-tight md:text-[26px]">
-                    {t("pr.aav.title")}
-                  </h3>
-                  <span className="font-mono text-[12px] text-ink/50">aav.genepad.cn</span>
-                  <span className="border border-line-strong px-1.5 py-0.5 font-mono text-[9.5px] tracking-[0.14em] text-ink/55">
-                    ONLINE SERVICE
-                  </span>
-                </div>
-                <p className="mt-4 max-w-3xl text-[14px] leading-7 text-ink/70">
-                  {t("pr.aav.desc")}
-                </p>
-              </div>
-
-              <div className="grid gap-px bg-line lg:grid-cols-2">
-                <div className="bg-paper p-6 md:p-8">
-                  <p className="font-mono text-[10px] tracking-[0.26em] uppercase text-ink/45">
-                    {t("pr.specs")}
-                  </p>
-                  <SpecTable rows={AAV_SPECS} lang={lang} />
-                </div>
-                <div className="flex flex-col bg-paper p-6 md:p-8">
-                  <p className="font-mono text-[10px] tracking-[0.26em] uppercase text-ink/45">
-                    {t("pr.aav.featsTitle")}
-                  </p>
-                  <ul className="mt-4 flex flex-wrap gap-2">
-                    {AAV_FEATS.map((f) => (
-                      <li
-                        key={f.en}
-                        className="border border-line-strong bg-ink/[0.02] px-2.5 py-1 text-[12px] text-ink/70"
-                      >
-                        {pick(f, lang)}
-                      </li>
-                    ))}
-                  </ul>
-                  <div className="mt-auto pt-6">
-                    <div className="border-l-2 border-gfp-deep bg-ink/[0.03] px-4 py-3.5">
-                      <p className="text-[12.5px] leading-6 text-ink/70">{t("pr.aav.usage")}</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="flex flex-wrap items-center gap-x-8 gap-y-2 border-t border-line px-6 py-4 font-mono text-[11px] tracking-[0.16em] md:px-8">
-                <a
-                  href={AAV_URL}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="group inline-flex items-center gap-2 text-gfp-deep hover:underline"
-                >
-                  OPEN TOOL · AAV.GENEPAD.CN
                   <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                 </a>
               </div>

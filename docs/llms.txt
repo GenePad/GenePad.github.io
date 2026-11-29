@@ -14,7 +14,8 @@
 - [NGS 数据查看](https://genepad.cn/ngs): FASTQ 测序数据本地查看：双端自动配对拼接、Phred 质量着色、氨基酸检索、锚点裁切、文库丰度报告
 - [使用教程](https://genepad.cn/tutorial): 教程中心，下列各篇教程的入口
 - [开发者技术文档](https://genepad.cn/tech-support): 开发者文档入口：.gen、.gjson 文件定义、Rust 读取示例与 .dna 转换方案
-- [生态项目](https://genepad.cn/projects): 配套资源：质粒元件库与密码子图谱
+- [生态项目](https://genepad.cn/projects): 配套资源：Zotero AI 插件、质粒元件库、密码子图谱与 AAV 文献助手
+- [dsh-in-zotero · Zotero AI 插件](https://genepad.cn/dsh-in-zotero): 将 DeepSeek（dsh）接入 Zotero 的开源插件：内嵌 AI 会话窗、阅读器助手、划词流式翻译、AI 重新获取元数据、AI 生成带引文的 Word 文档；底部含 xpi 直链下载
 - [留言与反馈](https://genepad.cn/feedback): 公开用户留言墙（提交需 Turnstile 人机验证）
 - [更新日志](https://genepad.cn/changelog): 全版本更新记录
 
@@ -37,6 +38,7 @@
 ## 下载与安装 Downloads
 
 - 安装包直链目录：https://genepad.cn/release/ （Windows zip/exe、macOS dmg/app.tar.gz、Linux deb、Android apk；界面语言包在 /release/langpacks/）
+- Zotero AI 插件 dsh-in-zotero：https://genepad.cn/release/dsh-in-zotero.xpi （xpi 直链，介绍页 /dsh-in-zotero）
 - Linux / macOS 一键安装：`curl -fsSL https://genepad.cn/release/install.sh | bash`
 - macOS Homebrew：`brew install genepad/tap/genepad`
 - npm（全平台）：`npm i -g @genepad/app` —— https://www.npmjs.com/package/@genepad/app

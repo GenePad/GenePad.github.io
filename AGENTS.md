@@ -44,10 +44,16 @@ docs/                        # SERVED ROOT — do not hand-edit index.html / tec
   styles.css                 # Hand-maintained: styles for the legacy tech-*.html / changelog pages
   changelog.html             # Hand-maintained changelog page
   tech-gen-format.html etc.  # Hand-maintained developer doc pages (legacy style)
+  dsh-in-zotero.html         # Hand-maintained overview page for the dsh-in-zotero Zotero AI plugin
+                             #   (incubated ecosystem project #01 on projects; screenshots in
+                             #   screenshot/dsh-plugin/, xpi download at release/dsh-in-zotero.xpi —
+                             #   version-agnostic filename, overwrite on each plugin release)
   update.json                # App update metadata consumed by Gene Editor
   release/                   # Installer downloads (windows/linux/android/mac) + langpacks/ (official
                              #   UI language packs de/fr/ja/ko/ru .json, linked from tutorial-langpack)
-  screenshot/                # Original PNG screenshots (source material for app/public/shots/)
+                             #   + dsh-in-zotero.xpi (Zotero plugin, see dsh-in-zotero.html)
+  screenshot/                # Original PNG screenshots (source material for app/public/shots/;
+                             #   dsh-plugin/ subdir belongs to the dsh-in-zotero overview page)
 wrangler.jsonc               # Cloudflare Pages configuration (serves docs/)
 ```
 
@@ -56,7 +62,8 @@ wrangler.jsonc               # Cloudflare Pages configuration (serves docs/)
 `docs/sitemap.xml` is hand-maintained (no build step) and referenced by
 `docs/robots.txt`. It must cover **every** public HTML page in `docs/` — both
 build output (`index` / `tech-support` / `projects` / `library` / `ngs` /
-`feedback` / `stats`) and hand-maintained pages (`changelog`, `tech-*.html`).
+`feedback` / `stats`) and hand-maintained pages (`changelog`, `tech-*.html`,
+`dsh-in-zotero`).
 **Whenever a
 page is added, removed, renamed, or its content changes, update the sitemap in
 the same change**: add/remove its `<url>` block and refresh `<lastmod`

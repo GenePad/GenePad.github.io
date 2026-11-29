@@ -312,8 +312,15 @@ const fr: Record<TKey, ReactNode> = {
   "pr.eyebrow": "Projets de l’écosystème",
   "pr.title": "Projets de l’écosystème GenePad",
   "pr.lead":
-    "Autour de la chaîne d’outils de clonage moléculaire, GenePad maintient plusieurs projets indépendants — d’une bibliothèque d’éléments plasmidiques communs traçables et d’un pipeline de statistiques d’usage des codons spécifique aux tissus à un assistant de questions-réponses sur la littérature pour la recherche AAV. Chaque projet se suffit à lui-même et peut être utilisé séparément, dans le but d’alléger le travail répétitif des chercheurs et des développeurs.",
+    "Autour des flux de travail de clonage moléculaire et de gestion documentaire, GenePad maintient plusieurs projets indépendants — du plugin IA Zotero pour les bibliothèques de littérature, d’une bibliothèque d’éléments plasmidiques communs traçables et d’un pipeline de statistiques d’usage des codons spécifique aux tissus à un assistant de questions-réponses sur la littérature pour la recherche AAV. Chaque projet se suffit à lui-même et peut être utilisé séparément, dans le but d’alléger le travail répétitif des chercheurs et des développeurs.",
   "pr.specs": "Spécifications",
+  "pr.zt.head": "Plugin IA pour Zotero",
+  "pr.zt.title": "Assistant de littérature IA dans Zotero",
+  "pr.zt.desc":
+    "Un plugin open source qui intègre DeepSeek (dsh) dans Zotero : fenêtre de chat IA intégrée, assistant de lecture lié à chaque article, traduction en continu de la sélection et récupération des métadonnées par IA, ainsi que la rédaction par l’IA de documents Word avec de vrais champs de citation. Toutes les modifications de la bibliothèque passent par les API propres de Zotero.",
+  "pr.zt.featsTitle": "Points forts",
+  "pr.zt.usage":
+    "Installez le .xpi depuis un fichier via Zotero → Tools → Plugins pour commencer ; le téléchargement direct se fait depuis ce site et la présentation complète se trouve sur la page dédiée.",
   "pr.cf.head": "Éléments plasmidiques communs",
   "pr.cf.title": "Bibliothèque de séquences d’éléments communs pour la construction plasmidique",
   "pr.cf.desc":

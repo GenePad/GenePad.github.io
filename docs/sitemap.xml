@@ -77,7 +77,13 @@
     </url>
     <url>
         <loc>https://genepad.cn/projects</loc>
-        <lastmod>2026-11-12</lastmod>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://genepad.cn/dsh-in-zotero</loc>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>

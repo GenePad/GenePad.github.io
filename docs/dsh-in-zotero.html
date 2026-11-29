@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#f4f7fb" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#0b111d" media="(prefers-color-scheme: dark)" />
+        <meta
+            name="description"
+            content="dsh-in-zotero：将 DeepSeek（dsh）接入 Zotero 的开源插件——内嵌 AI 会话窗、按文献绑定的阅读助手、划词流式翻译、AI 重新获取元数据，以及基于实时引文域的 AI Word 文档生成。MIT 开源，本站提供 xpi 直链下载。"
+        />
+        <title>dsh-in-zotero · Zotero AI 文献助手 - GenePad</title>
+        <meta name="robots" content="index, follow" />
+        <link rel="canonical" href="https://genepad.cn/dsh-in-zotero" />
+        <!-- Open Graph / Twitter 卡片 -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="GenePad" />
+        <meta property="og:locale" content="zh_CN" />
+        <meta property="og:title" content="dsh-in-zotero · Zotero AI 文献助手 - GenePad" />
+        <meta property="og:description" content="将 DeepSeek（dsh）接入 Zotero 的开源插件：内嵌 AI 会话窗、阅读器助手、划词流式翻译、AI 重新获取元数据与基于实时引文域的 AI Word 文档生成。MIT 开源，本站提供 xpi 直链下载。" />
+        <meta property="og:url" content="https://genepad.cn/dsh-in-zotero" />
+        <meta property="og:image" content="https://genepad.cn/og.png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="dsh-in-zotero · Zotero AI 文献助手 - GenePad" />
+        <meta name="twitter:description" content="将 DeepSeek（dsh）接入 Zotero 的开源插件：内嵌 AI 会话窗、阅读器助手、划词流式翻译、AI 重新获取元数据与基于实时引文域的 AI Word 文档生成。MIT 开源，本站提供 xpi 直链下载。" />
+        <meta name="twitter:image" content="https://genepad.cn/og.png" />
+        <link rel="icon" href="icon.ico" sizes="any" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="brand" href="/" aria-label="GenePad 首页">
+                <span class="brand-mark"><img src="icon.png" alt="" /></span>
+                <span>
+                    <strong>基因工坊</strong>
+                    <small>GenePad</small>
+                </span>
+            </a>
+            <nav class="nav" aria-label="主导航">
+                <a href="/projects">生态项目</a>
+                <a href="/#features">功能</a>
+                <a href="/" class="nav-download">下载</a>
+            </nav>
+        </header>
+
+        <main id="top">
+         <div class="doc-layout">
+            <aside class="doc-toc" id="doc-toc">
+                <button class="doc-toc-toggle" type="button">目录</button>
+                <a class="doc-toc-home" href="/projects">← 生态项目</a>
+                <p class="doc-toc-group">Zotero 中的 AI 功能</p>
+                <a class="current" href="#overview">功能概览</a>
+                <a href="#chat">AI 会话窗</a>
+                <a href="#reader">阅读器助手</a>
+                <a href="#translate">划词翻译</a>
+                <a href="#refetch">元数据重取</a>
+                <a href="#library">文库整理</a>
+                <p class="doc-toc-group">Word 文档</p>
+                <a href="#word">AI 生成带引文的 Word</a>
+                <p class="doc-toc-group">接入与安装</p>
+                <a href="#dsh">标准 dsh 连接</a>
+                <a href="#download">下载与安装</a>
+            </aside>
+            <div class="doc-content doc-prose">
+                <nav class="doc-breadcrumb"><a href="/projects">生态项目</a> › dsh-in-zotero</nav>
+                <div class="doc-head">
+                    <h1>dsh-in-zotero</h1>
+                    <p class="lead">
+                        将 <strong>DeepSeek Harness（dsh）</strong>接入
+                        <strong>Zotero</strong> 的开源插件：在 Zotero 内直接使用 dsh 原生会话界面，
+                        提供按文献绑定的阅读助手、划词流式翻译与「AI 重新获取元数据」；
+                        同时支持反向接入——自有 dsh 桌面版 / dsh web 可直接操作 Zotero 文库，
+                        并支持 AI 生成基于<strong>实时引文域</strong>的 Word 文档。
+                    </p>
+                    <div class="doc-tags">
+                        <span class="doc-tag">Zotero 7+（Zotero 10 实测）</span>
+                        <span class="doc-tag">MIT 开源</span>
+                        <span class="doc-tag">21 个 zotero_* 工具</span>
+                        <span class="doc-tag">中文界面</span>
+                    </div>
+                </div>
+
+                <section class="doc-section" id="overview">
+                    <div class="section-heading">
+                        <p class="eyebrow">Overview</p>
+                        <h2>功能概览：在 Zotero 中接入 AI 文献助手</h2>
+                    </div>
+                    <p>
+                        <code>dsh-in-zotero</code> 是 GenePad 孵化的生态项目，用于连接文献管理工具
+                        <strong>Zotero</strong> 与 AI 助手 <strong>DeepSeek Harness（dsh）</strong>。
+                        安装后，Zotero 工具栏将新增 DSH 唤醒按钮，唤出 dsh 原生会话界面；
+                        该 AI 具备 <strong>21 个 <code>zotero_*</code> 工具</strong>，
+                        覆盖检索、全文读取、字段与作者修改、分类整理、笔记撰写、
+                        阅读器检索/定位/标注，以及带引文 Word 文档的生成等操作。
+                    </p>
+                    <ul>
+                        <li><strong>双向接入</strong>：Zotero 端插件内置会话窗；将「标准 dsh 连接」安装至日常使用的 dsh（桌面版热加载即时生效）后，自有 dsh 会话亦可直接操作文库。</li>
+                        <li><strong>上下文感知</strong>：助手可感知当前阅读的文献与所在分类，提问基于当前上下文作答。</li>
+                        <li><strong>数据安全</strong>：所有文库写入均通过 Zotero 官方接口完成，<strong>不直接读写 <code>zotero.sqlite</code></strong>。</li>
+                        <li><strong>自动更新</strong>：每周检查 GitHub Release 并自动升级（境内自动切换 CDN 镜像），可在设置中关闭。</li>
+                    </ul>
+                    <p class="doc-note">
+                        本页截图均取自实际运行环境（演示文献：Zetsche et al., <i>Cell</i> 2015——
+                        Cpf1/Cas12a 里程碑论文，包含真实模型调用与真实写回）。
+                    </p>
+                </section>
+
+                <section class="doc-section" id="chat">
+                    <div class="section-heading">
+                        <p class="eyebrow">AI Chat Window</p>
+                        <h2>AI 会话窗：内嵌的 dsh 对话界面</h2>
+                    </div>
+                    <p>
+                        文献列表工具栏最右侧的 DSH 按钮可唤出<strong>悬浮窗</strong>形态的 dsh 原生对话界面：
+                        支持拖动、缩放与收起；窗口较窄时 dsh 会话列表自动折叠，仅显示对话区。
+                        dsh 仅在首次唤起时整页加载一次，此后 sidecar 与页面保持常驻——
+                        <strong>再次打开无需等待加载</strong>；亦可切换为完整 Zotero 标签页形态。
+                    </p>
+                    <p>
+                        从文献列表打开时默认新建 dsh 会话；会话标题在首轮对话后自动生成，
+                        空置占位会话自动归档，避免会话列表冗余。
+                    </p>
+                    <img
+                        src="screenshot/dsh-plugin/floating-panel.png"
+                        alt="Zotero 文献列表工具栏唤起的 DSH 悬浮对话窗"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                </section>
+
+                <section class="doc-section" id="reader">
+                    <div class="section-heading">
+                        <p class="eyebrow">Reader Assistant</p>
+                        <h2>阅读器助手：按文献绑定的专属会话</h2>
+                    </div>
+                    <p>
+                        PDF 阅读页工具栏（「外观」按钮左侧）同样提供唤醒按钮——同一会话界面，
+                        但<strong>按文献绑定会话</strong>：再次打开回到该文献已绑定的会话。
+                        会话可获取当前文献的题名、作者、DOI、摘要与分类位置，
+                        提问直接基于当前文献的上下文。
+                    </p>
+                    <p>
+                        配合阅读器划词弹窗的「问AI」按钮，可将所选原文填入输入框
+                        （不自动发送，由用户补全问题），由 AI 解读该段落及其在全文中的位置。
+                        AI 亦可在打开的阅读器中直接完成<strong>定位、高亮与批注</strong>：
+                        例如询问某论述的出处页码，可由其检索原文并跳转定位。
+                    </p>
+                    <img
+                        src="screenshot/dsh-plugin/reader-assistant.png"
+                        alt="PDF 阅读页的阅读器助手（按文献绑定会话，含「问AI」自动填入）"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                </section>
+
+                <section class="doc-section" id="translate">
+                    <div class="section-heading">
+                        <p class="eyebrow">Selection Translation</p>
+                        <h2>划词翻译：选中即译，译文可存为批注</h2>
+                    </div>
+                    <p>
+                        在 PDF 中划选文字后，弹窗即出现「译」按钮，点击开始<strong>流式翻译</strong>；
+                        启用「自动」开关后，划选即时翻译。支持<strong>深度思考模式</strong>：
+                        思考内容实时流式显示，结束后自动折叠为一行，可随时展开回看。
+                    </p>
+                    <p>
+                        翻译完成后点击「添加到评论」，插件自动在 PDF 上为所选文字添加<strong>下划线批注</strong>，
+                        并将译文写入批注评论；后续点击批注即可查看原文与译文对照。
+                    </p>
+                    <img
+                        src="screenshot/dsh-plugin/translate-popup.png"
+                        alt="划选即译（自动翻译完成，译文渲染在弹窗内）"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <img
+                        src="screenshot/dsh-plugin/annotation.png"
+                        alt="一键添加到评论：下划线批注与译文"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <p class="doc-note">
+                        翻译模型默认跟随 dsh 当前选择，亦可在 Zotero 设置 → dsh-in-zotero
+                        中从 dsh 已注册的模型中指定。「自动」开关仅在 dsh 就绪时生效，
+                        不会自动启动后台进程。
+                    </p>
+                </section>
+
+                <section class="doc-section" id="refetch">
+                    <div class="section-heading">
+                        <p class="eyebrow">Metadata Refetch</p>
+                        <h2>AI 重新获取元数据：自动识别与写回</h2>
+                    </div>
+                    <p>
+                        文献列表右键菜单「AI 重新获取元数据（DSH）」为<strong>每条文献创建独立的新会话</strong>
+                        （任务历史互不干扰），任务消息内置分步操作手册：
+                        读取附件首页 → 提取 DOI / arXiv 标识符 → 联网解析（Crossref / doi.org /
+                        OpenAlex / arXiv / PubMed）→ 标题比对打分 → 核对后写回全部字段
+                        （标题、作者、期刊、卷期页、DOI、摘要、短标题，含条目类型更正），
+                        并按固定格式汇报改动清单。
+                    </p>
+                    <p>
+                        该功能同样适用于未识别的独立 PDF 附件：识别后<strong>新建正式条目并挂接原附件</strong>，
+                        行为与 Zotero 原生拖入识别一致，不产生重复附件。
+                    </p>
+                    <img
+                        src="screenshot/dsh-plugin/refetch-chat.png"
+                        alt="右键菜单：AI 重新获取元数据（DSH）"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <img
+                        src="screenshot/dsh-plugin/refetch-result.png"
+                        alt="元数据写回后的条目：标题、作者、期刊、卷期页、DOI、摘要完整补齐"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                </section>
+
+                <section class="doc-section" id="library">
+                    <div class="section-heading">
+                        <p class="eyebrow">Library Cleanup</p>
+                        <h2>文库整理与位置感知</h2>
+                    </div>
+                    <p>
+                        任意 dsh 会话均可使用这 21 个工具完成文库维护操作：
+                        检索与批量字段修改、条目类型变更、分类整理、新建分类、添加附件、
+                        笔记撰写、回收站治理、联网元数据检索、阅读器检索/定位/标注等。
+                    </p>
+                    <ul>
+                        <li>助手可感知当前所在分类（含父子层级完整路径）：与当前分类相关的任务默认以其为目标；「入库/添加文献」未指明分类时默认归入当前分类。</li>
+                        <li>新建条目后自动在文献列表中<strong>定位并高亮</strong>，便于用户确认——条目与 DOI/链接即完整交付物。</li>
+                        <li>默认不下载 PDF 附件；仅在用户明确要求时尝试开放获取（OA）下载。</li>
+                        <li>当需求超出插件现有能力时，助手会询问是否为插件现场开发新功能。</li>
+                    </ul>
+                </section>
+
+                <section class="doc-section" id="word">
+                    <div class="section-heading">
+                        <p class="eyebrow">AI-written Word Documents</p>
+                        <h2>AI 生成带引文的 Word 文档：基于实时引文域</h2>
+                    </div>
+                    <p>
+                        dsh 对话新增 <code>zotero_word_read / zotero_word_write / zotero_word_edit /
+                        zotero_word_styles</code> 四个工具。AI 生成综述、读书报告、论文初稿等
+                        Word 文档（.docx）时，凡引用文库文献之处均<strong>以 Zotero 实时引文域写入</strong>
+                        （与 Zotero for Word 插件产出的域代码同构），文末以「参考文献列表」书目域
+                        汇总全部被引条目。
+                    </p>
+                    <ul>
+                        <li>文档在 Word 中打开后，可继续使用 Zotero 选项卡<strong>刷新引文、切换引文样式</strong>，并非静态文本</li>
+                        <li>引文条目必须<strong>真实存在于文库</strong>，避免虚构参考文献</li>
+                        <li>既有 Zotero 文档亦可由 AI 追加内容、修改段落、刷新引文（按文库最新数据重排）；写入过程字节保真，仅重建被修改的段落</li>
+                        <li>生成前应先确认引文样式：默认 APA 为作者-年份制，中文论文多用 GB/T 7714 等数字制——AI 会先经 <code>zotero_word_styles</code> 列出已安装样式</li>
+                    </ul>
+                    <p>
+                        使用方式为自然语言指令，例如「将『XX 分类』中的文献整理成一篇带引文的综述，
+                        保存为 docx」「为这份文档补写一节相关工作」（需提供文件路径）。
+                        脚注/尾注类引文样式暂不支持，工具将提示改用正文内引文样式。
+                    </p>
+                </section>
+
+                <section class="doc-section" id="dsh">
+                    <div class="section-heading">
+                        <p class="eyebrow">Standard dsh Connection</p>
+                        <h2>标准 dsh 连接：在自有 dsh 中操作 Zotero 文库</h2>
+                    </div>
+                    <p>
+                        除内嵌窗口外，亦可将 dsh 端连接件（npm 包 <code>dsh-in-zotero</code>）
+                        安装至日常使用的 <strong>dsh 桌面版</strong>或 <strong>dsh web</strong>：
+                        自有 dsh 会话将自动连接正在运行的 Zotero（自动发现桥接令牌与端口并完成握手，
+                        无需手动配置）；Zotero 端插件缺失时，连接件按内置手册自动补装。
+                        全部 zotero_* 工具与内嵌会话完全一致。
+                    </p>
+                    <p>
+                        安装入口：Zotero → 设置 → dsh-in-zotero → 「标准 dsh 连接」选择目标
+                        （默认 dsh 桌面版，可切换 dsh web）后点「安装」——桌面版
+                        <strong>热加载即时生效</strong>，并随本插件升级自动同步。
+                        亦可在 dsh 插件管理器中直接安装 npm 包，两种方式完全等价。
+                    </p>
+                </section>
+
+                <section class="doc-section" id="download">
+                    <div class="section-heading">
+                        <p class="eyebrow">Download &amp; Install</p>
+                        <h2>下载与安装</h2>
+                    </div>
+                    <p>
+                        Zotero 端插件为单个 <code>.xpi</code> 文件，安装至 Zotero 后即可使用：
+                    </p>
+                    <table class="doc-table">
+                        <thead>
+                            <tr><th>下载源</th><th>链接</th><th>说明</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>本站直链</strong></td>
+                                <td><a href="/release/dsh-in-zotero.xpi" download style="color:var(--blue);font-weight:700">release/dsh-in-zotero.xpi</a></td>
+                                <td>最新版 .xpi（约 257 KB），境内访问速度较优</td>
+                            </tr>
+                            <tr>
+                                <td><strong>GitHub Releases</strong></td>
+                                <td><a href="https://github.com/Masterchiefm/dsh-in-zotero/releases/latest" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">Masterchiefm/dsh-in-zotero</a></td>
+                                <td>版本化 <code>dsh-in-zotero-x.y.z.xpi</code> 与源码；GitHub 直连受限时可经加速镜像前缀下载</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Zotero 中文社区插件商店</strong></td>
+                                <td><a href="https://zotero-chinese.com/plugins/" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">zotero-chinese.com/plugins</a></td>
+                                <td>已收录，检索「dsh-in-zotero」</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p><strong>安装步骤</strong>：</p>
+                    <ul>
+                        <li>下载 <code>.xpi</code>（任选上述来源）</li>
+                        <li>打开 Zotero → 工具 → 插件 → 右上角齿轮 → <strong>Install Plugin From File…</strong> → 选择下载的 <code>.xpi</code></li>
+                        <li>重启 Zotero，工具栏出现 DSH 唤醒按钮</li>
+                    </ul>
+                    <p class="doc-note">
+                        请勿仅将 xpi 复制到 <code>&lt;profile&gt;/extensions/</code> 目录——
+                        Zotero 10 不再扫描该目录，仅复制文件不会生成 <code>extensions.json</code>
+                        记录，插件不会加载。插件的命令行安装器与 dsh 端自动补装均已正确写入该记录。
+                    </p>
+                    <p><strong>运行要求</strong>：</p>
+                    <ul>
+                        <li>Zotero 7 及以上（在 Zotero 10 上开发测试）；Zotero 本地 HTTP 服务器保持开启（默认开启，被关闭时插件将弹窗引导一键启用）</li>
+                        <li>dsh 来源三选一（设置内自动检测）：dsh 桌面版（推荐）/ 内置 npm 运行时（需 Node.js ≥ 24.9，首次使用自动安装）/ 连接已在运行的 dsh 实例</li>
+                        <li>已在 dsh 中配置模型——否则翻译与 AI 功能不可用（会话窗口本身可用）；仅使用「标准 dsh 连接」时无需配置任何 dsh 来源</li>
+                    </ul>
+                    <p>
+                        更新：插件每周自动检查 GitHub Release 并自动下载安装（可在设置中关闭）；
+                        手动更新时以新 <code>.xpi</code> 重复安装步骤即可，设置保留。
+                        本页直链与 GitHub Releases 同步更新；dsh 端连接件（npm 包）随 dsh 升级。
+                    </p>
+                    <p style="margin-top:28px">
+                        <a
+                            href="/release/dsh-in-zotero.xpi"
+                            download
+                            style="display:inline-block;padding:14px 28px;border-radius:12px;background:var(--grad-accent);color:#fff;font-weight:700;font-size:15px"
+                        >下载 dsh-in-zotero.xpi（最新版）</a>
+                        <a
+                            href="https://github.com/Masterchiefm/dsh-in-zotero"
+                            target="_blank"
+                            rel="noopener"
+                            style="display:inline-block;margin-left:12px;padding:14px 28px;border-radius:12px;border:1px solid var(--line);background:var(--panel);font-weight:700;font-size:15px;color:var(--nav-ink)"
+                        >GitHub 仓库（MIT）</a>
+                    </p>
+                </section>
+            </div>
+         </div>
+        </main>
+
+        <footer class="site-footer">
+            <span>© 2026 基因工坊</span>
+            <div class="footer-links">
+                <a href="/projects">生态项目</a>
+                <a href="https://github.com/Masterchiefm/dsh-in-zotero" target="_blank" rel="noopener">插件 GitHub</a>
+                <a href="/">返回首页</a>
+            </div>
+        </footer>
+
+        <script>
+            var tocToggle = document.querySelector(".doc-toc-toggle");
+            var docToc = document.querySelector(".doc-toc");
+            if (tocToggle && docToc) tocToggle.addEventListener("click", function() {
+                docToc.classList.toggle("open");
+            });
+            document.querySelectorAll(".doc-toc a").forEach(function(link) {
+                link.addEventListener("click", function() { docToc.classList.remove("open"); });
+            });
+        </script>
+    </body>
+</html>

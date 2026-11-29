@@ -314,8 +314,15 @@ const zhDict = {
     "pr.eyebrow": "Ecosystem Projects · 生态项目",
     "pr.title": "GenePad 生态项目",
     "pr.lead":
-      "围绕分子克隆工具链，GenePad 维护若干独立项目：从可溯源的质粒通用元件库、组织特异性密码子统计管线，到面向 AAV 研究的文献问答助手。各项目与主程序相互独立，可单独取用，旨在为科研工作者与开发者减少重复性工作。",
+      "围绕分子克隆与文献工作流，GenePad 维护若干独立项目：从面向文献库的 Zotero AI 插件、可溯源的质粒通用元件库、组织特异性密码子统计管线，到面向 AAV 研究的文献问答助手。各项目与主程序相互独立，可单独取用，旨在为科研工作者与开发者减少重复性工作。",
     "pr.specs": "数据规格",
+    "pr.zt.head": "Zotero AI 插件",
+    "pr.zt.title": "Zotero 里的 AI 文献助手",
+    "pr.zt.desc":
+      "将 DeepSeek（dsh）接入 Zotero 的开源插件：提供内嵌 AI 会话窗、按文献绑定的阅读助手、划词流式翻译与 AI 重新获取元数据，并支持 AI 生成基于实时引文域的 Word 文档。所有文库写入均经 Zotero 官方接口完成。",
+    "pr.zt.featsTitle": "功能亮点",
+    "pr.zt.usage":
+      "经 Zotero → 工具 → 插件从文件安装 .xpi 即可使用；本站提供直链下载，完整功能介绍参见专门页面。",
     "pr.cf.head": "质粒通用元件库",
     "pr.cf.title": "质粒构建通用元件序列库",
     "pr.cf.desc":
@@ -1119,8 +1126,15 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "pr.eyebrow": "Ecosystem Projects",
     "pr.title": "GenePad Ecosystem Projects",
     "pr.lead":
-      "Around the molecular cloning toolchain, GenePad maintains a number of independent projects — from a traceable plasmid common-features library and a tissue-specific codon usage pipeline to a literature Q&A assistant for AAV research. Each project stands alone and can be used separately, aiming to reduce repeated work for researchers and developers.",
+      "Around the molecular cloning and literature workflows, GenePad maintains a number of independent projects — from the Zotero AI plugin for literature libraries, a traceable plasmid common-features library and a tissue-specific codon usage pipeline to a literature Q&A assistant for AAV research. Each project stands alone and can be used separately, aiming to reduce repeated work for researchers and developers.",
     "pr.specs": "Specifications",
+    "pr.zt.head": "Zotero AI Plugin",
+    "pr.zt.title": "AI literature assistant inside Zotero",
+    "pr.zt.desc":
+      "An open-source plugin that integrates DeepSeek (dsh) into Zotero: an embedded AI chat window, a per-article reader assistant, streaming selection translation, and AI metadata refetch, plus AI-generated Word documents with live citation fields. All library writes go through Zotero's own APIs.",
+    "pr.zt.featsTitle": "Highlights",
+    "pr.zt.usage":
+      "Install the .xpi from file via Zotero → Tools → Plugins to get started; download it directly from this site, and refer to the overview page for the complete feature description.",
     "pr.cf.head": "Plasmid Common Features",
     "pr.cf.title": "Common feature sequence library for plasmid construction",
     "pr.cf.desc":
