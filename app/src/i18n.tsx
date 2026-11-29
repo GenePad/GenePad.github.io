@@ -342,7 +342,7 @@ const zhDict = {
       "在浏览器中打开 aav.genepad.cn，用自然语言提问即可开始查询；工具由 GenePad 官方托管、在线迭代，无需安装。",
     "pr.wc.title": "在 WPS 文字中插入 Zotero 引文",
     "pr.wc.desc":
-      "为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件：官方文字处理集成只覆盖 Word、LibreOffice 与 Google Docs，本插件把 WPS 补上。装好后 WPS 功能区多出「zotero citation in WPS」选项卡，用法与 Word 版一致。由 dsh-in-zotero 项目独立而来。",
+      "为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件：官方文字处理集成只覆盖 Word、LibreOffice 与 Google Docs，本插件把 WPS 补上。装好后 WPS 功能区多出「zotero citation in WPS」选项卡，用法与 Word 版一致。",
     "pr.wc.featsTitle": "功能亮点",
     "pr.wc.usage":
       "下载 .xpi（本站提供直链）并经 Zotero → 工具 → 插件从文件安装即可；插件启动时自动检测本机 WPS 并装好引用加载项，完整功能介绍参见专门页面。",
@@ -1156,7 +1156,7 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
       "Open aav.genepad.cn in your browser and ask in plain language to start querying; the tool is officially hosted by GenePad and iterated online — no installation required.",
     "pr.wc.title": "Zotero citations in WPS Writer",
     "pr.wc.desc":
-      "An open-source plugin that adds WPS Writer citation support to Zotero: the official word-processor integrations cover only Word, LibreOffice and Google Docs — this plugin fills in WPS. Once installed, a \"zotero citation in WPS\" tab appears in the WPS ribbon and mirrors the Word workflow. Split out of the dsh-in-zotero project.",
+      "An open-source plugin that adds WPS Writer citation support to Zotero: the official word-processor integrations cover only Word, LibreOffice and Google Docs — this plugin fills in WPS. Once installed, a \"zotero citation in WPS\" tab appears in the WPS ribbon and mirrors the Word workflow.",
     "pr.wc.featsTitle": "Highlights",
     "pr.wc.usage":
       "Grab the .xpi (direct download from this site) and install it from file via Zotero → Tools → Plugins; the plugin detects the local WPS installation and installs the add-in automatically on startup — see the dedicated page for the full walkthrough.",

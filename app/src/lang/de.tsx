@@ -331,7 +331,7 @@ const de: Record<TKey, ReactNode> = {
     "Einfach aav.genepad.cn im Browser öffnen und in natürlicher Sprache fragen — die Recherche kann beginnen; das Tool wird offiziell von GenePad gehostet und online weiterentwickelt, eine Installation ist nicht erforderlich.",
   "pr.wc.title": "Zotero-Zitate in WPS Writer",
   "pr.wc.desc":
-    "Ein Open-Source-Plugin, das Zotero die Zitat-Integration für WPS Writer nachrüstet: Die offiziellen Textverarbeitungs-Integrationen decken nur Word, LibreOffice und Google Docs ab — dieses Plugin schließt WPS an. Nach der Installation erscheint ein Reiter „zotero citation in WPS“ im WPS-Menüband, bedient wie in Word. Aus dem Projekt dsh-in-zotero ausgegründet.",
+    "Ein Open-Source-Plugin, das Zotero die Zitat-Integration für WPS Writer nachrüstet: Die offiziellen Textverarbeitungs-Integrationen decken nur Word, LibreOffice und Google Docs ab — dieses Plugin schließt WPS an. Nach der Installation erscheint ein Reiter „zotero citation in WPS“ im WPS-Menüband, bedient wie in Word.",
   "pr.wc.featsTitle": "Highlights",
   "pr.wc.usage":
     "Die .xpi (direkter Download von dieser Seite) in Zotero über Tools → Plugins aus einer Datei installieren; beim Start erkennt das Plugin die lokale WPS-Installation und richtet das Add-in automatisch ein — eine ausführliche Anleitung finden Sie auf der eigenen Seite.",

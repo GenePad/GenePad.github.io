@@ -7,7 +7,7 @@
         <meta name="theme-color" content="#0b111d" media="(prefers-color-scheme: dark)" />
         <meta
             name="description"
-            content="wps-citation：为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件——WPS 功能区新增「zotero citation in WPS」选项卡，添加/编辑引文、生成参考文献列表、插入笔记与批注。由 dsh-in-zotero 拆分而来，MIT 开源，本站提供 xpi 直链下载。"
+            content="wps-citation：为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件——WPS 功能区新增「zotero citation in WPS」选项卡，添加/编辑引文、生成参考文献列表、插入笔记与批注。MIT 开源，本站提供 xpi 直链下载。"
         />
         <title>wps-citation · WPS 引文插件 - GenePad</title>
         <meta name="robots" content="index, follow" />
@@ -17,14 +17,14 @@
         <meta property="og:site_name" content="GenePad" />
         <meta property="og:locale" content="zh_CN" />
         <meta property="og:title" content="wps-citation · WPS 引文插件 - GenePad" />
-        <meta property="og:description" content="为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件：WPS 功能区新增「zotero citation in WPS」选项卡，添加/编辑引文、生成参考文献列表、插入笔记与批注。由 dsh-in-zotero 拆分而来，MIT 开源，本站提供 xpi 直链下载。" />
+        <meta property="og:description" content="为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件：WPS 功能区新增「zotero citation in WPS」选项卡，添加/编辑引文、生成参考文献列表、插入笔记与批注。MIT 开源，本站提供 xpi 直链下载。" />
         <meta property="og:url" content="https://genepad.cn/wps-citation" />
         <meta property="og:image" content="https://genepad.cn/og.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="wps-citation · WPS 引文插件 - GenePad" />
-        <meta name="twitter:description" content="为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件：WPS 功能区新增「zotero citation in WPS」选项卡，添加/编辑引文、生成参考文献列表、插入笔记与批注。由 dsh-in-zotero 拆分而来，MIT 开源，本站提供 xpi 直链下载。" />
+        <meta name="twitter:description" content="为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件：WPS 功能区新增「zotero citation in WPS」选项卡，添加/编辑引文、生成参考文献列表、插入笔记与批注。MIT 开源，本站提供 xpi 直链下载。" />
         <meta name="twitter:image" content="https://genepad.cn/og.png" />
         <link rel="icon" href="icon.ico" sizes="any" />
         <link rel="stylesheet" href="styles.css" />
@@ -50,10 +50,11 @@
             <aside class="doc-toc" id="doc-toc">
                 <button class="doc-toc-toggle" type="button">目录</button>
                 <a class="doc-toc-home" href="/projects">← 生态项目</a>
-                <p class="doc-toc-group">安装</p>
-                <a class="current" href="#download">下载与安装</a>
                 <p class="doc-toc-group">WPS 中的引文功能</p>
-                <a href="#overview">功能概览</a>
+                <a class="current" href="#overview">功能概览</a>
+                <p class="doc-toc-group">安装</p>
+                <a href="#download">下载与安装</a>
+                <p class="doc-toc-group">用法</p>
                 <a href="#usage">功能与用法</a>
                 <p class="doc-toc-group">相关</p>
                 <a href="#promo">推广</a>
@@ -67,7 +68,7 @@
                         <strong>WPS 文字（WPS Writer）</strong>引文集成的开源插件：
                         官方文字处理集成只覆盖 Word、LibreOffice 与 Google Docs，本插件把 WPS 补上——
                         安装后 WPS 功能区多出「zotero citation in WPS」选项卡，
-                        <strong>用法与 Word 版一致</strong>。由 dsh-in-zotero 项目拆分而来。
+                        <strong>用法与 Word 版一致</strong>。
                     </p>
                     <div class="doc-tags">
                         <span class="doc-tag">Zotero 7+</span>
@@ -78,10 +79,45 @@
                     <p class="doc-note" style="margin-top:24px">
                         想在 <strong>Zotero 里直接使用 AI 文献助手</strong>？姊妹插件
                         <strong>dsh-in-zotero</strong>：内嵌 AI 会话窗、按文献绑定的阅读助手、
-                        划词流式翻译与 AI 生成带引文的 Word 文档（本插件即由它拆分而来）——
+                        划词流式翻译与 AI 生成带引文的 Word 文档——
                         <a href="/dsh-in-zotero" style="color:var(--blue);font-weight:700">前往了解 dsh-in-zotero →</a>
                     </p>
                 </div>
+
+                <section class="doc-section" id="overview">
+                    <div class="section-heading">
+                        <p class="eyebrow">Overview</p>
+                        <h2>功能概览：在 WPS 文字中使用 Zotero 引文</h2>
+                    </div>
+                    <p>
+                        <code>wps-citation</code> 是 GenePad 孵化的生态项目、独立的 Zotero 插件。
+                        安装后，插件启动时会<strong>自动检测本机 WPS 并装好引用加载项</strong>
+                        （toast 提示一次，无需手动配置），随后在 WPS 功能区提供
+                        「<strong>zotero citation in WPS</strong>」选项卡，
+                        引文的添加、编辑与排版全部走 Zotero 官方引文体系。
+                    </p>
+                    <ul>
+                        <li><strong>添加 / 编辑引文</strong>：光标定位即插，弹出的是 Zotero 引文框，检索后回车插入</li>
+                        <li><strong>添加 / 编辑参考文献列表</strong>：在文末一键生成，随引文自动维护</li>
+                        <li><strong>插入笔记 / 插入批注</strong>：笔记与批注内容同样以引文域写入</li>
+                        <li><strong>文档首选项</strong>：切换引文样式（APA、GB/T 7714、Nature 等已安装样式），全文引文与列表自动重排</li>
+                        <li><strong>刷新 / 取消引文链接</strong>：一键刷新全部引文域；投稿前可取消域链接转为纯文本</li>
+                        <li><strong>自动更新</strong>：随插件自动 / 手动更新（update.json），亦可随时修复加载项</li>
+                    </ul>
+                    <p>
+                        装好加载项后，WPS 功能区多出「<strong>zotero citation in WPS</strong>」选项卡，
+                        用法与 Zotero 的 Word 插件一致：
+                    </p>
+                    <img
+                        src="screenshot/wps-citation/07-ribbon-tab.png"
+                        alt="WPS 功能区新增的「zotero citation in WPS」选项卡：添加/编辑引文、参考文献列表、笔记、批注、首选项、刷新"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <p class="doc-note">
+                        插引文时弹出的选择窗口属于 Zotero——操作期间请保持 Zotero 在运行。
+                    </p>
+                </section>
 
                 <section class="doc-section" id="download">
                     <div class="section-heading">
@@ -184,41 +220,6 @@
                             rel="noopener"
                             style="display:inline-block;margin-left:12px;padding:14px 28px;border-radius:12px;border:1px solid var(--line);background:var(--panel);font-weight:700;font-size:15px;color:var(--nav-ink)"
                         >GitHub 仓库（MIT）</a>
-                    </p>
-                </section>
-
-                <section class="doc-section" id="overview">
-                    <div class="section-heading">
-                        <p class="eyebrow">Overview</p>
-                        <h2>功能概览：在 WPS 文字中使用 Zotero 引文</h2>
-                    </div>
-                    <p>
-                        <code>wps-citation</code> 是 GenePad 孵化的生态项目、独立的 Zotero 插件。
-                        安装后，插件启动时会<strong>自动检测本机 WPS 并装好引用加载项</strong>
-                        （toast 提示一次，无需手动配置），随后在 WPS 功能区提供
-                        「<strong>zotero citation in WPS</strong>」选项卡，
-                        引文的添加、编辑与排版全部走 Zotero 官方引文体系。
-                    </p>
-                    <ul>
-                        <li><strong>添加 / 编辑引文</strong>：光标定位即插，弹出的是 Zotero 引文框，检索后回车插入</li>
-                        <li><strong>添加 / 编辑参考文献列表</strong>：在文末一键生成，随引文自动维护</li>
-                        <li><strong>插入笔记 / 插入批注</strong>：笔记与批注内容同样以引文域写入</li>
-                        <li><strong>文档首选项</strong>：切换引文样式（APA、GB/T 7714、Nature 等已安装样式），全文引文与列表自动重排</li>
-                        <li><strong>刷新 / 取消引文链接</strong>：一键刷新全部引文域；投稿前可取消域链接转为纯文本</li>
-                        <li><strong>自动更新</strong>：随插件自动 / 手动更新（update.json），亦可随时修复加载项</li>
-                    </ul>
-                    <p>
-                        装好加载项后，WPS 功能区多出「<strong>zotero citation in WPS</strong>」选项卡，
-                        用法与 Zotero 的 Word 插件一致：
-                    </p>
-                    <img
-                        src="screenshot/wps-citation/07-ribbon-tab.png"
-                        alt="WPS 功能区新增的「zotero citation in WPS」选项卡：添加/编辑引文、参考文献列表、笔记、批注、首选项、刷新"
-                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
-                        loading="lazy"
-                    />
-                    <p class="doc-note">
-                        插引文时弹出的选择窗口属于 Zotero——操作期间请保持 Zotero 在运行。
                     </p>
                 </section>
 

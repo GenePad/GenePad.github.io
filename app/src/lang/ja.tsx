@@ -332,7 +332,7 @@ const ja: Record<TKey, ReactNode> = {
     "ブラウザーで aav.genepad.cn を開き、自然な言葉で質問するだけで照会を始められます。GenePad が公式にホストし、オンラインで更新されるため、インストールは不要です。",
   "pr.wc.title": "WPS Writer で Zotero 引用を使う",
   "pr.wc.desc":
-    "Zotero に WPS Writer（WPS 文字）向けの引用連携を追加するオープンソースプラグイン。公式のワープロ連携は Word・LibreOffice・Google Docs のみが対象ですが、このプラグインが WPS を補います。インストールすると WPS のリボンに「zotero citation in WPS」タブが現れ、操作は Word 版と同じです。dsh-in-zotero プロジェクトから独立しました。",
+    "Zotero に WPS Writer（WPS 文字）向けの引用連携を追加するオープンソースプラグイン。公式のワープロ連携は Word・LibreOffice・Google Docs のみが対象ですが、このプラグインが WPS を補います。インストールすると WPS のリボンに「zotero citation in WPS」タブが現れ、操作は Word 版と同じです。",
   "pr.wc.featsTitle": "特長",
   "pr.wc.usage":
     ".xpi を本サイトから直接ダウンロードし、Zotero → ツール → プラグインからファイルを指定してインストールしてください。起動時にローカルの WPS を自動検出してアドインを組み込みます。詳しい紹介は専用ページをご覧ください。",

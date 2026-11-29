@@ -328,7 +328,7 @@ const ko: Record<TKey, ReactNode> = {
     "브라우저에서 aav.genepad.cn을 열고 자연어로 질문하면 바로 조회를 시작할 수 있습니다. GenePad가 공식 호스팅하고 온라인으로 업데이트되므로 설치가 필요 없습니다.",
   "pr.wc.title": "WPS Writer에서 Zotero 인용 사용",
   "pr.wc.desc":
-    "Zotero에 WPS Writer(워드프로세서) 인용 연동을 추가하는 오픈소스 플러그인입니다. 공식 워드프로세서 연동은 Word, LibreOffice, Google Docs만 지원하는데, 이 플러그인이 WPS를 채웁니다. 설치하면 WPS 리본 메뉴에 「zotero citation in WPS」 탭이 나타나고 사용법은 Word 버전과 같습니다. dsh-in-zotero 프로젝트에서 분리되었습니다.",
+    "Zotero에 WPS Writer(워드프로세서) 인용 연동을 추가하는 오픈소스 플러그인입니다. 공식 워드프로세서 연동은 Word, LibreOffice, Google Docs만 지원하는데, 이 플러그인이 WPS를 채웁니다. 설치하면 WPS 리본 메뉴에 「zotero citation in WPS」 탭이 나타나고 사용법은 Word 버전과 같습니다.",
   "pr.wc.featsTitle": "주요 기능",
   "pr.wc.usage":
     ".xpi를 본 사이트에서 직접 내려받아 Zotero → 도구 → 플러그인에서 파일로 설치하면 됩니다. 시작 시 로컬 WPS를 자동 감지하여 애드인을 설치합니다. 자세한 소개는 전용 페이지를 참고하세요.",
