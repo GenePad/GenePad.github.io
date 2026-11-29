@@ -403,9 +403,7 @@ export default function Projects() {
                 </span>
                 <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1.5">
                   <h2 className="text-[22px] font-bold tracking-tight md:text-[26px]">
-                    <TitleEntry href={WC_REPO} ext>
-                      {t("pr.wc.title")}
-                    </TitleEntry>
+                    <TitleEntry href={rootHref("wps-citation")}>{t("pr.wc.title")}</TitleEntry>
                   </h2>
                   <span className="font-mono text-[12px] text-ink/50">wps-citation</span>
                   <span className="border border-gfp-deep/40 px-1.5 py-0.5 font-mono text-[9.5px] tracking-[0.14em] text-gfp-deep">

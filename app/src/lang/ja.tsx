@@ -335,7 +335,7 @@ const ja: Record<TKey, ReactNode> = {
     "Zotero に WPS Writer（WPS 文字）向けの引用連携を追加するオープンソースプラグイン。公式のワープロ連携は Word・LibreOffice・Google Docs のみが対象ですが、このプラグインが WPS を補います。インストールすると WPS のリボンに「zotero citation in WPS」タブが現れ、操作は Word 版と同じです。dsh-in-zotero プロジェクトから独立しました。",
   "pr.wc.featsTitle": "特長",
   "pr.wc.usage":
-    "GitHub Releases から .xpi をダウンロードし、Zotero → ツール → プラグインからファイルを指定してインストールしてください。起動時にローカルの WPS を自動検出してアドインを組み込みます。引用の挿入中は Zotero を起動したままにしてください。",
+    "GitHub Releases から .xpi をダウンロードし、Zotero → ツール → プラグインからファイルを指定してインストールしてください。起動時にローカルの WPS を自動検出してアドインを組み込みます。詳しい紹介は専用ページをご覧ください。",
   "pr.org.text":
     "上記のプロジェクトは GenePad 本体のプロジェクトから生まれ、同じ基準で保守されています。AAV 文献アシスタントは公式ホストのオンラインサービスです。オープンソースプロジェクトのソースコードと進捗は GitHub 組織のページをご覧ください。Issue でのご意見を歓迎します。",
 
