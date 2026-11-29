@@ -7,7 +7,7 @@
         <meta name="theme-color" content="#0b111d" media="(prefers-color-scheme: dark)" />
         <meta
             name="description"
-            content="wps-citation：为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件——WPS 功能区新增「zotero citation in WPS」选项卡，添加/编辑引文、生成参考文献列表、插入笔记与批注。由 dsh-in-zotero 拆分而来，MIT 开源。"
+            content="wps-citation：为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件——WPS 功能区新增「zotero citation in WPS」选项卡，添加/编辑引文、生成参考文献列表、插入笔记与批注。由 dsh-in-zotero 拆分而来，MIT 开源，本站提供 xpi 直链下载。"
         />
         <title>wps-citation · WPS 引文插件 - GenePad</title>
         <meta name="robots" content="index, follow" />
@@ -17,14 +17,14 @@
         <meta property="og:site_name" content="GenePad" />
         <meta property="og:locale" content="zh_CN" />
         <meta property="og:title" content="wps-citation · WPS 引文插件 - GenePad" />
-        <meta property="og:description" content="为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件：WPS 功能区新增「zotero citation in WPS」选项卡，添加/编辑引文、生成参考文献列表、插入笔记与批注。由 dsh-in-zotero 拆分而来，MIT 开源。" />
+        <meta property="og:description" content="为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件：WPS 功能区新增「zotero citation in WPS」选项卡，添加/编辑引文、生成参考文献列表、插入笔记与批注。由 dsh-in-zotero 拆分而来，MIT 开源，本站提供 xpi 直链下载。" />
         <meta property="og:url" content="https://genepad.cn/wps-citation" />
         <meta property="og:image" content="https://genepad.cn/og.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="wps-citation · WPS 引文插件 - GenePad" />
-        <meta name="twitter:description" content="为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件：WPS 功能区新增「zotero citation in WPS」选项卡，添加/编辑引文、生成参考文献列表、插入笔记与批注。由 dsh-in-zotero 拆分而来，MIT 开源。" />
+        <meta name="twitter:description" content="为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件：WPS 功能区新增「zotero citation in WPS」选项卡，添加/编辑引文、生成参考文献列表、插入笔记与批注。由 dsh-in-zotero 拆分而来，MIT 开源，本站提供 xpi 直链下载。" />
         <meta name="twitter:image" content="https://genepad.cn/og.png" />
         <link rel="icon" href="icon.ico" sizes="any" />
         <link rel="stylesheet" href="styles.css" />
@@ -50,11 +50,13 @@
             <aside class="doc-toc" id="doc-toc">
                 <button class="doc-toc-toggle" type="button">目录</button>
                 <a class="doc-toc-home" href="/projects">← 生态项目</a>
-                <p class="doc-toc-group">WPS 中的引文功能</p>
-                <a class="current" href="#overview">功能概览</a>
-                <a href="#usage">功能与用法</a>
                 <p class="doc-toc-group">安装</p>
-                <a href="#download">下载与安装</a>
+                <a class="current" href="#download">下载与安装</a>
+                <p class="doc-toc-group">WPS 中的引文功能</p>
+                <a href="#overview">功能概览</a>
+                <a href="#usage">功能与用法</a>
+                <p class="doc-toc-group">相关</p>
+                <a href="#promo">推广</a>
             </aside>
             <div class="doc-content doc-prose">
                 <nav class="doc-breadcrumb"><a href="/projects">生态项目</a> › wps-citation</nav>
@@ -73,12 +75,6 @@
                         <span class="doc-tag">WPS 文字</span>
                         <span class="doc-tag">加载项自动安装</span>
                     </div>
-                    <p style="margin-top:22px">
-                        <a
-                            href="#download"
-                            style="display:inline-block;padding:12px 26px;border-radius:12px;background:var(--grad-accent);color:var(--on-accent);font-weight:700;font-size:15px;text-decoration:none"
-                        >↓ 前往安装</a>
-                    </p>
                     <p class="doc-note" style="margin-top:24px">
                         想在 <strong>Zotero 里直接使用 AI 文献助手</strong>？姊妹插件
                         <strong>dsh-in-zotero</strong>：内嵌 AI 会话窗、按文献绑定的阅读助手、
@@ -86,6 +82,110 @@
                         <a href="/dsh-in-zotero" style="color:var(--blue);font-weight:700">前往了解 dsh-in-zotero →</a>
                     </p>
                 </div>
+
+                <section class="doc-section" id="download">
+                    <div class="section-heading">
+                        <p class="eyebrow">Download &amp; Install</p>
+                        <h2>下载与安装</h2>
+                    </div>
+                    <p>
+                        Zotero 端插件为单个 <code>.xpi</code> 文件，任选下述来源下载：
+                    </p>
+                    <table class="doc-table">
+                        <thead>
+                            <tr><th>下载源</th><th>链接</th><th>说明</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>本站直链</strong></td>
+                                <td><a href="/release/wps-citation.xpi" download style="color:var(--blue);font-weight:700">release/wps-citation.xpi</a></td>
+                                <td>最新版 .xpi（约 61 KB），境内访问速度较优</td>
+                            </tr>
+                            <tr>
+                                <td><strong>GitHub Releases</strong></td>
+                                <td><a href="https://github.com/GenePad/wps-citation/releases/latest" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">GenePad/wps-citation</a></td>
+                                <td>版本化 <code>wps-citation-x.y.z.xpi</code> 与源码；GitHub 直连受限时可经加速镜像前缀下载</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p><strong>安装步骤</strong>：</p>
+                    <p>
+                        打开 Zotero → 工具 → 插件，点右上角齿轮 →
+                        <strong>Install Plugin From File…</strong>，选中下载好的 <code>.xpi</code> 点「打开」：
+                    </p>
+                    <img
+                        src="screenshot/wps-citation/01-zotero-tools-plugins.png"
+                        alt="Zotero → 工具 → 插件入口"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <img
+                        src="screenshot/wps-citation/02-install-plugin-from-file.png"
+                        alt="插件面板右上角齿轮菜单的 Install Plugin From File…"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <img
+                        src="screenshot/wps-citation/03-select-xpi.png"
+                        alt="选中下载的 wps-citation .xpi 文件"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <p>
+                        装好后列表里出现「WPS Citation」，<strong>重启 Zotero</strong>——
+                        插件启动时会自动检测本机 WPS 并装好引用加载项（toast 提示一次）；
+                        然后<strong>完全退出 WPS</strong>（关掉所有 WPS 窗口）重新打开：
+                    </p>
+                    <img
+                        src="screenshot/wps-citation/04-installed.png"
+                        alt="插件列表中出现「WPS Citation」"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <p>
+                        打开文档时 WPS 会问一次「加载项 zotero-in-wps 首次加载，是否信任？」——点「<strong>确定</strong>」即可：
+                    </p>
+                    <img
+                        src="screenshot/wps-citation/06-wps-trust-dialog.png"
+                        alt="WPS 首次加载加载项的信任提示，点「确定」"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <p class="doc-note">
+                        请勿仅将 xpi 复制到 <code>&lt;profile&gt;/extensions/</code> 目录——
+                        Zotero 10 不再扫描该目录，仅复制文件不会生成 <code>extensions.json</code>
+                        记录，插件不会加载。
+                    </p>
+                    <p><strong>运行要求</strong>：</p>
+                    <ul>
+                        <li>Zotero 7 及以上</li>
+                        <li>本机已安装 WPS 文字（WPS Office）</li>
+                        <li>插引文时保持 Zotero 在运行（引文选择窗口由 Zotero 提供）</li>
+                    </ul>
+                    <p>
+                        更新：加载项随插件自动 / 手动更新（update.json，每周自检、GitHub 不可达时走 CDN 镜像）；
+                        更新、卸载或修复加载项可在 Zotero 的设置 → 「WPS 文字引用」面板进行：
+                    </p>
+                    <img
+                        src="screenshot/wps-citation/05-settings-pane.png"
+                        alt="Zotero 设置 → WPS 文字引用：重新安装/修复、卸载、插件更新与手动检查更新"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <p style="margin-top:28px">
+                        <a
+                            href="/release/wps-citation.xpi"
+                            download
+                            style="display:inline-block;padding:14px 28px;border-radius:12px;background:var(--grad-accent);color:var(--on-accent);font-weight:700;font-size:15px"
+                        >下载 wps-citation.xpi（最新版）</a>
+                        <a
+                            href="https://github.com/GenePad/wps-citation"
+                            target="_blank"
+                            rel="noopener"
+                            style="display:inline-block;margin-left:12px;padding:14px 28px;border-radius:12px;border:1px solid var(--line);background:var(--panel);font-weight:700;font-size:15px;color:var(--nav-ink)"
+                        >GitHub 仓库（MIT）</a>
+                    </p>
+                </section>
 
                 <section class="doc-section" id="overview">
                     <div class="section-heading">
@@ -178,104 +278,22 @@
                     />
                 </section>
 
-                <section class="doc-section" id="download">
+                <section class="doc-section" id="promo">
                     <div class="section-heading">
-                        <p class="eyebrow">Download &amp; Install</p>
-                        <h2>下载与安装</h2>
+                        <p class="eyebrow">Promotion</p>
+                        <h2>推广</h2>
                     </div>
-                    <p>
-                        Zotero 端插件为单个 <code>.xpi</code> 文件，从 GitHub Releases 下载最新版：
-                    </p>
-                    <table class="doc-table">
-                        <thead>
-                            <tr><th>下载源</th><th>链接</th><th>说明</th></tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><strong>GitHub Releases</strong></td>
-                                <td><a href="https://github.com/GenePad/wps-citation/releases/latest" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">GenePad/wps-citation</a></td>
-                                <td>版本化 <code>wps-citation-x.y.z.xpi</code> 与源码；GitHub 直连受限时可经加速镜像前缀下载</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                    <p><strong>安装步骤</strong>：</p>
-                    <p>
-                        打开 Zotero → 工具 → 插件，点右上角齿轮 →
-                        <strong>Install Plugin From File…</strong>，选中下载好的 <code>.xpi</code> 点「打开」：
-                    </p>
-                    <img
-                        src="screenshot/wps-citation/01-zotero-tools-plugins.png"
-                        alt="Zotero → 工具 → 插件入口"
-                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
-                        loading="lazy"
-                    />
-                    <img
-                        src="screenshot/wps-citation/02-install-plugin-from-file.png"
-                        alt="插件面板右上角齿轮菜单的 Install Plugin From File…"
-                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
-                        loading="lazy"
-                    />
-                    <img
-                        src="screenshot/wps-citation/03-select-xpi.png"
-                        alt="选中下载的 wps-citation .xpi 文件"
-                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
-                        loading="lazy"
-                    />
-                    <p>
-                        装好后列表里出现「WPS Citation」，<strong>重启 Zotero</strong>——
-                        插件启动时会自动检测本机 WPS 并装好引用加载项（toast 提示一次）；
-                        然后<strong>完全退出 WPS</strong>（关掉所有 WPS 窗口）重新打开：
-                    </p>
-                    <img
-                        src="screenshot/wps-citation/04-installed.png"
-                        alt="插件列表中出现「WPS Citation」"
-                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
-                        loading="lazy"
-                    />
-                    <p>
-                        打开文档时 WPS 会问一次「加载项 zotero-in-wps 首次加载，是否信任？」——点「<strong>确定</strong>」即可：
-                    </p>
-                    <img
-                        src="screenshot/wps-citation/06-wps-trust-dialog.png"
-                        alt="WPS 首次加载加载项的信任提示，点「确定」"
-                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
-                        loading="lazy"
-                    />
-                    <p class="doc-note">
-                        请勿仅将 xpi 复制到 <code>&lt;profile&gt;/extensions/</code> 目录——
-                        Zotero 10 不再扫描该目录，仅复制文件不会生成 <code>extensions.json</code>
-                        记录，插件不会加载。
-                    </p>
-                    <p><strong>运行要求</strong>：</p>
                     <ul>
-                        <li>Zotero 7 及以上</li>
-                        <li>本机已安装 WPS 文字（WPS Office）</li>
-                        <li>插引文时保持 Zotero 在运行（引文选择窗口由 Zotero 提供）</li>
+                        <li>
+                            <a href="/dsh-in-zotero" style="color:var(--blue);font-weight:700"><strong>dsh-in-zotero</strong></a>
+                            — 将 deepseek-harness 整合到 Zotero 里：支持划词翻译、文献解读整理、
+                            综述带引用撰写，以及新插件功能开发的能力。
+                        </li>
+                        <li>
+                            <a href="/" style="color:var(--blue);font-weight:700"><strong>GenePad.cn</strong></a>
+                            — 基因质粒图谱查看和编辑的程序。
+                        </li>
                     </ul>
-                    <p>
-                        更新：加载项随插件自动 / 手动更新（update.json，每周自检、GitHub 不可达时走 CDN 镜像）；
-                        更新、卸载或修复加载项可在 Zotero 的设置 → 「WPS 文字引用」面板进行：
-                    </p>
-                    <img
-                        src="screenshot/wps-citation/05-settings-pane.png"
-                        alt="Zotero 设置 → WPS 文字引用：重新安装/修复、卸载、插件更新与手动检查更新"
-                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
-                        loading="lazy"
-                    />
-                    <p style="margin-top:28px">
-                        <a
-                            href="https://github.com/GenePad/wps-citation/releases/latest"
-                            target="_blank"
-                            rel="noopener"
-                            style="display:inline-block;padding:14px 28px;border-radius:12px;background:var(--grad-accent);color:var(--on-accent);font-weight:700;font-size:15px"
-                        >前往 GitHub Releases 下载 xpi（最新版）</a>
-                        <a
-                            href="https://github.com/GenePad/wps-citation"
-                            target="_blank"
-                            rel="noopener"
-                            style="display:inline-block;margin-left:12px;padding:14px 28px;border-radius:12px;border:1px solid var(--line);background:var(--panel);font-weight:700;font-size:15px;color:var(--nav-ink)"
-                        >GitHub 仓库（MIT）</a>
-                    </p>
                 </section>
             </div>
          </div>

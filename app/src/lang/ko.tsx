@@ -331,7 +331,7 @@ const ko: Record<TKey, ReactNode> = {
     "Zotero에 WPS Writer(워드프로세서) 인용 연동을 추가하는 오픈소스 플러그인입니다. 공식 워드프로세서 연동은 Word, LibreOffice, Google Docs만 지원하는데, 이 플러그인이 WPS를 채웁니다. 설치하면 WPS 리본 메뉴에 「zotero citation in WPS」 탭이 나타나고 사용법은 Word 버전과 같습니다. dsh-in-zotero 프로젝트에서 분리되었습니다.",
   "pr.wc.featsTitle": "주요 기능",
   "pr.wc.usage":
-    "GitHub Releases에서 .xpi를 내려받아 Zotero → 도구 → 플러그인에서 파일로 설치하면 됩니다. 시작 시 로컬 WPS를 자동 감지하여 애드인을 설치합니다. 자세한 소개는 전용 페이지를 참고하세요.",
+    ".xpi를 본 사이트에서 직접 내려받아 Zotero → 도구 → 플러그인에서 파일로 설치하면 됩니다. 시작 시 로컬 WPS를 자동 감지하여 애드인을 설치합니다. 자세한 소개는 전용 페이지를 참고하세요.",
   "pr.org.text":
     "위 프로젝트는 GenePad 메인 프로젝트에서 시작되어 같은 기준으로 관리되며, AAV 문헌 어시스턴트는 공식 호스팅 온라인 서비스입니다. 오픈소스 프로젝트의 소스 코드와 진행 상황은 GitHub 조직 페이지에서 확인할 수 있으며, Issue 피드백을 환영합니다.",
 
