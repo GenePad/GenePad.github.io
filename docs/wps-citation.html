@@ -107,6 +107,16 @@
                         <li><strong>刷新 / 取消引文链接</strong>：一键刷新全部引文域；投稿前可取消域链接转为纯文本</li>
                         <li><strong>自动更新</strong>：随插件自动 / 手动更新（update.json），亦可随时修复加载项</li>
                     </ul>
+                    <p>
+                        装好加载项后，WPS 功能区多出「<strong>zotero citation in WPS</strong>」选项卡，
+                        用法与 Zotero 的 Word 插件一致：
+                    </p>
+                    <img
+                        src="screenshot/wps-citation/07-ribbon-tab.png"
+                        alt="WPS 功能区新增的「zotero citation in WPS」选项卡：添加/编辑引文、参考文献列表、笔记、批注、首选项、刷新"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
                     <p class="doc-note">
                         插引文时弹出的选择窗口属于 Zotero——操作期间请保持 Zotero 在运行。
                     </p>
@@ -117,17 +127,55 @@
                         <p class="eyebrow">Workflow</p>
                         <h2>功能与用法：和 Word 版一致的工作流</h2>
                     </div>
-                    <ol>
-                        <li>在 WPS 文字中打开文档，点功能区顶部的「zotero citation in WPS」选项卡</li>
-                        <li>把光标放到要引用的位置，点「<strong>添加/编辑引文</strong>」</li>
-                        <li>首次使用会让你选择参考文献格式（如 GB/T 7714、APA、Nature），选好点 OK</li>
-                        <li>在弹出的 Zotero 引文框里搜索要引用的文献，回车插入到光标处</li>
-                        <li>文章结尾把光标放到列表位置，点「<strong>添加/编辑参考文献列表</strong>」，列表自动生成</li>
-                        <li>要更换引文格式时点「<strong>文档首选项</strong>」另选样式，全文引文与列表自动更新</li>
-                    </ol>
-                    <p class="doc-note">
-                        更新、卸载或修复加载项：WPS 中编辑 → 设置 → 「WPS 文字引用」。
+                    <p>
+                        在 WPS 文字中打开文档，把光标放到要引用的位置，点「<strong>添加/编辑引文</strong>」；
+                        首次使用会让你选择参考文献格式（GB/T 7714、APA、Nature 等已安装样式）：
                     </p>
+                    <img
+                        src="screenshot/wps-citation/08-add-citation.png"
+                        alt="光标定位到要引用的位置，点功能区「添加/编辑引文」"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <img
+                        src="screenshot/wps-citation/09-choose-style.png"
+                        alt="首次使用选择参考文献格式"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <p>
+                        随后弹出的是 <strong>Zotero 引文框</strong>：搜索要引用的文献，
+                        回车即以当前样式的形式插入光标处：
+                    </p>
+                    <img
+                        src="screenshot/wps-citation/10-search-item.png"
+                        alt="Zotero 引文选择框：搜索条目，回车插入"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <img
+                        src="screenshot/wps-citation/11-citation-inserted.png"
+                        alt="引文插入光标处"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <p>
+                        文章结尾把光标放到列表位置，点「<strong>添加/编辑参考文献列表</strong>」，
+                        参考文献列表自动生成；要更换引文格式时点「<strong>文档首选项</strong>」另选样式，
+                        全文引文与列表自动更新：
+                    </p>
+                    <img
+                        src="screenshot/wps-citation/13-bibliography-inserted.png"
+                        alt="参考文献列表自动生成"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <img
+                        src="screenshot/wps-citation/14-change-style.png"
+                        alt="文档首选项切换引文样式，全文引文与列表自动更新"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
                 </section>
 
                 <section class="doc-section" id="download">
@@ -151,13 +199,48 @@
                         </tbody>
                     </table>
                     <p><strong>安装步骤</strong>：</p>
-                    <ul>
-                        <li>从 Releases 下载 <code>wps-citation-&lt;版本&gt;.xpi</code></li>
-                        <li>打开 Zotero → 工具 → 插件 → 右上角齿轮 → <strong>Install Plugin From File…</strong> → 选中 xpi 点「打开」</li>
-                        <li>列表里出现「WPS Citation」后<strong>重启 Zotero</strong>——插件启动时会自动检测本机 WPS 并装好引用加载项</li>
-                        <li><strong>完全退出 WPS</strong>（关掉所有 WPS 窗口）后重新打开</li>
-                        <li>打开文档时 WPS 会问一次「加载项 zotero-in-wps 首次加载，是否信任？」——点「确定」</li>
-                    </ul>
+                    <p>
+                        打开 Zotero → 工具 → 插件，点右上角齿轮 →
+                        <strong>Install Plugin From File…</strong>，选中下载好的 <code>.xpi</code> 点「打开」：
+                    </p>
+                    <img
+                        src="screenshot/wps-citation/01-zotero-tools-plugins.png"
+                        alt="Zotero → 工具 → 插件入口"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <img
+                        src="screenshot/wps-citation/02-install-plugin-from-file.png"
+                        alt="插件面板右上角齿轮菜单的 Install Plugin From File…"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <img
+                        src="screenshot/wps-citation/03-select-xpi.png"
+                        alt="选中下载的 wps-citation .xpi 文件"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <p>
+                        装好后列表里出现「WPS Citation」，<strong>重启 Zotero</strong>——
+                        插件启动时会自动检测本机 WPS 并装好引用加载项（toast 提示一次）；
+                        然后<strong>完全退出 WPS</strong>（关掉所有 WPS 窗口）重新打开：
+                    </p>
+                    <img
+                        src="screenshot/wps-citation/04-installed.png"
+                        alt="插件列表中出现「WPS Citation」"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
+                    <p>
+                        打开文档时 WPS 会问一次「加载项 zotero-in-wps 首次加载，是否信任？」——点「<strong>确定</strong>」即可：
+                    </p>
+                    <img
+                        src="screenshot/wps-citation/06-wps-trust-dialog.png"
+                        alt="WPS 首次加载加载项的信任提示，点「确定」"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
                     <p class="doc-note">
                         请勿仅将 xpi 复制到 <code>&lt;profile&gt;/extensions/</code> 目录——
                         Zotero 10 不再扫描该目录，仅复制文件不会生成 <code>extensions.json</code>
@@ -170,9 +253,15 @@
                         <li>插引文时保持 Zotero 在运行（引文选择窗口由 Zotero 提供）</li>
                     </ul>
                     <p>
-                        更新：加载项随插件自动 / 手动更新（update.json）；更新、卸载或修复可在
-                        WPS 中编辑 → 设置 → 「WPS 文字引用」里进行。
+                        更新：加载项随插件自动 / 手动更新（update.json，每周自检、GitHub 不可达时走 CDN 镜像）；
+                        更新、卸载或修复加载项可在 Zotero 的设置 → 「WPS 文字引用」面板进行：
                     </p>
+                    <img
+                        src="screenshot/wps-citation/05-settings-pane.png"
+                        alt="Zotero 设置 → WPS 文字引用：重新安装/修复、卸载、插件更新与手动检查更新"
+                        style="width:100%;max-width:760px;margin:20px auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)"
+                        loading="lazy"
+                    />
                     <p style="margin-top:28px">
                         <a
                             href="https://github.com/GenePad/wps-citation/releases/latest"
