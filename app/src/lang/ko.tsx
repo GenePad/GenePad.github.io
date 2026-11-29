@@ -300,7 +300,7 @@ const ko: Record<TKey, ReactNode> = {
   "pr.eyebrow": "Ecosystem Projects",
   "pr.title": "GenePad 생태계 프로젝트",
   "pr.lead":
-    "분자 클로닝과 문헌 워크플로를 중심으로 GenePad는 여러 독립 프로젝트를 관리합니다. 문헌 라이브러리용 Zotero AI 플러그인, 출처를 추적할 수 있는 플라스미드 공통 요소 라이브러리와 조직 특이적 코돈 사용 통계 파이프라인부터 AAV 연구를 위한 문헌 Q&A 어시스턴트까지, 각 프로젝트는 메인 프로그램과 독립적이며 따로 가져다 쓸 수 있습니다. 연구자와 개발자의 반복 작업을 줄이는 것이 목표입니다.",
+    "분자 클로닝과 문헌 워크플로를 중심으로 GenePad는 여러 독립 프로젝트를 관리합니다. 문헌 라이브러리용 Zotero AI 플러그인, WPS Writer에 Zotero 인용을 복원하는 자매 플러그인, 출처를 추적할 수 있는 플라스미드 공통 요소 라이브러리와 조직 특이적 코돈 사용 통계 파이프라인부터 AAV 연구를 위한 문헌 Q&A 어시스턴트까지, 각 프로젝트는 메인 프로그램과 독립적이며 따로 가져다 쓸 수 있습니다. 연구자와 개발자의 반복 작업을 줄이는 것이 목표입니다.",
   "pr.specs": "데이터 사양",
   "pr.zt.head": "Zotero AI 플러그인",
   "pr.zt.title": "Zotero 안의 AI 문헌 어시스턴트",
@@ -330,6 +330,13 @@ const ko: Record<TKey, ReactNode> = {
   "pr.aav.featsTitle": "도구 특징",
   "pr.aav.usage":
     "브라우저에서 aav.genepad.cn을 열고 자연어로 질문하면 바로 조회를 시작할 수 있습니다. GenePad가 공식 호스팅하고 온라인으로 업데이트되므로 설치가 필요 없습니다.",
+  "pr.wc.head": "WPS 인용 플러그인",
+  "pr.wc.title": "WPS Writer에서 Zotero 인용 사용",
+  "pr.wc.desc":
+    "Zotero에 WPS Writer(워드프로세서) 인용 연동을 추가하는 오픈소스 플러그인입니다. 공식 워드프로세서 연동은 Word, LibreOffice, Google Docs만 지원하는데, 이 플러그인이 WPS를 채웁니다. 설치하면 WPS 리본 메뉴에 「zotero citation in WPS」 탭이 나타나고 사용법은 Word 버전과 같습니다. dsh-in-zotero 프로젝트에서 분리되었습니다.",
+  "pr.wc.featsTitle": "주요 기능",
+  "pr.wc.usage":
+    "GitHub Releases에서 .xpi를 내려받아 Zotero → 도구 → 플러그인에서 파일로 설치하면 됩니다. 시작 시 로컬 WPS를 자동 감지하여 애드인을 설치하며, 인용을 삽입하는 동안에는 Zotero를 실행 상태로 두세요.",
   "pr.org.text":
     "위 프로젝트는 GenePad 메인 프로젝트에서 시작되어 같은 기준으로 관리되며, AAV 문헌 어시스턴트는 공식 호스팅 온라인 서비스입니다. 오픈소스 프로젝트의 소스 코드와 진행 상황은 GitHub 조직 페이지에서 확인할 수 있으며, Issue 피드백을 환영합니다.",
 

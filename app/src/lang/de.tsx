@@ -303,7 +303,7 @@ const de: Record<TKey, ReactNode> = {
   "pr.eyebrow": "Ökosystem-Projekte",
   "pr.title": "GenePad-Ökosystem-Projekte",
   "pr.lead":
-    "Rund um die Workflows für molekulare Klonierung und Literaturarbeit pflegt GenePad mehrere eigenständige Projekte — vom Zotero-KI-Plugin für Literaturbibliotheken über eine nachvollziehbare Bibliothek allgemeiner Plasmid-Elemente und eine Pipeline für gewebespezifische Codon-Statistiken bis zu einem Literatur-Frage-Antwort-Assistenten für die AAV-Forschung. Jedes Projekt steht für sich und lässt sich separat nutzen, um Forschenden und Entwicklern wiederkehrende Arbeit abzunehmen.",
+    "Rund um die Workflows für molekulare Klonierung und Literaturarbeit pflegt GenePad mehrere eigenständige Projekte — vom Zotero-KI-Plugin für Literaturbibliotheken und dem Begleit-Plugin, das Zotero-Zitate in WPS Writer nachrüstet, über eine nachvollziehbare Bibliothek allgemeiner Plasmid-Elemente und eine Pipeline für gewebespezifische Codon-Statistiken bis zu einem Literatur-Frage-Antwort-Assistenten für die AAV-Forschung. Jedes Projekt steht für sich und lässt sich separat nutzen, um Forschenden und Entwicklern wiederkehrende Arbeit abzunehmen.",
   "pr.specs": "Datenspezifikationen",
   "pr.zt.head": "Zotero-KI-Plugin",
   "pr.zt.title": "KI-Literaturassistent in Zotero",
@@ -333,6 +333,13 @@ const de: Record<TKey, ReactNode> = {
   "pr.aav.featsTitle": "Highlights",
   "pr.aav.usage":
     "Einfach aav.genepad.cn im Browser öffnen und in natürlicher Sprache fragen — die Recherche kann beginnen; das Tool wird offiziell von GenePad gehostet und online weiterentwickelt, eine Installation ist nicht erforderlich.",
+  "pr.wc.head": "WPS-Zitat-Plugin",
+  "pr.wc.title": "Zotero-Zitate in WPS Writer",
+  "pr.wc.desc":
+    "Ein Open-Source-Plugin, das Zotero die Zitat-Integration für WPS Writer nachrüstet: Die offiziellen Textverarbeitungs-Integrationen decken nur Word, LibreOffice und Google Docs ab — dieses Plugin schließt WPS an. Nach der Installation erscheint ein Reiter „zotero citation in WPS“ im WPS-Menüband, bedient wie in Word. Aus dem Projekt dsh-in-zotero ausgegründet.",
+  "pr.wc.featsTitle": "Highlights",
+  "pr.wc.usage":
+    "Die .xpi aus den GitHub Releases herunterladen und in Zotero über Tools → Plugins aus einer Datei installieren; beim Start erkennt das Plugin die lokale WPS-Installation und richtet das Add-in automatisch ein — beim Einfügen von Zitaten Zotero laufen lassen.",
   "pr.org.text":
     "Diese Projekte sind aus dem GenePad-Hauptprojekt hervorgegangen und werden nach demselben Standard gepflegt; der AAV-Literaturassistent ist ein offiziell gehosteter Online-Service. Quellcode und Fortschritt der Open-Source-Projekte finden Sie auf der GitHub-Organisationsseite; Issues und Feedback sind willkommen.",
 

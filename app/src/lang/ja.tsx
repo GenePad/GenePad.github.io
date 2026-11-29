@@ -304,7 +304,7 @@ const ja: Record<TKey, ReactNode> = {
   "pr.eyebrow": "Ecosystem Projects",
   "pr.title": "GenePad 関連プロジェクト",
   "pr.lead":
-    "分子クローニングと文献ワークフローをめぐり、GenePad はいくつかの独立したプロジェクトを保守しています：文献ライブラリ向けの Zotero AI プラグイン、配列の出典をすべてたどれるプラスミッド汎用要素ライブラリ、組織特異的なコドン統計パイプライン、そして AAV 研究のための文献 Q&A アシスタント。各プロジェクトは本プログラムから独立しており、単独で取り出して利用できます。研究者や開発者の重複作業を減らすことを目指しています。",
+    "分子クローニングと文献ワークフローをめぐり、GenePad はいくつかの独立したプロジェクトを保守しています：文献ライブラリ向けの Zotero AI プラグイン、WPS Writer への Zotero 引用を復活させる姉妹プラグイン、配列の出典をすべてたどれるプラスミッド汎用要素ライブラリ、組織特異的なコドン統計パイプライン、そして AAV 研究のための文献 Q&A アシスタント。各プロジェクトは本プログラムから独立しており、単独で取り出して利用できます。研究者や開発者の重複作業を減らすことを目指しています。",
   "pr.specs": "データ仕様",
   "pr.zt.head": "Zotero AI プラグイン",
   "pr.zt.title": "Zotero 内の AI 文献アシスタント",
@@ -334,6 +334,13 @@ const ja: Record<TKey, ReactNode> = {
   "pr.aav.featsTitle": "ツールの特長",
   "pr.aav.usage":
     "ブラウザーで aav.genepad.cn を開き、自然な言葉で質問するだけで照会を始められます。GenePad が公式にホストし、オンラインで更新されるため、インストールは不要です。",
+  "pr.wc.head": "WPS 引用プラグイン",
+  "pr.wc.title": "WPS Writer で Zotero 引用を使う",
+  "pr.wc.desc":
+    "Zotero に WPS Writer（WPS 文字）向けの引用連携を追加するオープンソースプラグイン。公式のワープロ連携は Word・LibreOffice・Google Docs のみが対象ですが、このプラグインが WPS を補います。インストールすると WPS のリボンに「zotero citation in WPS」タブが現れ、操作は Word 版と同じです。dsh-in-zotero プロジェクトから独立しました。",
+  "pr.wc.featsTitle": "特長",
+  "pr.wc.usage":
+    "GitHub Releases から .xpi をダウンロードし、Zotero → ツール → プラグインからファイルを指定してインストールしてください。起動時にローカルの WPS を自動検出してアドインを組み込みます。引用の挿入中は Zotero を起動したままにしてください。",
   "pr.org.text":
     "上記のプロジェクトは GenePad 本体のプロジェクトから生まれ、同じ基準で保守されています。AAV 文献アシスタントは公式ホストのオンラインサービスです。オープンソースプロジェクトのソースコードと進捗は GitHub 組織のページをご覧ください。Issue でのご意見を歓迎します。",
 

@@ -314,7 +314,7 @@ const zhDict = {
     "pr.eyebrow": "Ecosystem Projects · 生态项目",
     "pr.title": "GenePad 生态项目",
     "pr.lead":
-      "围绕分子克隆与文献工作流，GenePad 维护若干独立项目：从面向文献库的 Zotero AI 插件、可溯源的质粒通用元件库、组织特异性密码子统计管线，到面向 AAV 研究的文献问答助手。各项目与主程序相互独立，可单独取用，旨在为科研工作者与开发者减少重复性工作。",
+      "围绕分子克隆与文献工作流，GenePad 维护若干独立项目：从面向文献库的 Zotero AI 插件、为 WPS 文字补全引文集成的 Zotero 插件、可溯源的质粒通用元件库、组织特异性密码子统计管线，到面向 AAV 研究的文献问答助手。各项目与主程序相互独立，可单独取用，旨在为科研工作者与开发者减少重复性工作。",
     "pr.specs": "数据规格",
     "pr.zt.head": "Zotero AI 插件",
     "pr.zt.title": "Zotero 里的 AI 文献助手",
@@ -344,6 +344,13 @@ const zhDict = {
     "pr.aav.featsTitle": "工具特性",
     "pr.aav.usage":
       "在浏览器中打开 aav.genepad.cn，用自然语言提问即可开始查询；工具由 GenePad 官方托管、在线迭代，无需安装。",
+    "pr.wc.head": "WPS 引文插件",
+    "pr.wc.title": "在 WPS 文字中插入 Zotero 引文",
+    "pr.wc.desc":
+      "为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件：官方文字处理集成只覆盖 Word、LibreOffice 与 Google Docs，本插件把 WPS 补上。装好后 WPS 功能区多出「zotero citation in WPS」选项卡，用法与 Word 版一致。由 dsh-in-zotero 项目独立而来。",
+    "pr.wc.featsTitle": "功能亮点",
+    "pr.wc.usage":
+      "从 GitHub Releases 下载 .xpi，经 Zotero → 工具 → 插件从文件安装即可；插件启动时自动检测本机 WPS 并装好引用加载项，插引文时保持 Zotero 在运行。",
     "pr.org.text":
       "上述项目由 GenePad 主项目孵化，并按同一标准维护；AAV 文献助手为官方托管的在线服务。开源项目的源码与进展请访问 GitHub 组织主页，欢迎提交 Issue 反馈。",
 
@@ -1126,7 +1133,7 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "pr.eyebrow": "Ecosystem Projects",
     "pr.title": "GenePad Ecosystem Projects",
     "pr.lead":
-      "Around the molecular cloning and literature workflows, GenePad maintains a number of independent projects — from the Zotero AI plugin for literature libraries, a traceable plasmid common-features library and a tissue-specific codon usage pipeline to a literature Q&A assistant for AAV research. Each project stands alone and can be used separately, aiming to reduce repeated work for researchers and developers.",
+      "Around the molecular cloning and literature workflows, GenePad maintains a number of independent projects — from the Zotero AI plugin for literature libraries, its companion plugin restoring Zotero citations in WPS Writer, a traceable plasmid common-features library and a tissue-specific codon usage pipeline to a literature Q&A assistant for AAV research. Each project stands alone and can be used separately, aiming to reduce repeated work for researchers and developers.",
     "pr.specs": "Specifications",
     "pr.zt.head": "Zotero AI Plugin",
     "pr.zt.title": "AI literature assistant inside Zotero",
@@ -1156,6 +1163,13 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "pr.aav.featsTitle": "Highlights",
     "pr.aav.usage":
       "Open aav.genepad.cn in your browser and ask in plain language to start querying; the tool is officially hosted by GenePad and iterated online — no installation required.",
+    "pr.wc.head": "WPS Citation Plugin",
+    "pr.wc.title": "Zotero citations in WPS Writer",
+    "pr.wc.desc":
+      "An open-source plugin that adds WPS Writer citation support to Zotero: the official word-processor integrations cover only Word, LibreOffice and Google Docs — this plugin fills in WPS. Once installed, a \"zotero citation in WPS\" tab appears in the WPS ribbon and mirrors the Word workflow. Split out of the dsh-in-zotero project.",
+    "pr.wc.featsTitle": "Highlights",
+    "pr.wc.usage":
+      "Download the .xpi from GitHub Releases and install it from file via Zotero → Tools → Plugins; the plugin detects the local WPS installation and installs the add-in automatically on startup — keep Zotero running while inserting citations.",
     "pr.org.text":
       "These projects are incubated by the main GenePad project and maintained to the same standard; the AAV Literature Assistant is an officially hosted online service. For the source code and progress of the open-source projects, visit the GitHub organization — issues and feedback are welcome.",
 
