@@ -306,35 +306,30 @@ const ja: Record<TKey, ReactNode> = {
   "pr.lead":
     "分子クローニングと文献ワークフローをめぐり、GenePad はいくつかの独立したプロジェクトを保守しています：文献ライブラリ向けの Zotero AI プラグイン、WPS Writer への Zotero 引用を復活させる姉妹プラグイン、配列の出典をすべてたどれるプラスミッド汎用要素ライブラリ、組織特異的なコドン統計パイプライン、そして AAV 研究のための文献 Q&A アシスタント。各プロジェクトは本プログラムから独立しており、単独で取り出して利用できます。研究者や開発者の重複作業を減らすことを目指しています。",
   "pr.specs": "データ仕様",
-  "pr.zt.head": "Zotero AI プラグイン",
   "pr.zt.title": "Zotero 内の AI 文献アシスタント",
   "pr.zt.desc":
     "DeepSeek（dsh）を Zotero に組み込むオープンソースプラグイン：Zotero 内蔵の AI チャットウィンドウ、文献ごとに紐付くリーディングアシスタント、選択範囲のストリーミング翻訳、AI によるメタデータ再取得に加え、実引用フィールド付きの Word 文書を AI が直接書き出せます。すべてのライブラリ変更は Zotero 自身の API を通じて行われます。",
   "pr.zt.featsTitle": "特長",
   "pr.zt.usage":
     "Zotero → ツール → プラグインからファイルを指定して .xpi をインストールすると始められます。本サイトから直接ダウンロードでき、詳しい機能紹介は専用ページをご覧ください。",
-  "pr.cf.head": "プラスミッド汎用要素ライブラリ",
   "pr.cf.title": "プラスミッド構築用の汎用要素配列ライブラリ",
   "pr.cf.desc":
     "NCBI の参照元プラスミッドから 1 件ずつ整理・照合した、再利用できる要素配列ライブラリ。各要素には NCBI アクセッション番号と参照プラスミッド名が記録されており、配列の由来を 1 件ずつたどれます。プラスミッド解析ソフトに読み込めば、マップを開くだけでこれらの定番要素が自動認識されます。",
   "pr.cf.catsTitle": "20 の分類を網羅",
   "pr.cf.usage":
     "genbank/ 以下の .gb を SnapGene や Benchling の common features ライブラリに読み込めば、任意のプラスミッドマップを開いたときにこれらの要素が自動認識されます。fasta/ 以下の .fa は BLAST 検索にそのまま使えます。",
-  "pr.ca.head": "組織特異的コドンアトラス",
   "pr.ca.title": "ヒト組織特異的コドンアトラス",
   "pr.ca.desc":
     "独立に実装した統計パイプライン：公開されている GTEx 遺伝子発現と GENCODE 注釈を入力とし、組織の発現量で重み付けして、ヒトの各組織のコドン使用表を再構築します。コドン最適化と異種発現の設計に使える、再現可能で検証できる組織特異的参照データを提供し、ライセンス制約のある他社製の完成表への依存を避けられます。",
   "pr.ca.metricsTitle": "出力される指標",
   "pr.ca.usage":
     "python scripts/build_atlas.py が GTEx / GENCODE の入力から全組織の表を再構築し、check_release.py と package_release.py がリリース前の検証とパッケージ化を担います。",
-  "pr.aav.head": "AAV 文献アシスタント",
   "pr.aav.title": "AAV 研究のためのオンライン文献 Q&A ツール",
   "pr.aav.desc":
     "アデノ随伴ウイルス（AAV）研究向けのオンライン文献 Q&A ツール。対話形式で AAV 関連文献の重要な情報を照会でき、文献調査やベクター設計を支援します。ブラウザーでそのまま使え、インストールは不要で、GenePad 本体とは独立して動作します。",
   "pr.aav.featsTitle": "ツールの特長",
   "pr.aav.usage":
     "ブラウザーで aav.genepad.cn を開き、自然な言葉で質問するだけで照会を始められます。GenePad が公式にホストし、オンラインで更新されるため、インストールは不要です。",
-  "pr.wc.head": "WPS 引用プラグイン",
   "pr.wc.title": "WPS Writer で Zotero 引用を使う",
   "pr.wc.desc":
     "Zotero に WPS Writer（WPS 文字）向けの引用連携を追加するオープンソースプラグイン。公式のワープロ連携は Word・LibreOffice・Google Docs のみが対象ですが、このプラグインが WPS を補います。インストールすると WPS のリボンに「zotero citation in WPS」タブが現れ、操作は Word 版と同じです。dsh-in-zotero プロジェクトから独立しました。",

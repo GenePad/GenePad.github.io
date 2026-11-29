@@ -322,24 +322,8 @@ export default function Projects() {
           {t("pr.lead")}
         </SectionHead>
 
-        {/* 01 · Zotero AI 插件 */}
+        {/* Zotero AI 插件 */}
         <section className="mb-16">
-          <Reveal>
-            <div className="mb-8 flex items-end justify-between gap-6 border-t-2 border-ink pt-6">
-              <h2 className="flex items-baseline gap-4">
-                <span className="font-mono text-[12px] font-medium tracking-[0.2em] text-gfp-deep">
-                  01
-                </span>
-                <span className="text-[24px] font-bold leading-none tracking-tight md:text-[30px]">
-                  {t("pr.zt.head")}
-                </span>
-              </h2>
-              <span className="hidden pb-1 font-mono text-[11px] tracking-[0.3em] uppercase text-ink/45 sm:block">
-                DSH-IN-ZOTERO
-              </span>
-            </div>
-          </Reveal>
-
           <Reveal>
             <article className="border border-line bg-paper">
               <div className="border-b border-line p-6 md:p-8">
@@ -347,9 +331,9 @@ export default function Projects() {
                   DEEPSEEK DSH × ZOTERO · 21 TOOLS · MIT OPEN SOURCE
                 </span>
                 <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1.5">
-                  <h3 className="text-[22px] font-bold tracking-tight md:text-[26px]">
+                  <h2 className="text-[22px] font-bold tracking-tight md:text-[26px]">
                     <TitleEntry href={rootHref("dsh-in-zotero")}>{t("pr.zt.title")}</TitleEntry>
-                  </h3>
+                  </h2>
                   <span className="font-mono text-[12px] text-ink/50">dsh-in-zotero</span>
                   <span className="border border-gfp-deep/40 px-1.5 py-0.5 font-mono text-[9.5px] tracking-[0.14em] text-gfp-deep">
                     MIT · OPEN SOURCE
@@ -409,24 +393,8 @@ export default function Projects() {
           </Reveal>
         </section>
 
-        {/* 02 · WPS 引文插件 */}
+        {/* WPS 引文插件 */}
         <section className="mb-16">
-          <Reveal>
-            <div className="mb-8 flex items-end justify-between gap-6 border-t-2 border-ink pt-6">
-              <h2 className="flex items-baseline gap-4">
-                <span className="font-mono text-[12px] font-medium tracking-[0.2em] text-gfp-deep">
-                  02
-                </span>
-                <span className="text-[24px] font-bold leading-none tracking-tight md:text-[30px]">
-                  {t("pr.wc.head")}
-                </span>
-              </h2>
-              <span className="hidden pb-1 font-mono text-[11px] tracking-[0.3em] uppercase text-ink/45 sm:block">
-                WPS CITATION
-              </span>
-            </div>
-          </Reveal>
-
           <Reveal>
             <article className="border border-line bg-paper">
               <div className="border-b border-line p-6 md:p-8">
@@ -434,11 +402,11 @@ export default function Projects() {
                   ZOTERO × WPS WRITER · CITATIONS &amp; BIBLIOGRAPHY · MIT OPEN SOURCE
                 </span>
                 <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1.5">
-                  <h3 className="text-[22px] font-bold tracking-tight md:text-[26px]">
+                  <h2 className="text-[22px] font-bold tracking-tight md:text-[26px]">
                     <TitleEntry href={WC_REPO} ext>
                       {t("pr.wc.title")}
                     </TitleEntry>
-                  </h3>
+                  </h2>
                   <span className="font-mono text-[12px] text-ink/50">wps-citation</span>
                   <span className="border border-gfp-deep/40 px-1.5 py-0.5 font-mono text-[9.5px] tracking-[0.14em] text-gfp-deep">
                     MIT · OPEN SOURCE
@@ -491,24 +459,8 @@ export default function Projects() {
           </Reveal>
         </section>
 
-        {/* 03 · AAV 文献助手 */}
+        {/* AAV 文献助手 */}
         <section className="mb-16">
-          <Reveal>
-            <div className="mb-8 flex items-end justify-between gap-6 border-t-2 border-ink pt-6">
-              <h2 className="flex items-baseline gap-4">
-                <span className="font-mono text-[12px] font-medium tracking-[0.2em] text-gfp-deep">
-                  03
-                </span>
-                <span className="text-[24px] font-bold leading-none tracking-tight md:text-[30px]">
-                  {t("pr.aav.head")}
-                </span>
-              </h2>
-              <span className="hidden pb-1 font-mono text-[11px] tracking-[0.3em] uppercase text-ink/45 sm:block">
-                AAV ASSISTANT
-              </span>
-            </div>
-          </Reveal>
-
           <Reveal>
             <article className="border border-line bg-paper">
               <div className="border-b border-line p-6 md:p-8">
@@ -516,11 +468,11 @@ export default function Projects() {
                   LITERATURE Q&amp;A · CONVERSATIONAL · ONLINE
                 </span>
                 <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1.5">
-                  <h3 className="text-[22px] font-bold tracking-tight md:text-[26px]">
+                  <h2 className="text-[22px] font-bold tracking-tight md:text-[26px]">
                     <TitleEntry href={AAV_URL} ext>
                       {t("pr.aav.title")}
                     </TitleEntry>
-                  </h3>
+                  </h2>
                   <span className="font-mono text-[12px] text-ink/50">aav.genepad.cn</span>
                   <span className="border border-line-strong px-1.5 py-0.5 font-mono text-[9.5px] tracking-[0.14em] text-ink/55">
                     ONLINE SERVICE
@@ -575,24 +527,8 @@ export default function Projects() {
           </Reveal>
         </section>
 
-        {/* 04 · 质粒通用元件库 */}
+        {/* 质粒通用元件库 */}
         <section className="mb-16">
-          <Reveal>
-            <div className="mb-8 flex items-end justify-between gap-6 border-t-2 border-ink pt-6">
-              <h2 className="flex items-baseline gap-4">
-                <span className="font-mono text-[12px] font-medium tracking-[0.2em] text-gfp-deep">
-                  04
-                </span>
-                <span className="text-[24px] font-bold leading-none tracking-tight md:text-[30px]">
-                  {t("pr.cf.head")}
-                </span>
-              </h2>
-              <span className="hidden pb-1 font-mono text-[11px] tracking-[0.3em] uppercase text-ink/45 sm:block">
-                COMMON FEATURES
-              </span>
-            </div>
-          </Reveal>
-
           <Reveal>
             <article className="border border-line bg-paper">
               <div className="border-b border-line p-6 md:p-8">
@@ -600,11 +536,11 @@ export default function Projects() {
                   266 ELEMENTS · 20 CATEGORIES · GENBANK + FASTA
                 </span>
                 <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1.5">
-                  <h3 className="text-[22px] font-bold tracking-tight md:text-[26px]">
+                  <h2 className="text-[22px] font-bold tracking-tight md:text-[26px]">
                     <TitleEntry href={CF_REPO} ext>
                       {t("pr.cf.title")}
                     </TitleEntry>
-                  </h3>
+                  </h2>
                   <span className="font-mono text-[12px] text-ink/50">genepad-commonfeatures</span>
                   <span className="border border-gfp-deep/40 px-1.5 py-0.5 font-mono text-[9.5px] tracking-[0.14em] text-gfp-deep">
                     MIT
@@ -667,24 +603,8 @@ export default function Projects() {
           </Reveal>
         </section>
 
-        {/* 05 · 组织特异性密码子图谱 */}
+        {/* 组织特异性密码子图谱 */}
         <section className="mb-16">
-          <Reveal>
-            <div className="mb-8 flex items-end justify-between gap-6 border-t-2 border-ink pt-6">
-              <h2 className="flex items-baseline gap-4">
-                <span className="font-mono text-[12px] font-medium tracking-[0.2em] text-gfp-deep">
-                  05
-                </span>
-                <span className="text-[24px] font-bold leading-none tracking-tight md:text-[30px]">
-                  {t("pr.ca.head")}
-                </span>
-              </h2>
-              <span className="hidden pb-1 font-mono text-[11px] tracking-[0.3em] uppercase text-ink/45 sm:block">
-                CODON ATLAS
-              </span>
-            </div>
-          </Reveal>
-
           <Reveal>
             <article className="border border-line bg-paper">
               <div className="border-b border-line p-6 md:p-8">
@@ -692,11 +612,11 @@ export default function Projects() {
                   GTEX V8 · GENCODE 50 · EXPRESSION-WEIGHTED
                 </span>
                 <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1.5">
-                  <h3 className="text-[22px] font-bold tracking-tight md:text-[26px]">
+                  <h2 className="text-[22px] font-bold tracking-tight md:text-[26px]">
                     <TitleEntry href={CA_REPO} ext>
                       {t("pr.ca.title")}
                     </TitleEntry>
-                  </h3>
+                  </h2>
                   <span className="font-mono text-[12px] text-ink/50">GenePadCodonAtlas</span>
                   <span className="border border-line-strong px-1.5 py-0.5 font-mono text-[9.5px] tracking-[0.14em] text-ink/55">
                     SOURCE-AVAILABLE · PROPRIETARY

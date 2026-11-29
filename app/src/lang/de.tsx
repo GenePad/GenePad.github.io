@@ -305,35 +305,30 @@ const de: Record<TKey, ReactNode> = {
   "pr.lead":
     "Rund um die Workflows für molekulare Klonierung und Literaturarbeit pflegt GenePad mehrere eigenständige Projekte — vom Zotero-KI-Plugin für Literaturbibliotheken und dem Begleit-Plugin, das Zotero-Zitate in WPS Writer nachrüstet, über eine nachvollziehbare Bibliothek allgemeiner Plasmid-Elemente und eine Pipeline für gewebespezifische Codon-Statistiken bis zu einem Literatur-Frage-Antwort-Assistenten für die AAV-Forschung. Jedes Projekt steht für sich und lässt sich separat nutzen, um Forschenden und Entwicklern wiederkehrende Arbeit abzunehmen.",
   "pr.specs": "Datenspezifikationen",
-  "pr.zt.head": "Zotero-KI-Plugin",
   "pr.zt.title": "KI-Literaturassistent in Zotero",
   "pr.zt.desc":
     "Ein Open-Source-Plugin, das DeepSeek (dsh) in Zotero integriert: eingebettetes KI-Chat-Fenster, ein Leseassistent pro Artikel, Streaming-Übersetzung von Textauswahlen und KI-gestütztes erneutes Abrufen von Metadaten, dazu KI-geschriebene Word-Dokumente mit echten Zitatfeldern. Alle Bibliotheksänderungen laufen über Zoteros eigene Schnittstellen.",
   "pr.zt.featsTitle": "Highlights",
   "pr.zt.usage":
     "Installieren Sie die .xpi in Zotero über Tools → Plugins aus einer Datei, um loszulegen; der direkte Download erfolgt über diese Seite, eine ausführliche Vorstellung finden Sie auf der Übersichtsseite.",
-  "pr.cf.head": "Allgemeine Plasmid-Elemente",
   "pr.cf.title": "Sequenzbibliothek allgemeiner Elemente für die Plasmidkonstruktion",
   "pr.cf.desc":
     "Eine wiederverwendbare Elementbibliothek, Eintrag für Eintrag aus NCBI-Referenzplasmiden zusammengestellt und geprüft. Jedes Element hält seine NCBI-Akzession und das Referenzplasmid fest, sodass sich jede Sequenz bis zur Quelle zurückverfolgen lässt. Einmal in Plasmid-Software importiert, werden diese verbreiteten Elemente auf jeder geöffneten Karte automatisch erkannt.",
   "pr.cf.catsTitle": "20 abgedeckte Kategorien",
   "pr.cf.usage":
     "Die .gb-Dateien unter genbank/ in die Common-Features-Bibliothek von SnapGene oder Benchling importieren — ab dann werden diese Elemente auf jeder geöffneten Plasmidkarte automatisch annotiert; die .fa-Dateien unter fasta/ eignen sich direkt für BLAST-Vergleiche.",
-  "pr.ca.head": "Gewebespezifischer Codon-Atlas",
   "pr.ca.title": "Gewebespezifischer Codon-Atlas des Menschen",
   "pr.ca.desc":
     "Eine eigenständig implementierte statistische Pipeline: Mit öffentlichen GTEx-Genexpressionsdaten und GENCODE-Annotationen als Input, gewichtet nach Gewebeexpression, erstellt sie für jedes menschliche Gewebe eine Codon-Usage-Tabelle — eine reproduzierbare, überprüfbare, gewebespezifische Referenz für Codon-Optimierung und das Design heterologer Expression, ohne Abhängigkeit von Tabellen Dritter mit restriktiver Lizenzierung.",
   "pr.ca.metricsTitle": "Ausgabe-Metriken",
   "pr.ca.usage":
     "python scripts/build_atlas.py erstellt alle Gewebetabellen aus den GTEx-/GENCODE-Eingaben neu; check_release.py und package_release.py übernehmen Validierung und Paketierung vor der Veröffentlichung.",
-  "pr.aav.head": "AAV-Literaturassistent",
   "pr.aav.title": "Online-Literatur-Fragen-und-Antworten-Tool für die AAV-Forschung",
   "pr.aav.desc":
     "Ein Online-Frage-Antwort-Tool zur Literatur für die Forschung zu adeno-assoziierten Viren (AAV): Zentrale Informationen aus der AAV-Literatur im Dialog abfragen — hilfreich für Literaturrecherche und Vektordesign. Läuft direkt im Browser, ohne Installation, und unabhängig vom GenePad-Hauptprogramm.",
   "pr.aav.featsTitle": "Highlights",
   "pr.aav.usage":
     "Einfach aav.genepad.cn im Browser öffnen und in natürlicher Sprache fragen — die Recherche kann beginnen; das Tool wird offiziell von GenePad gehostet und online weiterentwickelt, eine Installation ist nicht erforderlich.",
-  "pr.wc.head": "WPS-Zitat-Plugin",
   "pr.wc.title": "Zotero-Zitate in WPS Writer",
   "pr.wc.desc":
     "Ein Open-Source-Plugin, das Zotero die Zitat-Integration für WPS Writer nachrüstet: Die offiziellen Textverarbeitungs-Integrationen decken nur Word, LibreOffice und Google Docs ab — dieses Plugin schließt WPS an. Nach der Installation erscheint ein Reiter „zotero citation in WPS“ im WPS-Menüband, bedient wie in Word. Aus dem Projekt dsh-in-zotero ausgegründet.",

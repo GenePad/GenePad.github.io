@@ -316,35 +316,30 @@ const zhDict = {
     "pr.lead":
       "围绕分子克隆与文献工作流，GenePad 维护若干独立项目：从面向文献库的 Zotero AI 插件、为 WPS 文字补全引文集成的 Zotero 插件、可溯源的质粒通用元件库、组织特异性密码子统计管线，到面向 AAV 研究的文献问答助手。各项目与主程序相互独立，可单独取用，旨在为科研工作者与开发者减少重复性工作。",
     "pr.specs": "数据规格",
-    "pr.zt.head": "Zotero AI 插件",
     "pr.zt.title": "Zotero 里的 AI 文献助手",
     "pr.zt.desc":
       "将 DeepSeek（dsh）接入 Zotero 的开源插件：提供内嵌 AI 会话窗、按文献绑定的阅读助手、划词流式翻译与 AI 重新获取元数据，并支持 AI 生成基于实时引文域的 Word 文档。所有文库写入均经 Zotero 官方接口完成。",
     "pr.zt.featsTitle": "功能亮点",
     "pr.zt.usage":
       "经 Zotero → 工具 → 插件从文件安装 .xpi 即可使用；本站提供直链下载，完整功能介绍参见专门页面。",
-    "pr.cf.head": "质粒通用元件库",
     "pr.cf.title": "质粒构建通用元件序列库",
     "pr.cf.desc":
       "从 NCBI 源参考质粒中逐条整理与核对的可复用元件序列库。每条元件均记录 NCBI 登录号与参考质粒名，序列来源可逐条回溯。导入质粒软件后，打开图谱即可自动识别这些常见元件。",
     "pr.cf.catsTitle": "20 个覆盖分类",
     "pr.cf.usage":
       "将 genbank/ 下的 .gb 导入 SnapGene 或 Benchling 的 common features 库，打开任意质粒图即可自动识别这些元件；fasta/ 下的 .fa 可直接用于 BLAST 比对。",
-    "pr.ca.head": "组织特异性密码子图谱",
     "pr.ca.title": "人类组织特异性密码子图谱",
     "pr.ca.desc":
       "独立实现的统计管线：以公开的 GTEx 基因表达与 GENCODE 注释为上游，按组织表达量加权，为人体每个组织重建密码子使用表，为密码子优化与异源表达设计提供可复现、可审查的组织特异性参考，避免依赖授权受限的第三方成品表。",
     "pr.ca.metricsTitle": "输出指标",
     "pr.ca.usage":
       "python scripts/build_atlas.py 按 GTEx / GENCODE 输入重建全部组织表；check_release.py 与 package_release.py 负责发布前校验与打包。",
-    "pr.aav.head": "AAV 文献助手",
     "pr.aav.title": "AAV 文献问答在线工具",
     "pr.aav.desc":
       "面向腺相关病毒（AAV）研究的在线文献问答工具：以对话方式查询 AAV 相关文献中的关键信息，辅助文献调研与载体设计。浏览器直接使用，无需安装，与 GenePad 主程序相互独立。",
     "pr.aav.featsTitle": "工具特性",
     "pr.aav.usage":
       "在浏览器中打开 aav.genepad.cn，用自然语言提问即可开始查询；工具由 GenePad 官方托管、在线迭代，无需安装。",
-    "pr.wc.head": "WPS 引文插件",
     "pr.wc.title": "在 WPS 文字中插入 Zotero 引文",
     "pr.wc.desc":
       "为 Zotero 补上 WPS 文字（WPS Writer）引文集成的开源插件：官方文字处理集成只覆盖 Word、LibreOffice 与 Google Docs，本插件把 WPS 补上。装好后 WPS 功能区多出「zotero citation in WPS」选项卡，用法与 Word 版一致。由 dsh-in-zotero 项目独立而来。",
@@ -1135,35 +1130,30 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "pr.lead":
       "Around the molecular cloning and literature workflows, GenePad maintains a number of independent projects — from the Zotero AI plugin for literature libraries, its companion plugin restoring Zotero citations in WPS Writer, a traceable plasmid common-features library and a tissue-specific codon usage pipeline to a literature Q&A assistant for AAV research. Each project stands alone and can be used separately, aiming to reduce repeated work for researchers and developers.",
     "pr.specs": "Specifications",
-    "pr.zt.head": "Zotero AI Plugin",
     "pr.zt.title": "AI literature assistant inside Zotero",
     "pr.zt.desc":
       "An open-source plugin that integrates DeepSeek (dsh) into Zotero: an embedded AI chat window, a per-article reader assistant, streaming selection translation, and AI metadata refetch, plus AI-generated Word documents with live citation fields. All library writes go through Zotero's own APIs.",
     "pr.zt.featsTitle": "Highlights",
     "pr.zt.usage":
       "Install the .xpi from file via Zotero → Tools → Plugins to get started; download it directly from this site, and refer to the overview page for the complete feature description.",
-    "pr.cf.head": "Plasmid Common Features",
     "pr.cf.title": "Common feature sequence library for plasmid construction",
     "pr.cf.desc":
       "A reusable element library assembled and cross-checked entry by entry from NCBI source reference plasmids. Every element records its NCBI accession and reference plasmid, so each sequence can be traced to its origin. Once imported into plasmid software, these common elements are recognized automatically on any map you open.",
     "pr.cf.catsTitle": "20 categories covered",
     "pr.cf.usage":
       "Import the .gb files under genbank/ into the common features library of SnapGene or Benchling, and these elements are auto-annotated on any plasmid map you open; the .fa files under fasta/ can be used directly for BLAST.",
-    "pr.ca.head": "Tissue-specific Codon Atlas",
     "pr.ca.title": "Human Tissue-Specific Codon Atlas",
     "pr.ca.desc":
       "An independently implemented statistical pipeline: using public GTEx gene expression and GENCODE annotations as inputs, weighted by tissue expression, it rebuilds a codon usage table for every human tissue — a reproducible, auditable tissue-specific reference for codon optimization and heterologous expression design, without depending on third-party tables under restrictive licensing.",
     "pr.ca.metricsTitle": "Output metrics",
     "pr.ca.usage":
       "python scripts/build_atlas.py rebuilds every tissue table from GTEx / GENCODE inputs; check_release.py and package_release.py handle pre-release validation and packaging.",
-    "pr.aav.head": "AAV Literature Assistant",
     "pr.aav.title": "Online literature Q&A for AAV research",
     "pr.aav.desc":
       "An online literature Q&A tool for adeno-associated virus (AAV) research: query key facts from the AAV literature conversationally to support literature surveys and vector design. It runs in the browser with nothing to install and stands apart from the main GenePad app.",
     "pr.aav.featsTitle": "Highlights",
     "pr.aav.usage":
       "Open aav.genepad.cn in your browser and ask in plain language to start querying; the tool is officially hosted by GenePad and iterated online — no installation required.",
-    "pr.wc.head": "WPS Citation Plugin",
     "pr.wc.title": "Zotero citations in WPS Writer",
     "pr.wc.desc":
       "An open-source plugin that adds WPS Writer citation support to Zotero: the official word-processor integrations cover only Word, LibreOffice and Google Docs — this plugin fills in WPS. Once installed, a \"zotero citation in WPS\" tab appears in the WPS ribbon and mirrors the Word workflow. Split out of the dsh-in-zotero project.",

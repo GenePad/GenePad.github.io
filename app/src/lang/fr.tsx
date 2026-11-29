@@ -314,35 +314,30 @@ const fr: Record<TKey, ReactNode> = {
   "pr.lead":
     "Autour des flux de travail de clonage moléculaire et de gestion documentaire, GenePad maintient plusieurs projets indépendants — du plugin IA Zotero pour les bibliothèques de littérature et du plugin compagnon qui restaure les citations Zotero dans WPS Writer, d’une bibliothèque d’éléments plasmidiques communs traçables et d’un pipeline de statistiques d’usage des codons spécifique aux tissus à un assistant de questions-réponses sur la littérature pour la recherche AAV. Chaque projet se suffit à lui-même et peut être utilisé séparément, dans le but d’alléger le travail répétitif des chercheurs et des développeurs.",
   "pr.specs": "Spécifications",
-  "pr.zt.head": "Plugin IA pour Zotero",
   "pr.zt.title": "Assistant de littérature IA dans Zotero",
   "pr.zt.desc":
     "Un plugin open source qui intègre DeepSeek (dsh) dans Zotero : fenêtre de chat IA intégrée, assistant de lecture lié à chaque article, traduction en continu de la sélection et récupération des métadonnées par IA, ainsi que la rédaction par l’IA de documents Word avec de vrais champs de citation. Toutes les modifications de la bibliothèque passent par les API propres de Zotero.",
   "pr.zt.featsTitle": "Points forts",
   "pr.zt.usage":
     "Installez le .xpi depuis un fichier via Zotero → Tools → Plugins pour commencer ; le téléchargement direct se fait depuis ce site et la présentation complète se trouve sur la page dédiée.",
-  "pr.cf.head": "Éléments plasmidiques communs",
   "pr.cf.title": "Bibliothèque de séquences d’éléments communs pour la construction plasmidique",
   "pr.cf.desc":
     "Une bibliothèque d’éléments réutilisables, dressée et vérifiée entrée par entrée à partir de plasmides de référence NCBI. Chaque élément enregistre son numéro d’accession NCBI et son plasmide de référence, si bien que chaque séquence peut être retracée jusqu’à sa source. Une fois la bibliothèque importée dans un logiciel de plasmides, ces éléments courants sont reconnus automatiquement sur toute carte ouverte.",
   "pr.cf.catsTitle": "20 catégories couvertes",
   "pr.cf.usage":
     "Importez les fichiers .gb de genbank/ dans la bibliothèque « common features » de SnapGene ou Benchling : ces éléments sont annotés automatiquement sur toute carte de plasmide ouverte ; les fichiers .fa de fasta/ servent directement aux alignements BLAST.",
-  "pr.ca.head": "Atlas des codons spécifique aux tissus",
   "pr.ca.title": "Atlas humain des codons spécifique aux tissus",
   "pr.ca.desc":
     "Un pipeline statistique implémenté de façon indépendante : à partir des données publiques d’expression génique GTEx et des annotations GENCODE, pondérées par l’expression tissulaire, il reconstruit une table d’usage des codons pour chaque tissu humain — une référence spécifique aux tissus reproductible et vérifiable pour l’optimisation des codons et la conception d’expression hétérologue, sans dépendre de tables tierces à la licence restrictive.",
   "pr.ca.metricsTitle": "Indicateurs de sortie",
   "pr.ca.usage":
     "python scripts/build_atlas.py reconstruit toutes les tables tissulaires à partir des entrées GTEx / GENCODE ; check_release.py et package_release.py assurent la validation avant publication et l’empaquetage.",
-  "pr.aav.head": "Assistant de littérature AAV",
   "pr.aav.title": "Questions-réponses en ligne sur la littérature pour la recherche AAV",
   "pr.aav.desc":
     "Un outil en ligne de questions-réponses sur la littérature pour la recherche sur le virus adéno-associé (AAV) : interrogez en mode conversationnel les informations clés de la littérature sur les AAV, pour les revues de littérature et la conception de vecteurs. Il s’utilise directement dans le navigateur, sans installation, et reste indépendant du programme principal GenePad.",
   "pr.aav.featsTitle": "Points forts",
   "pr.aav.usage":
     "Ouvrez aav.genepad.cn dans votre navigateur et posez vos questions en langage naturel pour lancer la recherche ; l’outil est hébergé officiellement par GenePad et mis à jour en ligne — aucune installation requise.",
-  "pr.wc.head": "Plugin de citations WPS",
   "pr.wc.title": "Les citations Zotero dans WPS Writer",
   "pr.wc.desc":
     "Un plugin open source qui ajoute à Zotero la prise en charge des citations dans WPS Writer : les intégrations officielles de traitement de texte ne couvrent que Word, LibreOffice et Google Docs — ce plugin comble le manque pour WPS. Une fois installé, un onglet « zotero citation in WPS » apparaît dans le ruban de WPS et reproduit le flux Word. Issu du projet dsh-in-zotero.",

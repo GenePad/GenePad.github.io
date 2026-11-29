@@ -302,35 +302,30 @@ const ko: Record<TKey, ReactNode> = {
   "pr.lead":
     "분자 클로닝과 문헌 워크플로를 중심으로 GenePad는 여러 독립 프로젝트를 관리합니다. 문헌 라이브러리용 Zotero AI 플러그인, WPS Writer에 Zotero 인용을 복원하는 자매 플러그인, 출처를 추적할 수 있는 플라스미드 공통 요소 라이브러리와 조직 특이적 코돈 사용 통계 파이프라인부터 AAV 연구를 위한 문헌 Q&A 어시스턴트까지, 각 프로젝트는 메인 프로그램과 독립적이며 따로 가져다 쓸 수 있습니다. 연구자와 개발자의 반복 작업을 줄이는 것이 목표입니다.",
   "pr.specs": "데이터 사양",
-  "pr.zt.head": "Zotero AI 플러그인",
   "pr.zt.title": "Zotero 안의 AI 문헌 어시스턴트",
   "pr.zt.desc":
     "DeepSeek(dsh)를 Zotero에 통합하는 오픈소스 플러그인: Zotero 내장 AI 채팅 창, 문헌별로 바인딩되는 리더 어시스턴트, 선택 영역 스트리밍 번역, AI 메타데이터 재획득과 함께, AI가 실시간 인용 필드가 포함된 Word 문서를 직접 작성할 수 있습니다. 모든 라이브러리 변경은 Zotero 자체 API를 통해 이루어집니다.",
   "pr.zt.featsTitle": "주요 기능",
   "pr.zt.usage":
     "Zotero → 도구 → 플러그인에서 파일로 .xpi를 설치하면 바로 시작할 수 있습니다. 이 사이트에서 직접 다운로드할 수 있으며, 자세한 기능 소개는 전용 페이지를 참고하세요.",
-  "pr.cf.head": "플라스미드 공통 요소 라이브러리",
   "pr.cf.title": "플라스미드 구축용 공통 요소 서열 라이브러리",
   "pr.cf.desc":
     "NCBI 소스 참조 플라스미드에서 항목별로 정리하고 검증한 재사용 가능한 요소 서열 라이브러리입니다. 모든 요소에 NCBI 액세션 번호와 참조 플라스미드 이름이 기록되어 있어 각 서열의 출처를 항목 단위로 추적할 수 있습니다. 플라스미드 소프트웨어로 가져온 뒤 맵을 열면 이러한 공통 요소가 자동으로 인식됩니다.",
   "pr.cf.catsTitle": "20개 카테고리 커버",
   "pr.cf.usage":
     "genbank/ 아래의 .gb 파일을 SnapGene이나 Benchling의 common features 라이브러리로 가져오면, 어떤 플라스미드 맵을 열어도 이 요소들이 자동 주석됩니다. fasta/ 아래의 .fa 파일은 BLAST 비교에 바로 쓸 수 있습니다.",
-  "pr.ca.head": "조직 특이적 코돈 지도",
   "pr.ca.title": "인간 조직 특이적 코돈 지도",
   "pr.ca.desc":
     "독자적으로 구현한 통계 파이프라인: 공개된 GTEx 유전자 발현과 GENCODE 주석을 입력으로 사용하고 조직 발현량으로 가중치를 부여해, 인체 조직마다 코돈 사용 표를 재구축합니다. 코돈 최적화와 이종 발현 설계를 위한 재현 가능하고 검증 가능한 조직 특이적 참조를 제공하며, 라이선스 제한이 있는 서드파티 기성 참조표에 의존하지 않습니다.",
   "pr.ca.metricsTitle": "출력 지표",
   "pr.ca.usage":
     "python scripts/build_atlas.py가 GTEx / GENCODE 입력으로 모든 조직 표를 재구축하며, check_release.py와 package_release.py가 릴리스 전 검증과 패키징을 담당합니다.",
-  "pr.aav.head": "AAV 문헌 어시스턴트",
   "pr.aav.title": "AAV 연구용 온라인 문헌 Q&A 도구",
   "pr.aav.desc":
     "아데노 연관 바이러스(AAV) 연구를 위한 온라인 문헌 Q&A 도구입니다. 대화형으로 AAV 관련 문헌의 핵심 정보를 조회하여 문헌 조사와 벡터 설계를 돕습니다. 브라우저에서 바로 사용하며 설치가 필요 없고, GenePad 본체와 독립적으로 동작합니다.",
   "pr.aav.featsTitle": "도구 특징",
   "pr.aav.usage":
     "브라우저에서 aav.genepad.cn을 열고 자연어로 질문하면 바로 조회를 시작할 수 있습니다. GenePad가 공식 호스팅하고 온라인으로 업데이트되므로 설치가 필요 없습니다.",
-  "pr.wc.head": "WPS 인용 플러그인",
   "pr.wc.title": "WPS Writer에서 Zotero 인용 사용",
   "pr.wc.desc":
     "Zotero에 WPS Writer(워드프로세서) 인용 연동을 추가하는 오픈소스 플러그인입니다. 공식 워드프로세서 연동은 Word, LibreOffice, Google Docs만 지원하는데, 이 플러그인이 WPS를 채웁니다. 설치하면 WPS 리본 메뉴에 「zotero citation in WPS」 탭이 나타나고 사용법은 Word 버전과 같습니다. dsh-in-zotero 프로젝트에서 분리되었습니다.",
