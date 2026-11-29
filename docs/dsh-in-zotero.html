@@ -60,8 +60,8 @@
                 <p class="doc-toc-group">Word 文档</p>
                 <a href="#word">AI 生成带引文的 Word</a>
                 <p class="doc-toc-group">接入与安装</p>
-                <a href="#dsh">标准 dsh 连接</a>
                 <a href="#download">下载与安装</a>
+                <a href="#dsh">标准 dsh 连接</a>
             </aside>
             <div class="doc-content doc-prose">
                 <nav class="doc-breadcrumb"><a href="/projects">生态项目</a> › dsh-in-zotero</nav>
@@ -80,6 +80,12 @@
                         <span class="doc-tag">21 个 zotero_* 工具</span>
                         <span class="doc-tag">中文界面</span>
                     </div>
+                    <p style="margin-top:22px">
+                        <a
+                            href="#download"
+                            style="display:inline-block;padding:12px 26px;border-radius:12px;background:var(--grad-accent);color:var(--on-accent);font-weight:700;font-size:15px;text-decoration:none"
+                        >↓ 前往安装</a>
+                    </p>
                 </div>
 
                 <section class="doc-section" id="overview">
@@ -96,7 +102,7 @@
                         阅读器检索/定位/标注，以及带引文 Word 文档的生成等操作。
                     </p>
                     <ul>
-                        <li><strong>双向接入</strong>：Zotero 端插件内置会话窗；将「标准 dsh 连接」安装至日常使用的 dsh（桌面版热加载即时生效）后，自有 dsh 会话亦可直接操作文库。</li>
+                        <li><strong>双向接入</strong>：Zotero 端插件内置会话窗；在 dsh 插件管理器输入 <code>dsh-in-zotero</code> 安装后，自有 dsh 会话亦可直接操作文库。</li>
                         <li><strong>上下文感知</strong>：助手可感知当前阅读的文献与所在分类，提问基于当前上下文作答。</li>
                         <li><strong>数据安全</strong>：所有文库写入均通过 Zotero 官方接口完成，<strong>不直接读写 <code>zotero.sqlite</code></strong>。</li>
                         <li><strong>自动更新</strong>：每周检查 GitHub Release 并自动升级（境内自动切换 CDN 镜像），可在设置中关闭。</li>
@@ -262,26 +268,6 @@
                     </p>
                 </section>
 
-                <section class="doc-section" id="dsh">
-                    <div class="section-heading">
-                        <p class="eyebrow">Standard dsh Connection</p>
-                        <h2>标准 dsh 连接：在自有 dsh 中操作 Zotero 文库</h2>
-                    </div>
-                    <p>
-                        除内嵌窗口外，亦可将 dsh 端连接件（npm 包 <code>dsh-in-zotero</code>）
-                        安装至日常使用的 <strong>dsh 桌面版</strong>或 <strong>dsh web</strong>：
-                        自有 dsh 会话将自动连接正在运行的 Zotero（自动发现桥接令牌与端口并完成握手，
-                        无需手动配置）；Zotero 端插件缺失时，连接件按内置手册自动补装。
-                        全部 zotero_* 工具与内嵌会话完全一致。
-                    </p>
-                    <p>
-                        安装入口：Zotero → 设置 → dsh-in-zotero → 「标准 dsh 连接」选择目标
-                        （默认 dsh 桌面版，可切换 dsh web）后点「安装」——桌面版
-                        <strong>热加载即时生效</strong>，并随本插件升级自动同步。
-                        亦可在 dsh 插件管理器中直接安装 npm 包，两种方式完全等价。
-                    </p>
-                </section>
-
                 <section class="doc-section" id="download">
                     <div class="section-heading">
                         <p class="eyebrow">Download &amp; Install</p>
@@ -338,7 +324,7 @@
                         <a
                             href="/release/dsh-in-zotero.xpi"
                             download
-                            style="display:inline-block;padding:14px 28px;border-radius:12px;background:var(--grad-accent);color:#fff;font-weight:700;font-size:15px"
+                            style="display:inline-block;padding:14px 28px;border-radius:12px;background:var(--grad-accent);color:var(--on-accent);font-weight:700;font-size:15px"
                         >下载 dsh-in-zotero.xpi（最新版）</a>
                         <a
                             href="https://github.com/Masterchiefm/dsh-in-zotero"
@@ -346,6 +332,18 @@
                             rel="noopener"
                             style="display:inline-block;margin-left:12px;padding:14px 28px;border-radius:12px;border:1px solid var(--line);background:var(--panel);font-weight:700;font-size:15px;color:var(--nav-ink)"
                         >GitHub 仓库（MIT）</a>
+                    </p>
+                </section>
+
+                <section class="doc-section" id="dsh">
+                    <div class="section-heading">
+                        <p class="eyebrow">Standard dsh Connection</p>
+                        <h2>标准 dsh 连接：在自有 dsh 中操作 Zotero 文库</h2>
+                    </div>
+                    <p>
+                        在 <strong>dsh 插件管理器</strong>中直接输入 <code>dsh-in-zotero</code> 回车即可安装：
+                        自有 dsh（桌面版 / web）会话将自动连接正在运行的 Zotero，无需手动配置，
+                        全部 zotero_* 工具与内嵌会话完全一致。
                     </p>
                 </section>
             </div>
