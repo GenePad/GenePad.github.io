@@ -2,7 +2,6 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   Reveal,
   SectionHead,
-  ArrowRight,
   WindowsIcon,
   AppleIcon,
   LinuxIcon,
@@ -12,8 +11,6 @@ import {
 import { useLang } from "../i18n";
 import {
   PLATFORMS,
-  RELEASES_URL,
-  GITEE_RELEASES_URL,
   type PlatformId,
 } from "../download-data";
 
@@ -399,40 +396,14 @@ export default function Download({ index = "06" }: { index?: string }) {
           </Reveal>
         )}
 
-        <div className="mt-12 grid gap-10 lg:grid-cols-2 lg:gap-14">
-          {/* 全部版本 */}
-          <Reveal delay={120}>
-            <div className="space-y-3">
-              <a
-                href={RELEASES_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="group flex items-center justify-between border border-lined px-5 py-4 transition-colors hover:border-gfp"
-              >
-                <span className="block text-[15px] font-bold">{t("dl.releases")}</span>
-                <ArrowRight className="h-4 w-4 text-gfp transition-transform group-hover:translate-x-1" />
-              </a>
-              <a
-                href={GITEE_RELEASES_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="group flex items-center justify-between border border-lined px-5 py-4 transition-colors hover:border-gfp"
-              >
-                <span className="block text-[15px] font-bold">{t("dl.releasesGitee")}</span>
-                <ArrowRight className="h-4 w-4 text-gfp transition-transform group-hover:translate-x-1" />
-              </a>
-            </div>
-          </Reveal>
-
-          {/* 授权 */}
-          <Reveal delay={220}>
-            <div className="border-l-2 border-gfp bg-paper/[0.04] px-5 py-4">
-              <p className="font-mono text-[10px] tracking-[0.22em] text-gfp">{t("dl.licenseTag")}</p>
-              <p className="mt-2.5 text-[13px] leading-7 text-paper/70">{t("dl.license")}</p>
-              <p className="mt-2 text-[13px] leading-7 text-paper/70">{t("dl.license.academic")}</p>
-            </div>
-          </Reveal>
-        </div>
+        {/* 授权 */}
+        <Reveal delay={120} className="mt-12">
+          <div className="border-l-2 border-gfp bg-paper/[0.04] px-5 py-4">
+            <p className="font-mono text-[10px] tracking-[0.22em] text-gfp">{t("dl.licenseTag")}</p>
+            <p className="mt-2.5 text-[13px] leading-7 text-paper/70">{t("dl.license")}</p>
+            <p className="mt-2 text-[13px] leading-7 text-paper/70">{t("dl.license.academic")}</p>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

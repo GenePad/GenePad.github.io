@@ -221,8 +221,6 @@ const fr: Record<TKey, ReactNode> = {
   "dl.spark": "Spark Store",
   "dl.sparkNote":
     "Les utilisateurs des distributions Linux chinoises peuvent aussi installer ou mettre à niveau l’application depuis le Spark Store",
-  "dl.releases": "Toutes les versions (GitHub Releases)",
-  "dl.releasesGitee": "Toutes les versions (miroir Gitee)",
   "dl.licenseTag": "LICENCE",
   "dl.license":
     "GenePad Free est gratuit pour l’évaluation personnelle et l’apprentissage, et couvre la consultation, l’édition et l’enregistrement des cartes au quotidien. L’usage commercial sera couvert par la licence de la future version GenePad Pro.",

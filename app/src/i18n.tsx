@@ -225,8 +225,6 @@ const zhDict = {
     "dl.arch.arm64": "ARM64",
     "dl.spark": "星火应用商店",
     "dl.sparkNote": "使用国产 Linux 发行版的用户，也可通过星火应用商店安装/升级",
-    "dl.releases": "全部版本（GitHub Releases）",
-    "dl.releasesGitee": "全部版本（Gitee 镜像）",
     "dl.licenseTag": "LICENSE · 授权",
     "dl.license":
       "GenePad Free 面向个人评估与学习免费，涵盖日常的图谱查看、编辑与保存；商业使用将由后续发布的 GenePad Pro 授权支持。",
@@ -1039,8 +1037,6 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "dl.arch.arm64": "ARM64",
     "dl.spark": "Spark Store",
     "dl.sparkNote": "Users of Chinese Linux distributions can also install or upgrade the application from the Spark app store",
-    "dl.releases": "All releases (GitHub Releases)",
-    "dl.releasesGitee": "All releases (Gitee mirror)",
     "dl.licenseTag": "LICENSE",
     "dl.license":
       "GenePad Free is free for personal evaluation and learning, covering everyday map viewing, editing and saving. Commercial use will be covered by the upcoming GenePad Pro license.",
