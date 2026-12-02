@@ -196,20 +196,20 @@ function FileBox({ files }: { files: FileEntry[] }) {
               <a
                 href={f.sources.direct}
                 download
-                className="border border-gfp/60 px-3.5 py-2 text-gfp transition-colors hover:bg-gfp hover:text-on-gfp"
+                className="bg-gfp px-3.5 py-2 font-bold text-on-gfp transition-colors hover:bg-gfp-deep"
               >
                 {t("dl.source.direct")}
               </a>
               <a
                 href={f.sources.gitee}
-                className="border border-lined px-3.5 py-2 text-paper/80 transition-colors hover:border-gfp hover:text-gfp"
+                className="border border-gfp/40 bg-gfp/15 px-3.5 py-2 text-gfp transition-colors hover:bg-gfp/25"
               >
                 {t("dl.source.gitee")}
                 <span className="ml-2 text-[9px] text-gfp/80">{t("dl.giteeBadge")}</span>
               </a>
               <a
                 href={f.sources.github}
-                className="border border-lined px-3.5 py-2 text-paper/80 transition-colors hover:border-gfp hover:text-gfp"
+                className="border border-gfp/40 bg-gfp/15 px-3.5 py-2 text-gfp transition-colors hover:bg-gfp/25"
               >
                 {t("dl.source.github")}
               </a>
