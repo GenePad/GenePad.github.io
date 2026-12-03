@@ -1,19 +1,19 @@
 {
-  "version": "0.7.13",
-  "notes": "# GenePad v0.7.13\n\n本次更新为 AI 助手接入分子克隆工具族，并带来新建序列、测序比对、FASTQ 等多处改进与修复。\n\n## ✨ 新功能\n\n- AI 助手新增分子克隆工具族：引物设计、模拟 PCR、限制酶切、无缝连接与连接组装、区域替换，产物携带 SnapGene 编辑历史；环形产物克隆后自动旋转回源质粒起点\n- 序列右键菜单新增「复制氨基酸」，支持正/反义链\n- 新建序列：粘贴 4–20 kb 自动勾选「环状质粒」；支持剪贴板 feature 标注随行带入（默认勾选，取消则不带入）；自动标注窗弹出即自动检索\n\n## ✨ 改进\n\n- 酶切位点设置：「添加酶到列表」更名为「搜索酶」，输入框提示改为「输入酶以搜索/定位」\n\n## 🐛 问题修复\n\n- 测序比对：文档色谱在比对插入列/缺口列处的跳跃截断（含单行模式）；只读文档跑比对不再被误标为有未保存改动\n- 粘贴替换选区时，完全落在被替换区段内的 feature 标注随碱基一并移除\n- 比对选区信息展示：多选工具栏常显、状态栏已选长度按泳道实际碱基数、拖选气泡固定在上方按方向展开\n- 序列搜索框聚焦时「下一个/上一个匹配」快捷键不再失效\n- FASTQ 滤除原因「过短」拆分为三个具体原因：裁切裁空读段、裁切窗口未覆盖配对一端、短于最小长度（附阈值）",
-  "pub_date": "2026-11-26T12:00:00+08:00",
+  "version": "0.7.14",
+  "notes": "# GenePad v0.7.14\n\n本次更新新增引物库：打开文件与程序内创建的引物自动收录成库，选中序列即可一键匹配添加，并支持从基因文件库全库检索收录。\n\n## ✨ 新功能\n\n- 新增「引物库」工具窗口：打开含引物的文件、在文档中创建引物都会自动收录；可搜索名称/序列/来源文件，可按「仅用户自建」筛选，可删除记录\n- 序列选区右键新增「添加已有引物」：自动找出引物库中能结合选中区段的引物并按结合强度排序，勾选即可加入文档；当前文档已有的引物会标注「已在文档」，避免重复添加\n- 新增「更新引物库」：一键扫描基因文件库的全部文件，把其中的引物批量收录进库\n- 引物属性面板：显示完全结合态 Tm、来源文件列表与该文件内的描述（可直接内联编辑，保存文件后落盘）、「用户自建」标记与首次/最近记录时间\n- 引物库大幅性能优化：数十万条记录的库也能秒级打开、搜索与选区匹配（整库批量结合检测）",
+  "pub_date": "2026-12-03T11:00:00+08:00",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK20xNzladkFOWkMyckxDKzBYY2pqWmNJYytOcUJ3WlBjdjJPc0NEVTdRS3duKzJ4TGRRc3RtaS9VMUMvWWZqdnVrek01eFpuMzNibVNTYWhhTmlzVTYvUDJzekg3d2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjI2MTc2CWZpbGU6R2VuZVBhZF8wLjcuMTNfeDY0LXNldHVwLmV4ZQpaNC85cTYySXZZM0JhV3FkdnZ1V0pwZTY2bmQ1MDNHdGRhUWV5WndPZHNmTkNvdXpaaXVTMkVWdVRrbzNtcVlkQ0RWWWFEQ2RzSWx3TWI2MkdHdDlEdz09Cg==",
-      "url": "https://genepad.pages.dev/release/windows/GenePad_0.7.13_Windows_amd64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK20xNzladkFOWkNkNm4wTys1NG1CdUNRczRpcjZraC9uRDIvQmdFOWNHTmNUSUFoRjdvTkFqWlpuMGNWb2hyc0xjdjlSVzF4VVJqSFdkS3ozRVl2ejFBL1FWK1hyYmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYzNDcxCWZpbGU6R2VuZVBhZF8wLjcuMTRfeDY0LXNldHVwLmV4ZQpwR3N6b3Y1OEsxZTZTL0J6TFlXdXFkMDVwL01IVEZxckM1T29TeTBKQ3Z1Q3E2MW9VMzd5QXJ5Zjk4QzJYR1c1OHE5TnUrcEdpT1NBaSthbDBsZHNCQT09Cg==",
+      "url": "https://genepad.pages.dev/release/windows/GenePad_0.7.14_Windows_amd64.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK20xNzladkFOWkVDQ0VlVEdvREdrcFBWRmNvYWJTUkEwMjJSbEJMUTM2UEZCdHlCTStqUGxlenA2NU5HalZrOUljUEQ5eS8rNkVvYzRuMi9rZHF3ZzZmZlVRV0ExSkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjI2MTExCWZpbGU6R2VuZVBhZC5hcHAudGFyLmd6CisvYU1HWW9kRitDYjRERGU4UnBnMW9lY2JEeXArdDQzRkI5dG9nZ0pOS0gvL3dkeWtQNDZaVmdnVGpERlZrcHVlVy9pb2ZDS2tsaGJuRS9PT1IwZ0FBPT0K",
-      "url": "https://genepad.pages.dev/release/mac/GenePad_0.7.13_Darwin_arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK20xNzladkFOWkQ4V3ZDelhKZVVTdk41akRFVEdpeHRCK2hUY2ppZVVMSlFVZWNXK0QzVitmTVgyYVJSZWdNUzUwZXc1U1F6NlExQ2Jxdm5xM3JBM3cwV1lMTW5ERVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYzNzAxCWZpbGU6R2VuZVBhZC5hcHAudGFyLmd6CjQ1Z3FwWlFKbTN4V09LT3EweXpIc1B1bjRzRGJCbnh2TDFrVnJjU1RxNlphNEg2ZjdHdmxKeU1HK3YwUmJpMnBwQnJKZ25neGZxODFKUjRVK0hCV0JnPT0K",
+      "url": "https://genepad.pages.dev/release/mac/GenePad_0.7.14_Darwin_arm64.app.tar.gz"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK20xNzladkFOWkJ6bU1vRzJhRThsTVh1R1Jxekx6K2dhcUxBMHVpcmJETitnSkd4ODBQS1p1QzB3blphZVhtTFZDU2k2U2JOTWxDKzBaenRCUCtId1ZuU3VFRGVQUXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjI1OTA4CWZpbGU6R2VuZVBhZF8wLjcuMTNfYW1kNjQuZGViCmJlL0lWRDV5NUZLelJQRDhhN2lPTVhvYkNPOGJQYTEzYlFJMHBSbnhvbzBwV3dkdTNpZkc4VXpaQ2I5RlJYa294ckt2MnZNampTRFNnem1pQVBKK0JRPT0K",
-      "url": "https://genepad.pages.dev/release/linux/GenePad_0.7.13_Linux_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK20xNzladkFOWk90RE9LMDVOU1FDbUdTTUVjUVI1RHVrVDEwOHZncHNEemdkeTNyUHpJWktFNjN4aUhGblBEK0JaR2hVVHlOOUd3TU5aazIvemJWVXNHbElFc251R0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYzMjIwCWZpbGU6R2VuZVBhZF8wLjcuMTRfYW1kNjQuZGViCmNwREZzRUg1WGplTlVUbUFVNmJ6cm9DUEVpRzdUTEtWQWNvaktkdXgxekhaTU0zZWZqZzM2UXorMFMyV2pzeUN0MGZVbmlHZk5Ya0Ewb2wxY2k3dURRPT0K",
+      "url": "https://genepad.pages.dev/release/linux/GenePad_0.7.14_Linux_amd64.deb"
     }
   }
 }

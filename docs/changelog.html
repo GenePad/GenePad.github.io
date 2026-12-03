@@ -52,7 +52,8 @@
                 <button class="doc-toc-toggle" type="button">目录</button>
                 <a class="doc-toc-home" href="/">← 返回首页</a>
                 <p class="doc-toc-group">版本</p>
-                <a class="current" href="#v0-7-13">v0.7.13</a>
+                <a class="current" href="#v0-7-14">v0.7.14</a>
+                <a href="#v0-7-13">v0.7.13</a>
                 <a href="#v0-7-12">v0.7.12</a>
                 <a href="#v0-7-11">v0.7.11</a>
                 <a href="#v0-7-9">v0.7.9</a>
@@ -80,6 +81,22 @@
                     </p>
                 </div>
 
+                <section class="doc-section" id="v0-7-14">
+                    <div class="section-heading">
+                        <p class="eyebrow">2026-12-03</p>
+                        <h2>v0.7.14</h2>
+                    </div>
+                    <p>本次更新新增引物库：打开文件与程序内创建的引物自动收录成库，选中序列即可一键匹配添加，并支持从基因文件库全库检索收录。</p>
+
+                    <h3>✨ 新功能</h3>
+                    <ul>
+                        <li>新增「引物库」工具窗口：打开含引物的文件、在文档中创建引物都会自动收录；可搜索名称/序列/来源文件，可按「仅用户自建」筛选，可删除记录</li>
+                        <li>序列选区右键新增「添加已有引物」：自动找出引物库中能结合选中区段的引物并按结合强度排序，勾选即可加入文档；当前文档已有的引物会标注「已在文档」，避免重复添加</li>
+                        <li>新增「更新引物库」：一键扫描基因文件库的全部文件，把其中的引物批量收录进库</li>
+                        <li>引物属性面板：显示完全结合态 Tm、来源文件列表与该文件内的描述（可直接内联编辑，保存文件后落盘）、「用户自建」标记与首次/最近记录时间</li>
+                        <li>引物库大幅性能优化：数十万条记录的库也能秒级打开、搜索与选区匹配（整库批量结合检测）</li>
+                    </ul>
+                </section>
                 <section class="doc-section" id="v0-7-13">
                     <div class="section-heading">
                         <p class="eyebrow">2026-11-26</p>
