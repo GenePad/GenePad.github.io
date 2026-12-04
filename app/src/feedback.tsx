@@ -211,7 +211,7 @@ export function FeedbackModal() {
       <div className="flex min-h-full items-start justify-center p-4 md:items-center md:p-8">
         <div
           onClick={(e) => e.stopPropagation()}
-          className="w-full max-w-xl border border-lined bg-paper text-ink shadow-[0_40px_120px_-40px_rgba(0,0,0,0.9)]"
+          className="w-full max-w-xl border border-lined bg-paper text-ink shadow-[0_40px_120px_-40px_rgba(0,0,0,0.9)] md:max-w-3xl"
         >
           {/* 顶栏 */}
           <div className="flex items-center justify-between border-b border-line px-5 py-4 md:px-6">
@@ -239,65 +239,81 @@ export function FeedbackModal() {
               </button>
             </div>
           ) : (
-            <div className="px-5 py-5 md:px-6">
-              <p className="text-[12.5px] leading-6 text-ink/60">{t("fb.intro")}</p>
+            <div className="md:flex">
+              <div className="min-w-0 flex-1 px-5 py-5 md:px-6">
+                <p className="text-[12.5px] leading-6 text-ink/60">{t("fb.intro")}</p>
 
-              <div className="mt-5">
-                <label htmlFor="fb-text" className={labelCls}>
-                  {t("fb.text")}
-                </label>
-                <textarea
-                  id="fb-text"
-                  value={text}
-                  maxLength={MAX_TEXT}
-                  onChange={(e) => setText(e.target.value)}
-                  placeholder={t("fb.textPh") as string}
-                  rows={5}
-                  className={`${inputCls} resize-y`}
-                />
-              </div>
+                <div className="mt-5">
+                  <label htmlFor="fb-text" className={labelCls}>
+                    {t("fb.text")}
+                  </label>
+                  <textarea
+                    id="fb-text"
+                    value={text}
+                    maxLength={MAX_TEXT}
+                    onChange={(e) => setText(e.target.value)}
+                    placeholder={t("fb.textPh") as string}
+                    rows={5}
+                    className={`${inputCls} resize-y`}
+                  />
+                </div>
 
-              <div className="mt-3">
-                <label htmlFor="fb-contact" className={labelCls}>
-                  {t("fb.contact")}
-                </label>
-                <input
-                  id="fb-contact"
-                  value={contact}
-                  maxLength={MAX_CONTACT}
-                  onChange={(e) => setContact(e.target.value)}
-                  placeholder={t("fb.contactPh") as string}
-                  className={inputCls}
-                />
-              </div>
+                <div className="mt-3">
+                  <label htmlFor="fb-contact" className={labelCls}>
+                    {t("fb.contact")}
+                  </label>
+                  <input
+                    id="fb-contact"
+                    value={contact}
+                    maxLength={MAX_CONTACT}
+                    onChange={(e) => setContact(e.target.value)}
+                    placeholder={t("fb.contactPh") as string}
+                    className={inputCls}
+                  />
+                </div>
 
-              {/* Turnstile 容器：显式渲染 */}
-              <div className="mt-5">
-                <div ref={boxRef} />
-                {captchaFailed && (
-                  <p className="mt-2 text-[12px] leading-6 text-red-600 dark:text-red-400">
-                    {t("fb.captchaError")}
+                {/* Turnstile 容器：显式渲染 */}
+                <div className="mt-5">
+                  <div ref={boxRef} />
+                  {captchaFailed && (
+                    <p className="mt-2 text-[12px] leading-6 text-red-600 dark:text-red-400">
+                      {t("fb.captchaError")}
+                    </p>
+                  )}
+                </div>
+
+                {notice && (
+                  <p className="mt-4 border-l-2 border-gfp-deep bg-ink/[0.04] px-4 py-2.5 text-[12.5px] leading-6 text-ink/75">
+                    {notice}
                   </p>
                 )}
+
+                <div className="mt-5 flex items-center justify-between gap-4">
+                  <p className="text-[11px] leading-5 text-ink/40">
+                    {text.trim().length}/{MAX_TEXT}
+                  </p>
+                  <button
+                    onClick={submit}
+                    disabled={!text.trim() || !token || !captchaReady || captchaFailed}
+                    className="bg-ink px-6 py-3 font-mono text-[12px] tracking-[0.14em] text-paper transition-colors hover:bg-gfp-deep disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    {phase === "sending" ? (t("fb.sending") as string) : (t("fb.submit") as string)}
+                  </button>
+                </div>
               </div>
 
-              {notice && (
-                <p className="mt-4 border-l-2 border-gfp-deep bg-ink/[0.04] px-4 py-2.5 text-[12.5px] leading-6 text-ink/75">
-                  {notice}
-                </p>
-              )}
-
-              <div className="mt-5 flex items-center justify-between gap-4">
-                <p className="text-[11px] leading-5 text-ink/40">
-                  {text.trim().length}/{MAX_TEXT}
-                </p>
-                <button
-                  onClick={submit}
-                  disabled={!text.trim() || !token || !captchaReady || captchaFailed}
-                  className="bg-ink px-6 py-3 font-mono text-[12px] tracking-[0.14em] text-paper transition-colors hover:bg-gfp-deep disabled:cursor-not-allowed disabled:opacity-40"
-                >
-                  {phase === "sending" ? (t("fb.sending") as string) : (t("fb.submit") as string)}
-                </button>
+              {/* QQ 群二维码：宽屏显示在表单右侧，扫码即可直接加群（窄屏收起保持紧凑） */}
+              <div className="hidden w-[210px] shrink-0 flex-col items-center border-l border-line px-5 py-6 md:flex">
+                <p className={labelCls}>{t("fb.qqTitle")}</p>
+                <img
+                  src="shots/qq-group.webp"
+                  alt={t("fb.qqNote") as string}
+                  width={480}
+                  height={480}
+                  className="mt-4 w-full"
+                  loading="lazy"
+                />
+                <p className="mt-3 text-center text-[11px] leading-5 text-ink/50">{t("fb.qqNote")}</p>
               </div>
             </div>
           )}

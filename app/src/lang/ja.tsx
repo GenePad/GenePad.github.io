@@ -256,6 +256,8 @@ const ja: Record<TKey, ReactNode> = {
   "fb.errorTooMany": "画像は最大 3 枚です",
   "fb.errorTooLarge": "画像が 5MB の制限を超えています",
   "fb.close": "閉じる",
+  "fb.qqTitle": "QRコードで交流グループに参加",
+  "fb.qqNote": "GenePad ユーザーグループ（QQ 群：483242380）",
   "fbw.eyebrow": "公開メッセージ",
   "fbw.title": "ユーザーの声",
   "fbw.lead":

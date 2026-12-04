@@ -252,6 +252,8 @@ const ko: Record<TKey, ReactNode> = {
   "fb.errorTooMany": "이미지는 최대 3장까지",
   "fb.errorTooLarge": "이미지가 5MB 제한을 초과합니다",
   "fb.close": "닫기",
+  "fb.qqTitle": "QR코드를 스캔해 그룹에 참여하세요",
+  "fb.qqNote": "GenePad 사용자 그룹 (QQ: 483242380)",
   "fbw.eyebrow": "공개 메시지",
   "fbw.title": "메시지와 피드백",
   "fbw.lead":

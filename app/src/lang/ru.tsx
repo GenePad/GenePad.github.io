@@ -254,6 +254,8 @@ const ru: Record<TKey, ReactNode> = {
   "fb.errorTooMany": "Не более 3 изображений",
   "fb.errorTooLarge": "Изображение превышает лимит 5МБ",
   "fb.close": "Закрыть",
+  "fb.qqTitle": "Сканируйте и присоединяйтесь к сообществу",
+  "fb.qqNote": "Группа пользователей GenePad (QQ: 483242380)",
   "fbw.eyebrow": "ОТКРЫТЫЕ СООБЩЕНИЯ",
   "fbw.title": "Сообщения и отзывы",
   "fbw.lead":

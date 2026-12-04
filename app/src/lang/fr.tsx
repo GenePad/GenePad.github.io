@@ -264,6 +264,8 @@ const fr: Record<TKey, ReactNode> = {
   "fb.errorTooMany": "3 images maximum",
   "fb.errorTooLarge": "L’image dépasse la limite de 5 Mo",
   "fb.close": "Fermer",
+  "fb.qqTitle": "Scannez pour rejoindre la communauté",
+  "fb.qqNote": "Groupe d'utilisateurs GenePad (QQ : 483242380)",
   "fbw.eyebrow": "MESSAGES PUBLICS",
   "fbw.title": "Messages et feedback",
   "fbw.lead":
