@@ -32,6 +32,7 @@ const ja: Record<TKey, ReactNode> = {
   "title.tutorial.ngs": "NGS 解析の手順 - GenePad | fastq.gz の閲覧とライブラリ豊度レポート",
   "title.tutorial.lang": "任意の言語を設定する手順 - GenePad | AI 翻訳で言語パックを生成",
   "title.tutorial.langpack": "UI 言語を設定する手順 - GenePad | 内蔵言語と公式言語パック",
+  "title.tutorial.primers": "既存プライマー取り込みの手順 - GenePad | 開いたことのあるプラスミドからプライマーを再利用",
   "title.projects": "関連プロジェクト - GenePad | プラスミッド汎用要素ライブラリとコドンアトラス",
   "title.tech": "開発者向け技術文書 - GenePad",
   "title.stats": "最新統計 - GenePad | 公開利用統計",
@@ -578,6 +579,10 @@ const ja: Record<TKey, ReactNode> = {
   "tut.toc.langpack.desc":
     "設定 → Language を開く：内蔵の中国語・英語はワンクリックで切り替え、公式言語パックを読み込めばドイツ語・ロシア語・日本語・韓国語・フランス語の画面になります。",
   "tut.toc.langpack.en": "UI LANGUAGE",
+  "tut.toc.primers.name": "既存プライマーの取り込み",
+  "tut.toc.primers.desc":
+    "領域を選択して右クリック →「既存プライマーを追加」。開いたことのあるすべてのプラスミドから候補にチェックを入れると、選択領域に結合できるプライマーがワンクリックで追加されます。",
+  "tut.toc.primers.en": "REUSE PRIMERS",
   "tut.cat.switch.name": "移行ガイド",
   "tut.cat.switch.en": "SWITCHING GUIDES",
   "tut.cat.switch.desc": "SnapGene などからの移行を解説：ファイルは相互運用、日々の作業もそのまま。どちらか一方だけを選ぶ必要はありません",
@@ -585,6 +590,9 @@ const ja: Record<TKey, ReactNode> = {
   "tut.cat.gs.name": "はじめに",
   "tut.cat.gs.en": "GETTING STARTED",
   "tut.cat.gs.desc": "初心者は順番に進めるのがおすすめ：まず AI に接続し、次にプラスミッドファイルを管理します。",
+  "tut.cat.cloning.name": "分子クローニング",
+  "tut.cat.cloning.en": "MOLECULAR CLONING",
+  "tut.cat.cloning.desc": "クローニング設計の日常操作を図解付きで段階的に解説。今後も順次追加していきます。",
   "tut.cat.analysis.name": "データ解析",
   "tut.cat.analysis.en": "DATA ANALYSIS",
   "tut.cat.analysis.desc": "配列データの閲覧・検索・定量解析。",
@@ -722,6 +730,27 @@ const ja: Record<TKey, ReactNode> = {
   "tut.langpack.dl.btn": "入手",
   "tut.langpack.note":
     "言語パックには画面の文字列のみが含まれ、配列やファイルのデータは含まれません。公式パックはバージョンごとに更新されるため、新しいファイルを読み込み直せば最新になります。他の言語が必要ですか？解説 5 で AI 翻訳により任意の言語パックを生成できます。",
+
+  // 解説 7：既存プライマーの取り込み（分子クローニングカテゴリー）
+  "tut.primers.head": "解説 7 · 既存プライマーの取り込み",
+  "tut.primers.headEn": "TUTORIAL 7 · IMPORT PRIMERS",
+  "tut.primers.title": "手元にあるプライマーを、ワンクリックで現在の選択領域へ",
+  "tut.primers.lead":
+    "サイトディレクション変異・アセンブリ・コロニーチェックの設計に使うプライマーは、古いプラスミドの中にすでにあることが少なくありません。新しく設計し直すにも、1 本のプライマー探しだけで古いファイルを開き直すにも及びません。GenePad は開いたことのあるすべてのプラスミドのプライマーを収集します。現在のプラスミドで目的の領域を選択し、右クリック →「既存プライマーを追加」、リストにチェックを入れるだけです。",
+  "tut.primers.1.name": "目的の領域を選択し、右クリック →「既存プライマーを追加」",
+  "tut.primers.1.desc":
+    "配列ビューで目的の領域をドラッグで選択します（例では 5948–6067 の 120 bp）。その上で右クリックし、「既存プライマーを追加」を選びます。",
+  "tut.primers.1.shot": "配列ビューで領域を選択 — 右クリックメニューから「既存プライマーを追加」を選ぶ",
+  "tut.primers.2.name": "開いたことのあるすべてのプラスミドからプライマーにチェック",
+  "tut.primers.2.desc":
+    "ダイアログには、これまでに開いたすべてのプラスミドファイルのプライマーがまとめて表示されます：名前・配列・結合モード・ソースファイルがひと目でわかります。必要なプライマーにチェック（複数選択可）を入れ、「追加」をクリックすれば現在のプラスミドに取り込まれます。",
+  "tut.primers.2.shot": "他のプラスミド由来のプライマーにチェック — ソースファイル欄で出どころを確認して「追加」をクリック",
+  "tut.primers.3.name": "プライマーが結合位置のまま選択領域に載る",
+  "tut.primers.3.desc":
+    "完了 — 選択領域に結合できるプライマーが追加されます。実際の結合位置と方向のまま両鎖上に注釈されるため、手動での位置合わせは不要です。",
+  "tut.primers.3.shot": "選択領域に結合できるプライマーが選択領域へ追加されたところ",
+  "tut.primers.note":
+    "リストに載るのは、GenePad で開いたことのあるプラスミドのプライマーだけです。使いたいプライマーがあるなら、それが含まれるプラスミドのファイルを一度開けばここに現れます。",
 
   // チュートリアル 1：SnapGene の代替（移行カテゴリー、ハブページの先頭）
   "title.tutorial.snapgene": "SnapGene の代替 - GenePad | 無料・複数 OS 対応のプラスミッドマップ編集ツール",

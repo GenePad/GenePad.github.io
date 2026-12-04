@@ -28,6 +28,7 @@
 - [NGS 数据分析](https://genepad.cn/tutorial-ngs): fastq.gz 查看与文库丰度报告
 - [配置任意语言](https://genepad.cn/tutorial-lang): 用 AI 翻译生成自定义界面语言包
 - [设置界面语言](https://genepad.cn/tutorial-langpack): 内置语言与官方语言包（de/fr/ja/ko/ru）安装
+- [导入已有引物](https://genepad.cn/tutorial-primers): 选中区域、右键「添加已有引物」，从打开过的质粒中一键复用引物
 
 ## 开发者文档 Developer docs
 

@@ -36,6 +36,8 @@ const fr: Record<TKey, ReactNode> = {
   "title.tutorial.lang":
     "Tutoriel toutes langues - GenePad | Traduire des paquets de langue avec l’IA",
   "title.tutorial.langpack": "Tutoriel langue de l’interface - GenePad | Langues intégrées et paquets officiels",
+  "title.tutorial.primers":
+    "Tutoriel d’import de primers - GenePad | Réutiliser les primers des plasmides déjà ouverts",
   "title.projects":
     "Projets - GenePad | Bibliothèques d’éléments plasmidiques et cartes de codons",
   "title.tech": "Documentation développeur - GenePad",
@@ -599,6 +601,10 @@ const fr: Record<TKey, ReactNode> = {
   "tut.toc.langpack.desc":
     "Ouvrez Réglages → Language : basculez en un clic entre le chinois et l’anglais intégrés, ou importez un paquet officiel pour l’allemand, le russe, le japonais, le coréen ou le français.",
   "tut.toc.langpack.en": "UI LANGUAGE",
+  "tut.toc.primers.name": "Importer des primers existants",
+  "tut.toc.primers.desc":
+    "Sélectionnez une zone, clic droit → « Ajouter un primer existant », cochez les candidates parmi tous les plasmides déjà ouverts — ceux qui peuvent se lier à la sélection s’y posent en un clic.",
+  "tut.toc.primers.en": "REUSE PRIMERS",
   "tut.cat.switch.name": "Migration",
   "tut.cat.switch.en": "SWITCHING GUIDES",
   "tut.cat.switch.desc": "Transférer votre flux de travail SnapGene vers GenePad : fichiers interopérables, quotidien repris — pas besoin de choisir",
@@ -607,6 +613,10 @@ const fr: Record<TKey, ReactNode> = {
   "tut.cat.gs.en": "GETTING STARTED",
   "tut.cat.gs.desc":
     "Pour bien débuter, suivez l’ordre : connectez d’abord l’IA, puis versez vos fichiers plasmidiques dans la bibliothèque.",
+  "tut.cat.cloning.name": "Clonage moléculaire",
+  "tut.cat.cloning.en": "MOLECULAR CLONING",
+  "tut.cat.cloning.desc":
+    "Les opérations quotidiennes de conception de clonage, illustrées pas à pas — d’autres guides suivront.",
   "tut.cat.analysis.name": "Analyse de données",
   "tut.cat.analysis.en": "DATA ANALYSIS",
   "tut.cat.analysis.desc": "Consulter, rechercher et quantifier les données de séquençage.",
@@ -653,7 +663,7 @@ const fr: Record<TKey, ReactNode> = {
     "Créez un projet et glissez-y les plasmides pour les classer ; ou parcourez les fichiers tels quels par chemin de stockage ; l’IA configurée, chaque plasmide porte un jeu d’étiquettes de propriétés — cliquez sur une étiquette pour extraire tous les plasmides concernés.",
   "tut.lib.3.name": "Étiquettes de propriétés générées automatiquement par l’IA",
   "tut.lib.3.desc":
-    "Une fois le tutoriel 1 terminé, l’analyse ou l’ouverture d’un plasmide génère automatiquement des étiquettes telles que lentiviral, sgRNA ou ampicillin ; un rafraîchissement en lot est possible depuis l’en-tête — pour compléter les étiquettes manquantes, ou tout régénérer.",
+    "Une fois le tutoriel 2 terminé, l’analyse ou l’ouverture d’un plasmide génère automatiquement des étiquettes telles que lentiviral, sgRNA ou ampicillin ; un rafraîchissement en lot est possible depuis l’en-tête — pour compléter les étiquettes manquantes, ou tout régénérer.",
   "tut.lib.4.name": "Localiser par attributs grâce à l’assistant IA",
   "tut.lib.4.desc":
     "Exposez votre besoin directement à l’assistant IA, par exemple « trouve un plasmide CRISPR de type I » : l’assistant parcourt toute la bibliothèque et liste les candidats en exposant les propriétés et l’usage recommandé de chaque plasmide.",
@@ -693,10 +703,10 @@ const fr: Record<TKey, ReactNode> = {
   "tut.lang.headEn": "TUTORIAL 5 · ANY LANGUAGE",
   "tut.lang.title": "Traduire l’interface dans la langue de votre choix grâce à l’IA",
   "tut.lang.lead":
-    "GenePad s’accompagne d’interfaces chinoise et anglaise ; pour les autres langues, nul besoin d’attendre une prise en charge officielle : ouvrez Réglages → Language, cliquez sur AI Translate et saisissez la langue cible — le paquet de langue est généré puis appliqué automatiquement. Terminez d’abord le tutoriel 1 pour que l’IA soit configurée.",
+    "GenePad s’accompagne d’interfaces chinoise et anglaise ; pour les autres langues, nul besoin d’attendre une prise en charge officielle : ouvrez Réglages → Language, cliquez sur AI Translate et saisissez la langue cible — le paquet de langue est généré puis appliqué automatiquement. Terminez d’abord le tutoriel 2 pour que l’IA soit configurée.",
   "tut.lang.1.name": "Ouvrir les réglages",
   "tut.lang.1.desc":
-    "Comme au tutoriel 1 : lancez GenePad, puis cliquez sur l’icône d’engrenage en haut à droite de la page d’accueil pour ouvrir la fenêtre des réglages.",
+    "Comme au tutoriel 2 : lancez GenePad, puis cliquez sur l’icône d’engrenage en haut à droite de la page d’accueil pour ouvrir la fenêtre des réglages.",
   "tut.lang.2.name": "Ouvrir les réglages « Language », cliquer sur « AI Translate »",
   "tut.lang.2.desc":
     "Dans le panneau gauche des réglages, choisissez « Language », puis cliquez sur « AI Translate ». Cette page permet aussi d’importer / exporter manuellement des fichiers de langue.",
@@ -747,7 +757,28 @@ const fr: Record<TKey, ReactNode> = {
   "tut.langpack.dl.hint": "Compatible avec GenePad 0.7.x ; pas de décompression — importez le fichier directement comme à l’étape 3.",
   "tut.langpack.dl.btn": "Télécharger",
   "tut.langpack.note":
-    "Les paquets de langue ne contiennent que le texte de l’interface — jamais de séquences ni de données de fichiers. Les paquets officiels sont mis à jour à chaque version ; importez le nouveau fichier pour mettre à jour. Une autre langue ? Le tutoriel 4 génère des paquets pour n’importe quelle langue par traduction IA.",
+    "Les paquets de langue ne contiennent que le texte de l’interface — jamais de séquences ni de données de fichiers. Les paquets officiels sont mis à jour à chaque version ; importez le nouveau fichier pour mettre à jour. Une autre langue ? Le tutoriel 5 génère des paquets pour n’importe quelle langue par traduction IA.",
+
+  // Tutoriel 7 : import de primers existants (catégorie clonage moléculaire)
+  "tut.primers.head": "Tutoriel 7 · Importer des primers existants",
+  "tut.primers.headEn": "TUTORIAL 7 · IMPORT PRIMERS",
+  "tut.primers.title": "Réutiliser les primers déjà en main, directement sur la sélection courante",
+  "tut.primers.lead":
+    "Le primer qu’il faut pour une mutagenèse, un assemblage ou la conception d’un contrôle colony PCR se trouve souvent déjà dans un vieux plasmide — inutile de le reconcevoir, et inutile de rouvrir de vieux fichiers juste pour retrouver un primer. GenePad rassemble les primers de tous les plasmides que vous avez ouverts : sélectionnez la zone cible dans le plasmide courant, clic droit → « Ajouter un primer existant », puis cochez les primers voulus dans la liste.",
+  "tut.primers.1.name": "Sélectionnez la zone cible, clic droit → « Ajouter un primer existant »",
+  "tut.primers.1.desc":
+    "Tracez une sélection sur la zone cible dans la vue séquence (un fragment de 120 pb en 5948–6067 dans cet exemple), puis faites un clic droit et choisissez « Ajouter un primer existant ».",
+  "tut.primers.1.shot": "Zone sélectionnée dans la vue séquence — choisissez « Ajouter un primer existant » dans le menu contextuel",
+  "tut.primers.2.name": "Cochez des primers parmi tous les plasmides ouverts",
+  "tut.primers.2.desc":
+    "La boîte de dialogue rassemble les primers de tous les fichiers plasmides déjà ouverts : nom, séquence, mode de liaison et fichier d’origine en un coup d’œil. Cochez les primers voulus (sélection multiple possible) et cliquez sur « Ajouter » pour les importer dans le plasmide courant.",
+  "tut.primers.2.shot": "Cochez des primers venus d’autres plasmides — la colonne du fichier d’origine indique la provenance — puis cliquez sur « Ajouter »",
+  "tut.primers.3.name": "Les primers se posent sur la sélection à leur site de liaison",
+  "tut.primers.3.desc":
+    "Voilà — les primers capables de se lier à la zone sélectionnée y sont ajoutés, annotés à leurs positions et orientations réelles de liaison sur les deux brins, sans alignement manuel.",
+  "tut.primers.3.shot": "Les primers capables de se lier à la zone sélectionnée ont été ajoutés sur la sélection",
+  "tut.primers.note":
+    "La liste ne contient que les primers des plasmides déjà ouverts dans GenePad : ouvrez une fois le plasmide concerné et ses primers apparaîtront ici.",
 
   // Tutoriel 1 : alternative à SnapGene (catégorie migration, en tête de la page tutoriels)
   "title.tutorial.snapgene": "Alternative à SnapGene - GenePad | Éditeur de cartes plasmidiques gratuit et multiplateforme",

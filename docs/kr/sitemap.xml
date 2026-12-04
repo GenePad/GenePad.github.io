@@ -72,7 +72,13 @@
         <loc>https://kr.genepad.cn/tutorial-langpack</loc>
         <lastmod>2026-12-04</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>undefined</priority>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://kr.genepad.cn/tutorial-primers</loc>
+        <lastmod>2026-12-04</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
     </url>
     <url>
         <loc>https://kr.genepad.cn/feedback</loc>

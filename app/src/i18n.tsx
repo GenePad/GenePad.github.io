@@ -44,6 +44,7 @@ const zhDict = {
     "title.tutorial.ngs": "NGS 数据分析教程 - GenePad | fastq.gz 查看与文库丰度报告",
     "title.tutorial.lang": "配置任意语言教程 - GenePad | AI 翻译生成语言包",
     "title.tutorial.langpack": "设置界面语言教程 - GenePad | 内置语言与官方语言包导入",
+    "title.tutorial.primers": "导入已有引物教程 - GenePad | 把打开过的质粒里的引物复用到当前选区",
     "title.projects": "生态项目 - GenePad | 质粒元件库与密码子图谱",
     "title.tech": "开发者技术文档 - GenePad",
     "title.stats": "实时数据 - GenePad | 公开使用统计",
@@ -586,6 +587,10 @@ const zhDict = {
     "tut.toc.langpack.desc":
       "打开设置 → Language：内置中文/英文一键切换，导入官方语言包即可使用德语、俄语、日语、韩语、法语界面。",
     "tut.toc.langpack.en": "UI LANGUAGE",
+    "tut.toc.primers.name": "导入已有引物",
+    "tut.toc.primers.desc":
+      "选中区域、右键「添加已有引物」，从打开过的所有质粒中勾选——能结合到选区的引物一键入列，不必再翻旧文件找引物。",
+    "tut.toc.primers.en": "REUSE PRIMERS",
 
     // 教程分类（目录页分区 + 侧边导航）
     "tut.cat.switch.name": "迁移指南",
@@ -595,6 +600,9 @@ const zhDict = {
     "tut.cat.gs.name": "快速上手",
     "tut.cat.gs.en": "GETTING STARTED",
     "tut.cat.gs.desc": "新手建议按顺序完成：先接入 AI，再把质粒文件管起来。",
+    "tut.cat.cloning.name": "分子克隆",
+    "tut.cat.cloning.en": "MOLECULAR CLONING",
+    "tut.cat.cloning.desc": "克隆设计的日常操作，逐步配图讲解，持续补充新篇目。",
     "tut.cat.analysis.name": "数据分析",
     "tut.cat.analysis.en": "DATA ANALYSIS",
     "tut.cat.analysis.desc": "测序数据的查看、检索与定量分析。",
@@ -638,7 +646,7 @@ const zhDict = {
       "新建项目并拖入质粒即完成归类；或按存储路径原样浏览；配置 AI 后，每个质粒带有一组性质标签，点击标签即可筛出全部相关质粒。",
     "tut.lib.3.name": "AI 自动生成性质标签",
     "tut.lib.3.desc":
-      "完成教程一的配置后，扫描或打开质粒时自动生成 lentiviral、sgRNA、ampicillin 等标签；也可在表头批量刷新——仅补充缺失标签，或全部重新生成。",
+      "完成教程二的配置后，扫描或打开质粒时自动生成 lentiviral、sgRNA、ampicillin 等标签；也可在表头批量刷新——仅补充缺失标签，或全部重新生成。",
     "tut.lib.4.name": "AI 助手按属性定位",
     "tut.lib.4.desc":
       "直接向 AI 助手描述需求，例如「查找一个 Type I CRISPR 质粒」：助手检索整个文库，列出候选并说明各质粒的性质与推荐用途。",
@@ -678,9 +686,9 @@ const zhDict = {
     "tut.lang.headEn": "TUTORIAL 5 · ANY LANGUAGE",
     "tut.lang.title": "用 AI 翻译，把界面换成任意语言",
     "tut.lang.lead":
-      "GenePad 内置中文与英文界面，其他语言无需等待官方支持：打开设置 → Language，点击 AI Translate，输入目标语言即可自动生成语言包并应用。请先按教程一完成 AI 配置。",
+      "GenePad 内置中文与英文界面，其他语言无需等待官方支持：打开设置 → Language，点击 AI Translate，输入目标语言即可自动生成语言包并应用。请先按教程二完成 AI 配置。",
     "tut.lang.1.name": "打开设置",
-    "tut.lang.1.desc": "与教程一相同：启动 GenePad，点击欢迎页右上角的齿轮图标，打开设置窗口。",
+    "tut.lang.1.desc": "与教程二相同：启动 GenePad，点击欢迎页右上角的齿轮图标，打开设置窗口。",
     "tut.lang.2.name": "进入 Language 设置，点击 AI Translate",
     "tut.lang.2.desc":
       "在设置左侧选择「Language」，点击「AI Translate」。此页也可手动导入 / 导出语言文件。",
@@ -731,7 +739,28 @@ const zhDict = {
     "tut.langpack.dl.hint": "与 GenePad 0.7.x 兼容；下载后无需解压，直接按步骤 3 导入。",
     "tut.langpack.dl.btn": "下载",
     "tut.langpack.note":
-      "语言包仅包含界面文本，不涉及序列与文件数据；官方语言包会随版本持续更新，重新导入即可升级。想接入其他语言？参见教程四，用 AI 翻译生成任意语言包。",
+      "语言包仅包含界面文本，不涉及序列与文件数据；官方语言包会随版本持续更新，重新导入即可升级。想接入其他语言？参见教程五，用 AI 翻译生成任意语言包。",
+
+    // 教程七：导入已有引物（分子克隆分类）
+    "tut.primers.head": "教程七 · 导入已有引物",
+    "tut.primers.headEn": "TUTORIAL 7 · IMPORT PRIMERS",
+    "tut.primers.title": "把打开过的引物，一键复用到当前选区",
+    "tut.primers.lead":
+      "做突变、组装或菌检设计时，要用的引物往往早就躺在某份旧质粒里，不必重新设计，也不用为找一条引物重新打开旧文件。GenePad 会汇总你打开过的每份质粒中的引物：选中当前质粒的目标区域，右键「添加已有引物」，从列表勾选即可。",
+    "tut.primers.1.name": "选中目标区域，右键「添加已有引物」",
+    "tut.primers.1.desc":
+      "在序列视图拖选目标区域（本例为 5948–6067 的 120 bp 片段），右键打开上下文菜单，选择「添加已有引物」。",
+    "tut.primers.1.shot": "序列视图选中区域 — 右键菜单选择「添加已有引物」",
+    "tut.primers.2.name": "从打开过的所有质粒中勾选引物",
+    "tut.primers.2.desc":
+      "对话框汇总了打开过的所有质粒文件中的引物：名称、序列、结合模式与来源文件一目了然。勾选需要的引物（可多选），点击「添加」导入本质粒。",
+    "tut.primers.2.shot": "勾选来自其他质粒的引物 — 来源文件标注出处，点击「添加」",
+    "tut.primers.3.name": "引物按结合位置加到选区",
+    "tut.primers.3.desc":
+      "完成——能结合到选中区域的引物已添加到选区：按实际结合位置与方向标注在序列上下两侧，无需再手动对位。",
+    "tut.primers.3.shot": "能结合到选中区域的引物已按结合位置添加到选区",
+    "tut.primers.note":
+      "列表只收录打开过的质粒里的引物：想让某个引物出现在这里，先用 GenePad 打开它所在的质粒文件即可。",
 
     // 教程一：SnapGene 替代方案（迁移指南分类，目录页置顶推荐）
     "title.tutorial.snapgene": "SnapGene 替代方案：免费的跨平台质粒图谱软件 GenePad",
@@ -860,6 +889,7 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "title.tutorial.ngs": "NGS Analysis Tutorial - GenePad | fastq.gz Viewing & Abundance Report",
     "title.tutorial.lang": "Any-Language Tutorial - GenePad | Translate Language Packs with AI",
     "title.tutorial.langpack": "UI Language Tutorial - GenePad | Built-in Languages & Official Language Packs",
+    "title.tutorial.primers": "Primer Import Tutorial - GenePad | Reuse Primers from Plasmids You've Opened",
     "title.projects": "Projects - GenePad | Plasmid Part Libraries & Codon Maps",
     "title.tech": "Developer Documentation - GenePad",
     "title.stats": "Live Stats - GenePad | Public Usage Statistics",
@@ -1401,8 +1431,12 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "tut.toc.lang.en": "ANY LANGUAGE",
     "tut.toc.langpack.name": "Set the UI language",
     "tut.toc.langpack.desc":
-      "Open Settings → Language: switch between the built-in Chinese/English in one click, or import an official language pack for German, Russian, Japanese, Korean or French.",
+      "Open Settings → Language: switch between the built-in Chinese/English with one click, or import an official language pack for a German, Russian, Japanese, Korean, or French interface.",
     "tut.toc.langpack.en": "UI LANGUAGE",
+    "tut.toc.primers.name": "Import existing primers",
+    "tut.toc.primers.desc":
+      "Select a region, right-click \"Add existing primer\", tick candidates from every plasmid you've opened — the ones that bind the selection land on it in one click.",
+    "tut.toc.primers.en": "REUSE PRIMERS",
 
     // Tutorial categories (hub sections + sidebar navigation)
     "tut.cat.switch.name": "Switching guides",
@@ -1412,6 +1446,9 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "tut.cat.gs.name": "Getting started",
     "tut.cat.gs.en": "GETTING STARTED",
     "tut.cat.gs.desc": "Start here in order: connect DeepSeek first, then bring your plasmids into the library.",
+    "tut.cat.cloning.name": "Molecular cloning",
+    "tut.cat.cloning.en": "MOLECULAR CLONING",
+    "tut.cat.cloning.desc": "Everyday cloning-design operations, illustrated step by step — more guides on the way.",
     "tut.cat.analysis.name": "Data analysis",
     "tut.cat.analysis.en": "DATA ANALYSIS",
     "tut.cat.analysis.desc": "View, search, and quantify sequencing data.",
@@ -1455,7 +1492,7 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
       "Create a project and drag plasmids in to group them; browse them in place by storage path; and once AI is configured, every plasmid carries property tags — click one to filter out every matching plasmid.",
     "tut.lib.3.name": "AI generates property tags automatically",
     "tut.lib.3.desc":
-      "After finishing Tutorial 1, scanning or opening a plasmid generates tags such as lentiviral, sgRNA, or ampicillin. Refresh in bulk from the table header — fill in only the missing tags, or regenerate all of them.",
+      "After finishing Tutorial 2, scanning or opening a plasmid generates tags such as lentiviral, sgRNA, or ampicillin. Refresh in bulk from the table header — fill in only the missing tags, or regenerate all of them.",
     "tut.lib.4.name": "Locate plasmids through the AI assistant",
     "tut.lib.4.desc":
       "Describe what you need, e.g. \"find a Type I CRISPR plasmid\": the assistant searches the whole library and lists candidates with their properties and suggested uses.",
@@ -1495,9 +1532,9 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "tut.lang.headEn": "TUTORIAL 5 · ANY LANGUAGE",
     "tut.lang.title": "Translate the interface into any language with AI",
     "tut.lang.lead":
-      "GenePad ships with Chinese and English interfaces — every other language starts here: open Settings → Language, click AI Translate, and type the target language to generate and apply a language pack automatically. Finish Tutorial 1 first so the AI is configured.",
+      "GenePad ships with Chinese and English interfaces — every other language starts here: open Settings → Language, click AI Translate, and type the target language to generate and apply a language pack automatically. Finish Tutorial 2 first so the AI is configured.",
     "tut.lang.1.name": "Open Settings",
-    "tut.lang.1.desc": "Same as Tutorial 1: launch GenePad and click the gear icon in the top-right corner of the welcome screen.",
+    "tut.lang.1.desc": "Same as Tutorial 2: launch GenePad and click the gear icon in the top-right corner of the welcome screen.",
     "tut.lang.2.name": "Open Language settings, click AI Translate",
     "tut.lang.2.desc":
       "Choose \"Language\" in the left sidebar and click \"AI Translate\". This page also lets you import / export language files manually.",
@@ -1548,7 +1585,28 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "tut.langpack.dl.hint": "Compatible with GenePad 0.7.x. No unzipping needed — import the file directly as in step 3.",
     "tut.langpack.dl.btn": "Download",
     "tut.langpack.note":
-      "Language packs contain interface text only — never sequences or file data. Official packs are updated with each release; import the new file to upgrade. Want another language? Tutorial 4 generates packs for any language with AI translation.",
+      "Language packs contain interface text only — never sequences or file data. Official packs are updated with each release; import the new file to upgrade. Want another language? Tutorial 5 generates packs for any language with AI translation.",
+
+    // Tutorial 7: import existing primers (molecular cloning category)
+    "tut.primers.head": "Tutorial 7 · Import existing primers",
+    "tut.primers.headEn": "TUTORIAL 7 · IMPORT PRIMERS",
+    "tut.primers.title": "Reuse the primers you already have, straight onto the current selection",
+    "tut.primers.lead":
+      "The primer you need for mutagenesis, assembly, or colony-check design often already lives in an old plasmid — no need to redesign it, and no need to reopen old files just to look it up. GenePad gathers primers from every plasmid you've opened: select the target region of the current plasmid, right-click → \"Add existing primer\", and tick the ones you need.",
+    "tut.primers.1.name": "Select the target region, right-click → \"Add existing primer\"",
+    "tut.primers.1.desc":
+      "Drag-select the target region in the sequence view (a 120 bp segment at 5948–6067 in this example), then right-click and choose \"Add existing primer\".",
+    "tut.primers.1.shot": "Region selected in the sequence view — choose \"Add existing primer\" in the context menu",
+    "tut.primers.2.name": "Tick primers from every plasmid you've opened",
+    "tut.primers.2.desc":
+      "The dialog gathers primers from all the plasmid files you have opened: name, sequence, binding mode, and source file at a glance. Tick the primers you need (multi-select works) and click \"Add\" to import them into the current plasmid.",
+    "tut.primers.2.shot": "Tick primers from other plasmids — the source file column shows where each came from — then click \"Add\"",
+    "tut.primers.3.name": "Primers land on the selection at their binding sites",
+    "tut.primers.3.desc":
+      "Done — the primers that can bind the selected region are added to it, annotated at their actual binding positions and directions on both strands, with no manual alignment.",
+    "tut.primers.3.shot": "Primers that bind the selected region have been added onto the selection",
+    "tut.primers.note":
+      "The list only includes primers from plasmids you've opened in GenePad — to make a primer available here, open the plasmid file that contains it once.",
 
     // Tutorial 1: switch from SnapGene (migration category, featured first on the hub)
     "title.tutorial.snapgene": "SnapGene Alternative: Free Cross-platform Plasmid Map Software | GenePad",

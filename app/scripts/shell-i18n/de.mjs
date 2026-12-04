@@ -75,6 +75,11 @@ export default {
       description:
         "GenePad-Tutorial zur Sprache der Oberfläche: Öffnen Sie Einstellungen → Language, um zwischen den eingebauten Sprachen Chinesisch/Englisch zu wechseln, oder importieren Sie über „Import Language File“ ein offizielles Sprachpaket (Deutsch, Russisch, Japanisch, Koreanisch, Französisch) — die gesamte Oberfläche wechselt sofort, ohne Konfiguration. Schritt für Schritt mit Screenshots; alle fünf offiziellen Pakete stehen zum Download bereit.",
     },
+    "tutorial-primers": {
+      title: "Primer-Import-Tutorial - GenePad | Primer aus geöffneten Plasmiden wiederverwenden",
+      description:
+        "GenePad-Tutorial Schritt für Schritt: einen Bereich in der Sequenzansicht markieren, per Rechtsklick „Vorhandenen Primer hinzufügen“ wählen und Primer aus allen geöffneten Plasmiden abhaken — die den Bereich binden können, werden an ihren Bindestellen auf der Auswahl annotiert. Jeder Schritt mit echten Screenshots illustriert.",
+    },
     "feedback": {
       title: "Nachrichten & Feedback - GenePad | Öffentliche Nutzernachrichten",
       description:

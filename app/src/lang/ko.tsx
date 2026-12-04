@@ -28,6 +28,7 @@ const ko: Record<TKey, ReactNode> = {
   "title.tutorial.ngs": "NGS 분석 튜토리얼 - GenePad | fastq.gz 조회 및 풍부도 리포트",
   "title.tutorial.lang": "원하는 언어 사용 튜토리얼 - GenePad | AI로 언어 팩 번역하기",
   "title.tutorial.langpack": "UI 언어 설정 튜토리얼 - GenePad | 내장 언어와 공식 언어 팩",
+  "title.tutorial.primers": "기존 프라이머 가져오기 튜토리얼 - GenePad | 열었던 플라스미드의 프라이머 재활용",
   "title.projects": "프로젝트 - GenePad | 플라스미드 파트 라이브러리 및 코돈 지도",
   "title.tech": "개발자 문서 - GenePad",
   "title.stats": "실시간 통계 - GenePad | 공개 사용 통계",
@@ -574,6 +575,10 @@ const ko: Record<TKey, ReactNode> = {
   "tut.toc.langpack.desc":
     "설정 → Language 열기: 내장 중국어·영어는 한 번의 클릭으로 전환하고, 공식 언어 팩을 가져오면 독일어·러시아어·일본어·한국어·프랑스어 화면을 쓸 수 있습니다.",
   "tut.toc.langpack.en": "UI LANGUAGE",
+  "tut.toc.primers.name": "기존 프라이머 가져오기",
+  "tut.toc.primers.desc":
+    "영역을 선택하고 우클릭 → 「기존 프라이머 추가」. 열었던 모든 플라스미드에서 후보에 체크하면 — 선택 영역에 결합할 수 있는 프라이머가 한 번의 클릭으로 추가됩니다.",
+  "tut.toc.primers.en": "REUSE PRIMERS",
   "tut.cat.switch.name": "전환 가이드",
   "tut.cat.switch.en": "SWITCHING GUIDES",
   "tut.cat.switch.desc": "SnapGene 등에서 GenePad로 워크플로를 옮기는 방법: 파일이 호환되고 일상 작업도 그대로 — 둘 중 하나만 쓸 필요는 없습니다",
@@ -581,6 +586,9 @@ const ko: Record<TKey, ReactNode> = {
   "tut.cat.gs.name": "빠른 시작",
   "tut.cat.gs.en": "GETTING STARTED",
   "tut.cat.gs.desc": "처음이라면 순서대로 진행하세요. 먼저 AI를 연결하고, 그다음 플라스미드 파일을 라이브러리로 관리합니다.",
+  "tut.cat.cloning.name": "분자 클로닝",
+  "tut.cat.cloning.en": "MOLECULAR CLONING",
+  "tut.cat.cloning.desc": "클로닝 설계의 일상 작업을 단계별 그림으로 설명합니다. 앞으로도 계속 추가될 예정입니다.",
   "tut.cat.analysis.name": "데이터 분석",
   "tut.cat.analysis.en": "DATA ANALYSIS",
   "tut.cat.analysis.desc": "시퀀싱 데이터의 열람, 검색, 정량 분석.",
@@ -624,7 +632,7 @@ const ko: Record<TKey, ReactNode> = {
     "새 프로젝트를 만들고 플라스미드를 끌어다 놓으면 분류가 끝납니다. 저장 경로 그대로 탐색할 수도 있습니다. AI를 설정하면 플라스미드마다 특성 태그가 붙어 태그 클릭만으로 관련 플라스미드를 모두 걸러 냅니다.",
   "tut.lib.3.name": "AI가 특성 태그 자동 생성",
   "tut.lib.3.desc":
-    "튜토리얼 1의 설정을 마친 뒤에는 플라스미드를 스캔하거나 열 때 lentiviral, sgRNA, ampicillin 같은 태그가 자동 생성됩니다. 표 헤더에서 일괄 새로 고침할 수도 있습니다. 누락된 태그만 채우거나 전체를 다시 생성하세요.",
+    "튜토리얼 2의 설정을 마친 뒤에는 플라스미드를 스캔하거나 열 때 lentiviral, sgRNA, ampicillin 같은 태그가 자동 생성됩니다. 표 헤더에서 일괄 새로 고침할 수도 있습니다. 누락된 태그만 채우거나 전체를 다시 생성하세요.",
   "tut.lib.4.name": "AI 어시스턴트로 속성 검색",
   "tut.lib.4.desc":
     "AI 어시스턴트에게 바로 요구를 말하면 됩니다. 예: 'Type I CRISPR 플라스미드 찾아 줘' — 어시스턴트가 라이브러리 전체를 검색해 후보와 각 플라스미드의 특성, 추천 용도를 설명해 줍니다.",
@@ -664,9 +672,9 @@ const ko: Record<TKey, ReactNode> = {
   "tut.lang.headEn": "TUTORIAL 5 · ANY LANGUAGE",
   "tut.lang.title": "AI 번역으로 인터페이스를 원하는 언어로",
   "tut.lang.lead":
-    "GenePad는 중국어와 영어 인터페이스가 내장되어 있으며, 다른 언어는 공식 지원을 기다릴 필요가 없습니다. 설정 → Language를 열고 'AI Translate'를 클릭한 뒤 목표 언어를 입력하면 언어 팩이 자동 생성되어 적용됩니다. 먼저 튜토리얼 1로 AI 설정을 마쳐 주세요.",
+    "GenePad는 중국어와 영어 인터페이스가 내장되어 있으며, 다른 언어는 공식 지원을 기다릴 필요가 없습니다. 설정 → Language를 열고 'AI Translate'를 클릭한 뒤 목표 언어를 입력하면 언어 팩이 자동 생성되어 적용됩니다. 먼저 튜토리얼 2로 AI 설정을 마쳐 주세요.",
   "tut.lang.1.name": "설정 열기",
-  "tut.lang.1.desc": "튜토리얼 1과 같습니다. GenePad를 시작하고 환영 화면 오른쪽 위의 톱니바퀴 아이콘을 클릭해 설정 창을 엽니다.",
+  "tut.lang.1.desc": "튜토리얼 2와 같습니다. GenePad를 시작하고 환영 화면 오른쪽 위의 톱니바퀴 아이콘을 클릭해 설정 창을 엽니다.",
   "tut.lang.2.name": "Language 설정으로 들어가 AI Translate 클릭",
   "tut.lang.2.desc":
     "설정 왼쪽에서 'Language'를 선택하고 'AI Translate'를 클릭합니다. 이 화면에서는 언어 파일을 수동으로 가져오기 / 내보내기할 수도 있습니다.",
@@ -717,7 +725,28 @@ const ko: Record<TKey, ReactNode> = {
   "tut.langpack.dl.hint": "GenePad 0.7.x 호환. 압축 해제 불필요 — 단계 3과 같은 방식으로 파일을 바로 가져오면 됩니다.",
   "tut.langpack.dl.btn": "내려받기",
   "tut.langpack.note":
-    "언어 팩에는 화면 텍스트만 들어 있으며 서열이나 파일 데이터는 포함되지 않습니다. 공식 팩은 버전마다 갱신되므로 새 파일을 다시 가져오면 최신 상태가 됩니다. 다른 언어가 필요하신가요? 튜토리얼 4에서 AI 번역으로 어떤 언어의 팩이든 만들 수 있습니다.",
+    "언어 팩에는 화면 텍스트만 들어 있으며 서열이나 파일 데이터는 포함되지 않습니다. 공식 팩은 버전마다 갱신되므로 새 파일을 다시 가져오면 최신 상태가 됩니다. 다른 언어가 필요하신가요? 튜토리얼 5에서 AI 번역으로 어떤 언어의 팩이든 만들 수 있습니다.",
+
+  // 튜토리얼 7: 기존 프라이머 가져오기 (분자 클로닝 카테고리)
+  "tut.primers.head": "튜토리얼 7 · 기존 프라이머 가져오기",
+  "tut.primers.headEn": "TUTORIAL 7 · IMPORT PRIMERS",
+  "tut.primers.title": "손에 있는 프라이머를 한 번의 클릭으로 현재 선택 영역에",
+  "tut.primers.lead":
+    "점돌연변이·어셈블리·콜론 확인 설계에 쓸 프라이머는 이미 오래된 플라스미드 속에 있는 경우가 많습니다. 다시 설계할 것도, 프라이머 하나 찾느라 옛 파일을 다시 열 것도 없습니다. GenePad는 열었던 모든 플라스미드의 프라이머를 모아 둡니다. 현재 플라스미드에서 목표 영역을 선택하고 우클릭 → 「기존 프라이머 추가」, 목록에서 필요한 것에 체크하면 끝입니다.",
+  "tut.primers.1.name": "목표 영역을 선택하고 우클릭 → 「기존 프라이머 추가」",
+  "tut.primers.1.desc":
+    "서열 뷰에서 목표 영역을 드래그로 선택합니다(예: 5948–6067의 120 bp 구간). 그 상태에서 우클릭해 「기존 프라이머 추가」를 고릅니다.",
+  "tut.primers.1.shot": "서열 뷰에서 영역 선택 — 우클릭 메뉴에서 「기존 프라이머 추가」 선택",
+  "tut.primers.2.name": "열었던 모든 플라스미드에서 프라이머에 체크",
+  "tut.primers.2.desc":
+    "대화상자에는 지금까지 연 모든 플라스미드 파일의 프라이머가 모입니다: 이름·서열·결합 모드·출처 파일을 한눈에 볼 수 있습니다. 필요한 프라이머에 체크(다중 선택 가능)하고 「추가」를 누르면 현재 플라스미드로 들어옵니다.",
+  "tut.primers.2.shot": "다른 플라스미드의 프라이머에 체크 — 출처 파일 열에서 유래를 확인하고 「추가」 클릭",
+  "tut.primers.3.name": "프라이머가 결합 위치 그대로 선택 영역에 놓입니다",
+  "tut.primers.3.desc":
+    "완료 — 선택 영역에 결합할 수 있는 프라이머가 추가되었습니다. 실제 결합 위치와 방향 그대로 두 가닥 위에 표시되므로 수동 정렬이 필요 없습니다.",
+  "tut.primers.3.shot": "선택 영역에 결합할 수 있는 프라이머가 선택 영역에 추가된 모습",
+  "tut.primers.note":
+    "목록에는 GenePad에서 열었던 플라스미드의 프라이머만 들어 있습니다. 어떤 프라이머를 쓰고 싶다면 그 프라이머가 들어 있는 플라스미드 파일을 한 번만 열면 됩니다.",
 
   // 튜토리얼 1: SnapGene에서 전환 (마이그레이션 카테고리, 허브 페이지 최상단)
   "title.tutorial.snapgene": "SnapGene 대안 - GenePad | 무료 크로스플랫폼 플라스미드 지도 편집기",

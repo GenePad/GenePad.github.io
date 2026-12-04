@@ -75,6 +75,11 @@ export default {
       description:
         "Tutoriel GenePad sur la langue de l’interface : ouvrez Réglages → Language pour basculer entre le chinois et l’anglais intégrés, ou importez via « Import Language File » un paquet officiel (allemand, russe, japonais, coréen, français) — toute l’interface bascule aussitôt, sans configuration. Pas à pas illustré, les cinq paquets officiels en téléchargement.",
     },
+    "tutorial-primers": {
+      title: "Tutoriel d’import de primers - GenePad | Réutiliser les primers des plasmides déjà ouverts",
+      description:
+        "Tutoriel GenePad pas à pas : sélectionnez une zone dans la vue séquence, clic droit → « Ajouter un primer existant », cochez des primers parmi tous les plasmides déjà ouverts — ceux qui peuvent se lier à la sélection s’y posent à leur site de liaison. Chaque étape est illustrée avec de vraies captures d’écran.",
+    },
     "feedback": {
       title: "Messages et feedback - GenePad | Messages publics des utilisateurs",
       description:

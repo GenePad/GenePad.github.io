@@ -334,6 +334,37 @@ export const TUTORIALS: TutorialEntry[] = [
     },
     note: "tut.langpack.note",
   },
+  {
+    id: "primers",
+    pageTitle: "title.tutorial.primers",
+    toc: {
+      name: "tut.toc.primers.name",
+      desc: "tut.toc.primers.desc",
+      en: "tut.toc.primers.en",
+    },
+    head: "tut.primers.head",
+    headEn: "tut.primers.headEn",
+    title: "tut.primers.title",
+    lead: "tut.primers.lead",
+    steps: [
+      {
+        name: "tut.primers.1.name",
+        desc: "tut.primers.1.desc",
+        shots: [{ src: "shots/primer-import-01.webp", shot: "tut.primers.1.shot" }],
+      },
+      {
+        name: "tut.primers.2.name",
+        desc: "tut.primers.2.desc",
+        shots: [{ src: "shots/primer-import-02.webp", shot: "tut.primers.2.shot" }],
+      },
+      {
+        name: "tut.primers.3.name",
+        desc: "tut.primers.3.desc",
+        shots: [{ src: "shots/primer-import-03.webp", shot: "tut.primers.3.shot" }],
+      },
+    ],
+    note: "tut.primers.note",
+  },
 ];
 
 /** 教程详情页地址（相对链接，中文主机 / en 镜像 / GitHub Pages 均适用；
@@ -368,6 +399,13 @@ export const TUTORIAL_CATEGORIES: TutorialCategory[] = [
     en: "tut.cat.gs.en",
     desc: "tut.cat.gs.desc",
     tutorials: ["ai", "library", "lang", "langpack"],
+  },
+  {
+    id: "cloning",
+    name: "tut.cat.cloning.name",
+    en: "tut.cat.cloning.en",
+    desc: "tut.cat.cloning.desc",
+    tutorials: ["primers"],
   },
   {
     id: "analysis",

@@ -41,6 +41,7 @@ const ROOT_PATHS = [
   "/tutorial-ngs",
   "/tutorial-lang",
   "/tutorial-langpack",
+  "/tutorial-primers",
   "/feedback",
 ];
 

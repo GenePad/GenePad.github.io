@@ -28,6 +28,7 @@ const de: Record<TKey, ReactNode> = {
   "title.tutorial.ngs": "NGS-Analyse-Tutorial - GenePad | fastq.gz ansehen & Häufigkeitsbericht",
   "title.tutorial.lang": "Sprach-Tutorial - GenePad | Sprachpakete mit KI übersetzen",
   "title.tutorial.langpack": "Sprache der Oberfläche einstellen - GenePad | Eingebaute Sprachen & offizielle Sprachpakete",
+  "title.tutorial.primers": "Primer-Import-Tutorial - GenePad | Primer aus geöffneten Plasmiden wiederverwenden",
   "title.projects": "Projekte - GenePad | Plasmid-Element-Bibliotheken & Codon-Karten",
   "title.tech": "Entwicklerdokumentation - GenePad",
   "title.stats": "Live-Statistiken - GenePad | Öffentliche Nutzungsstatistiken",
@@ -577,6 +578,10 @@ const de: Record<TKey, ReactNode> = {
   "tut.toc.langpack.desc":
     "Einstellungen → Language öffnen: zwischen den eingebauten Sprachen Chinesisch/Englisch per Klick wechseln oder ein offizielles Sprachpaket für Deutsch, Russisch, Japanisch, Koreanisch oder Französisch importieren.",
   "tut.toc.langpack.en": "UI LANGUAGE",
+  "tut.toc.primers.name": "Vorhandene Primer importieren",
+  "tut.toc.primers.desc":
+    "Bereich markieren, Rechtsklick → „Vorhandenen Primer hinzufügen“, Kandidaten aus allen geöffneten Plasmiden abhaken — die passenden landen mit einem Klick auf der Auswahl.",
+  "tut.toc.primers.en": "REUSE PRIMERS",
   "tut.cat.switch.name": "Umstieg",
   "tut.cat.switch.en": "SWITCHING GUIDES",
   "tut.cat.switch.desc": "Bestehende SnapGene-Workflows zu GenePad übertragen: Dateien interoperabel, Alltag übernommen, kein Entweder-oder",
@@ -584,6 +589,9 @@ const de: Record<TKey, ReactNode> = {
   "tut.cat.gs.name": "Erste Schritte",
   "tut.cat.gs.en": "ERSTE SCHRITTE",
   "tut.cat.gs.desc": "Der Reihe nach starten: erst die KI anbinden, dann die Plasmid-Dateien in die Bibliothek bringen.",
+  "tut.cat.cloning.name": "Molekulares Klonieren",
+  "tut.cat.cloning.en": "MOLECULAR CLONING",
+  "tut.cat.cloning.desc": "Alltägliche Arbeitsschritte des Klonierungsdesigns, Schritt für Schritt illustriert — weitere Anleitungen folgen.",
   "tut.cat.analysis.name": "Datenanalyse",
   "tut.cat.analysis.en": "DATENANALYSE",
   "tut.cat.analysis.desc": "Sequenzdaten ansehen, durchsuchen und quantifizieren.",
@@ -627,7 +635,7 @@ const de: Record<TKey, ReactNode> = {
     "Projekt anlegen und Plasmide hineinziehen — damit ist alles sortiert; oder Dateien nach Speicherpfad durchstöbern, ohne etwas zu verschieben; und mit konfigurierter KI trägt jedes Plasmid seine Eigenschafts-Tags — ein Klick darauf filtert alle passenden Plasmide heraus.",
   "tut.lib.3.name": "Die KI erzeugt Eigenschafts-Tags automatisch",
   "tut.lib.3.desc":
-    "Nach dem Abschluss von Tutorial 1 entstehen beim Scannen oder Öffnen eines Plasmids automatisch Tags wie lentiviral, sgRNA oder ampicillin; über den Tabellenkopf im Stapel aktualisieren — nur fehlende Tags ergänzen oder alles neu generieren.",
+    "Nach dem Abschluss von Tutorial 2 entstehen beim Scannen oder Öffnen eines Plasmids automatisch Tags wie lentiviral, sgRNA oder ampicillin; über den Tabellenkopf im Stapel aktualisieren — nur fehlende Tags ergänzen oder alles neu generieren.",
   "tut.lib.4.name": "Plasmide über den KI-Assistenten finden",
   "tut.lib.4.desc":
     "Den Bedarf einfach beschreiben, etwa „finde ein Typ-I-CRISPR-Plasmid“: Der Assistent durchsucht die gesamte Bibliothek und listet Kandidaten mit deren Eigenschaften und empfohlener Verwendung auf.",
@@ -667,9 +675,9 @@ const de: Record<TKey, ReactNode> = {
   "tut.lang.headEn": "TUTORIAL 5 · BELIEBIGE SPRACHE",
   "tut.lang.title": "Die Oberfläche per KI in jede Sprache übersetzen",
   "tut.lang.lead":
-    "GenePad bringt chinesische und englische Oberflächen mit — jede weitere Sprache beginnt hier: Einstellungen → Language öffnen, auf „AI Translate“ klicken und die Zielsprache eingeben; das Sprachpaket wird automatisch erzeugt und angewendet. Bitte zuerst Tutorial 1 abschließen, damit die KI konfiguriert ist.",
+    "GenePad bringt chinesische und englische Oberflächen mit — jede weitere Sprache beginnt hier: Einstellungen → Language öffnen, auf „AI Translate“ klicken und die Zielsprache eingeben; das Sprachpaket wird automatisch erzeugt und angewendet. Bitte zuerst Tutorial 2 abschließen, damit die KI konfiguriert ist.",
   "tut.lang.1.name": "Einstellungen öffnen",
-  "tut.lang.1.desc": "Wie in Tutorial 1: GenePad starten und oben rechts auf dem Willkommensbildschirm auf das Zahnrad-Symbol klicken — das Einstellungsfenster öffnet sich.",
+  "tut.lang.1.desc": "Wie in Tutorial 2: GenePad starten und oben rechts auf dem Willkommensbildschirm auf das Zahnrad-Symbol klicken — das Einstellungsfenster öffnet sich.",
   "tut.lang.2.name": "Language-Einstellungen öffnen, auf „AI Translate“ klicken",
   "tut.lang.2.desc":
     "Im linken Bereich „Language“ wählen und auf „AI Translate“ klicken. Auf dieser Seite lassen sich Sprachdateien auch von Hand importieren / exportieren.",
@@ -720,7 +728,28 @@ const de: Record<TKey, ReactNode> = {
   "tut.langpack.dl.hint": "Kompatibel mit GenePad 0.7.x; kein Entpacken nötig — die Datei direkt wie in Schritt 3 importieren.",
   "tut.langpack.dl.btn": "Herunterladen",
   "tut.langpack.note":
-    "Sprachpakete enthalten nur Oberflächentexte — niemals Sequenzen oder Dateidaten. Offizielle Pakete werden mit jeder Version aktualisiert; zum Aktualisieren einfach die neue Datei importieren. Weitere Sprache gewünscht? Tutorial 4 erzeugt Sprachpakete für beliebige Sprachen per KI-Übersetzung.",
+    "Sprachpakete enthalten nur Oberflächentexte — niemals Sequenzen oder Dateidaten. Offizielle Pakete werden mit jeder Version aktualisiert; zum Aktualisieren einfach die neue Datei importieren. Weitere Sprache gewünscht? Tutorial 5 erzeugt Sprachpakete für beliebige Sprachen per KI-Übersetzung.",
+
+  // 教程七：导入已有引物（分子克隆分类）
+  "tut.primers.head": "Tutorial 7 · Vorhandene Primer importieren",
+  "tut.primers.headEn": "TUTORIAL 7 · PRIMER IMPORTIEREN",
+  "tut.primers.title": "Bereits vorhandene Primer mit einem Klick auf die aktuelle Auswahl übernehmen",
+  "tut.primers.lead":
+    "Der Primer, den man für Mutagenese, Assembly oder Kolonie-Checks braucht, liegt oft schon in einem alten Plasmid — kein Grund, ihn neu zu entwerfen, und keiner, alte Dateien nur wegen eines Primers wiederzuöffnen. GenePad sammelt die Primer aller geöffneten Plasmide: Zielbereich im aktuellen Plasmid markieren, Rechtsklick → „Vorhandenen Primer hinzufügen“, die Gewünschten in der Liste ankreuzen — fertig.",
+  "tut.primers.1.name": "Zielbereich markieren, Rechtsklick → „Vorhandenen Primer hinzufügen“",
+  "tut.primers.1.desc":
+    "In der Sequenzansicht den Zielbereich aufziehen (im Beispiel ein 120-bp-Abschnitt bei 5948–6067), dann rechtsklicken und „Vorhandenen Primer hinzufügen“ wählen.",
+  "tut.primers.1.shot": "Bereich in der Sequenzansicht markiert — „Vorhandenen Primer hinzufügen“ im Kontextmenü wählen",
+  "tut.primers.2.name": "Primer aus allen geöffneten Plasmiden ankreuzen",
+  "tut.primers.2.desc":
+    "Der Dialog sammelt die Primer aller geöffneten Plasmiddateien: Name, Sequenz, Bindemodus und Quelldatei auf einen Blick. Gewünschte Primer ankreuzen (Mehrfachauswahl möglich) und auf „Add“ klicken, um sie ins aktuelle Plasmid zu übernehmen.",
+  "tut.primers.2.shot": "Primer aus anderen Plasmiden ankreuzen — die Spalte „Quelldatei“ zeigt die Herkunft — dann auf „Add“ klicken",
+  "tut.primers.3.name": "Primer landen an ihren Bindestellen auf der Auswahl",
+  "tut.primers.3.desc":
+    "Fertig — die Primer, die den markierten Bereich binden können, werden darauf eingetragen: an ihren tatsächlichen Bindungspositionen und -richtungen auf beiden Strängen annotiert, ganz ohne manuelles Ausrichten.",
+  "tut.primers.3.shot": "Primer, die den markierten Bereich binden, wurden auf der Auswahl platziert",
+  "tut.primers.note":
+    "Die Liste enthält nur Primer aus Plasmiden, die in GenePad geöffnet waren: Öffnen Sie das Plasmid einmal in GenePad, erscheinen seine Primer hier.",
 
   // Tutorial 1: Von SnapGene wechseln (Migrationskategorie, auf der Hub-Seite zuerst)
   "title.tutorial.snapgene": "SnapGene-Alternative - GenePad | Kostenloser Plasmidkarten-Editor für alle Plattformen",

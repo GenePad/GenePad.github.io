@@ -76,7 +76,7 @@ Exception: the mirror pages (`docs/en/*.html` at `en.genepad.cn`,
 `docs/cn/*.html` at `cn.genepad.cn`, and the generated `docs/{de,ru,jp,kr,fr}/*.html`)
 are **not** listed here — a sitemap must
 not mix hosts. Each mirror host gets its **own** single-host sitemap instead:
-`docs/<dir>/sitemap.xml` (13 indexable pages, stats excluded) is **generated
+`docs/<dir>/sitemap.xml` (14 indexable pages, stats excluded) is **generated
 by `app/scripts/gen-shells.mjs` on every build** — do not hand-edit those.
 `docs/aav/sitemap.xml` (single entry) is the same-idea hand-maintained sitemap
 for the separate host `aav.genepad.cn` and is likewise not in the main sitemap.
@@ -156,7 +156,7 @@ so it exists on every page; `openFeedback()` event-bus trigger used by `TechSupp
 the home-page `FeedbackTicker` banner; `feedbackApiUrl()` returns same-origin
 `/api/feedback` on all CF-hosted hosts and falls back to the absolute
 `genepad.pages.dev` URL only on genepad.github.io). The wall page is the standard
-14-shell set (`app/feedback.html` + `app/{en,cn}/feedback.html` hand-written, five
+15-shell set (`app/feedback.html` + `app/{en,cn}/feedback.html` hand-written, five
 mirrors generated; wired in `vite.config.ts` / `gen-shells.mjs` / `shell-i18n/*.mjs` /
 `check-dict-keys.mjs` / `prerender.mjs` — prerender serves a stub empty list for
 `/api/feedback/list` so the baked HTML shows the empty state). `/api/` is a
@@ -252,8 +252,8 @@ Seven crawler-facing pure-language mirrors of the bilingual pages (+ stats) —
 search engines can index each language without changing anything about how
 genepad.cn behaves for users:
 
-- **Shells**: 14 shells per mirror (index, tech-support, projects, library,
-  ngs, tutorial ×7, feedback, stats) at `app/<dir>/*.html`, built to
+- **Shells**: 15 shells per mirror (index, tech-support, projects, library,
+  ngs, tutorial ×8, feedback, stats) at `app/<dir>/*.html`, built to
   `docs/<dir>/` via
   the mirror inputs in `app/vite.config.ts`. They share the same `/src`
   modules as the zh pages. `app/en/*.html` and `app/cn/*.html` are

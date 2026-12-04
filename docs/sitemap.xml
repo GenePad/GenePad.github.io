@@ -23,7 +23,7 @@
     </url>
     <url>
         <loc>https://genepad.cn/tutorial</loc>
-        <lastmod>2026-09-27</lastmod>
+        <lastmod>2026-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -41,7 +41,7 @@
     </url>
     <url>
         <loc>https://genepad.cn/tutorial-library</loc>
-        <lastmod>2026-09-27</lastmod>
+        <lastmod>2026-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -53,13 +53,19 @@
     </url>
     <url>
         <loc>https://genepad.cn/tutorial-lang</loc>
-        <lastmod>2026-09-27</lastmod>
+        <lastmod>2026-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://genepad.cn/tutorial-langpack</loc>
-        <lastmod>2026-09-27</lastmod>
+        <lastmod>2026-12-04</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://genepad.cn/tutorial-primers</loc>
+        <lastmod>2026-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
