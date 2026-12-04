@@ -279,6 +279,7 @@ const zhDict = {
     "fbw.prev": "上一页",
     "fbw.next": "下一页",
     "fbw.messages": "条留言",
+    "fbw.replyLabel": "开发者回复",
 
     // 子页面共用
     "sub.back": "返回首页",
@@ -1091,6 +1092,7 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "fbw.prev": "Previous",
     "fbw.next": "Next",
     "fbw.messages": "messages",
+    "fbw.replyLabel": "Developer reply",
 
     // 子页面共用
     "sub.back": "Back to Home",

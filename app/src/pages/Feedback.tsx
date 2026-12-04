@@ -15,6 +15,7 @@ interface FeedbackItem {
   text: string;
   contact: string | null;
   images: string[];
+  reply: string | null;
   createdAt: number;
 }
 
@@ -143,6 +144,16 @@ export default function Feedback() {
                       <p className="whitespace-pre-wrap break-words text-[13.5px] leading-7 text-ink/85">
                         {item.text}
                       </p>
+                      {item.reply && (
+                        <div className="mt-4 border-l-2 border-gfp-deep/60 pl-4">
+                          <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-gfp-deep">
+                            {t("fbw.replyLabel")}
+                          </p>
+                          <p className="mt-1.5 whitespace-pre-wrap break-words text-[13px] leading-6 text-ink/70">
+                            {item.reply}
+                          </p>
+                        </div>
+                      )}
                       <p className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-1 pt-5 font-mono text-[10.5px] tracking-[0.12em] text-ink/45">
                         <span>{fmtDate(item.createdAt)}</span>
                         {item.contact && (

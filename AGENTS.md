@@ -200,6 +200,14 @@ Data locations & moderation runbook (all manual, in the Cloudflare dashboard):
   - Hide a message (stays in DB, disappears from wall + ticker):
     `UPDATE feedback SET hidden = 1 WHERE id = '<id>';`
   - Delete a message: `DELETE FROM feedback WHERE id = '<id>';`
+  - **Developer reply** (added 2026-12-04): `reply` column (nullable TEXT, migration
+    `ALTER TABLE feedback ADD COLUMN reply TEXT;`), returned by `/api/feedback/list`
+    as `reply` and rendered on the wall under the original message with an i18n'd
+    「开发者回复」 label (`fbw.replyLabel`). Replies are written by hand in the D1
+    console — there is no admin API:
+    `UPDATE feedback SET reply = '……' WHERE id = '<id>';` (clear with `reply = NULL`).
+    Wall UI: `app/src/pages/Feedback.tsx`; home ticker deliberately shows the reply-less
+    text-only card.
 - The `feedback_ip_window` rate-limit table needs no maintenance (rows are one per IP,
   tiny); optional purge: `DELETE FROM feedback_ip_window WHERE window_start < <ms-epoch>;`
 

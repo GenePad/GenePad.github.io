@@ -268,6 +268,7 @@ const de: Record<TKey, ReactNode> = {
   "fbw.prev": "Zurück",
   "fbw.next": "Weiter",
   "fbw.messages": "Nachrichten",
+  "fbw.replyLabel": "Antwort des Entwicklers",
 
   // 子页面共用
   "sub.back": "Zurück zur Startseite",

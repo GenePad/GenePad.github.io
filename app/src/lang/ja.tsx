@@ -269,6 +269,7 @@ const ja: Record<TKey, ReactNode> = {
   "fbw.prev": "前へ",
   "fbw.next": "次へ",
   "fbw.messages": "件のメッセージ",
+  "fbw.replyLabel": "開発者からの返信",
 
   // サブページ共通
   "sub.back": "ホームへ戻る",

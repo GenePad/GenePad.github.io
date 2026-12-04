@@ -44,11 +44,14 @@
 //     contact TEXT,
 //     page TEXT,
 //     images TEXT NOT NULL DEFAULT '[]',  -- 预留列:图片功能下线期间恒为 '[]'
+//     reply TEXT,                         -- 开发者回复(可空);在 D1 控制台手工 UPDATE
 //     ip_hash TEXT NOT NULL,
 //     user_agent TEXT,
 //     hidden INTEGER NOT NULL DEFAULT 0,
 //     created_at INTEGER NOT NULL
 //   );
+// 已建库升级(一次性,2026-12-04 回复功能):
+//   ALTER TABLE feedback ADD COLUMN reply TEXT;
 //   CREATE INDEX IF NOT EXISTS idx_feedback_created ON feedback (created_at);
 //   CREATE TABLE IF NOT EXISTS feedback_ip_window (
 //     ip_hash TEXT PRIMARY KEY,
@@ -293,7 +296,7 @@ async function handleFeedbackList(url, env) {
   try {
     const [rows, totalRow] = await Promise.all([
       env.DB.prepare(
-        `SELECT id, text, contact, images, created_at FROM feedback
+        `SELECT id, text, contact, images, reply, created_at FROM feedback
          WHERE hidden = 0${before ? ' AND created_at < ?2' : ''}
          ORDER BY created_at DESC LIMIT ?1`,
       )
@@ -306,6 +309,7 @@ async function handleFeedbackList(url, env) {
       text: row.text,
       contact: row.contact ? maskContact(row.contact) : null,
       images: JSON.parse(row.images ?? '[]'),
+      reply: row.reply ?? null,
       createdAt: Number(row.created_at),
     }));
     return json({ ok: true, items, total: Number(totalRow?.n ?? 0) }, 200, {

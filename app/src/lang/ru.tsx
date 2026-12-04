@@ -267,6 +267,7 @@ const ru: Record<TKey, ReactNode> = {
   "fbw.prev": "Назад",
   "fbw.next": "Вперёд",
   "fbw.messages": "сообщений",
+  "fbw.replyLabel": "Ответ разработчика",
 
   // 子页面共用
   "sub.back": "На главную",

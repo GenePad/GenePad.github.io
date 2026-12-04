@@ -265,6 +265,7 @@ const ko: Record<TKey, ReactNode> = {
   "fbw.prev": "이전",
   "fbw.next": "다음",
   "fbw.messages": "개의 메시지",
+  "fbw.replyLabel": "개발자 답변",
 
   // 하위 페이지 공용
   "sub.back": "홈으로 돌아가기",

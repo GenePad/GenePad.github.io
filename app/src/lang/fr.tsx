@@ -277,6 +277,7 @@ const fr: Record<TKey, ReactNode> = {
   "fbw.prev": "Précédent",
   "fbw.next": "Suivant",
   "fbw.messages": "messages",
+  "fbw.replyLabel": "Réponse du développeur",
 
   // Sous-pages communes
   "sub.back": "Retour à l’accueil",
