@@ -169,6 +169,15 @@
     animation: gp-marquee 36s linear infinite;
   }
 
+  /* 留言墙跑马灯：横向可滚动但不显示滚动条（触屏/滚轮仍可直接横滑） */
+  .gp-no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .gp-no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
   /* 主页反馈卡片轮播翻页淡入 */
   @keyframes gp-fade-in {
     from { opacity: 0; }
