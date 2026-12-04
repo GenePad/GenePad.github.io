@@ -114,6 +114,30 @@ export default function Feedback() {
                   {total.toLocaleString(locale)} {t("fbw.messages")}
                 </p>
               )}
+              {/* QQ 群二维码卡片：点击在新标签页打开原图，方便手机扫码 */}
+              <a
+                href="shots/qq-group.webp"
+                target="_blank"
+                rel="noopener"
+                className="ml-auto flex items-center gap-4 border border-line px-4 py-3 transition-colors hover:border-gfp-deep"
+              >
+                <img
+                  src="shots/qq-group.webp"
+                  alt={t("fb.qqNote") as string}
+                  width={480}
+                  height={480}
+                  loading="lazy"
+                  className="h-[96px] w-[96px]"
+                />
+                <span className="min-w-0">
+                  <span className="block font-mono text-[10px] uppercase tracking-[0.22em] text-gfp-deep">
+                    {t("fb.qqTitle")}
+                  </span>
+                  <span className="mt-1 block text-[12px] leading-5 text-ink/60">
+                    {t("fb.qqNote")}
+                  </span>
+                </span>
+              </a>
             </div>
           </Reveal>
 
