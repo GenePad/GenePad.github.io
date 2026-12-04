@@ -266,6 +266,7 @@ const fr: Record<TKey, ReactNode> = {
   "fb.close": "Fermer",
   "fb.qqTitle": "Scannez pour rejoindre la communauté",
   "fb.qqNote": "Groupe d'utilisateurs GenePad (QQ : 483242380)",
+  "fb.viewAll": "Voir tous les retours",
   "fbw.eyebrow": "MESSAGES PUBLICS",
   "fbw.title": "Messages et feedback",
   "fbw.lead":

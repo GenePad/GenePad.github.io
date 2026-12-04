@@ -269,6 +269,7 @@ const zhDict = {
     "fb.close": "关闭",
     "fb.qqTitle": "扫码加入交流群",
     "fb.qqNote": "GenePad 用户交流群（QQ 群：483242380）",
+    "fb.viewAll": "查看所有反馈",
     "fbw.eyebrow": "公开留言板",
     "fbw.title": "留言与反馈",
     "fbw.lead": "来自 GenePad 用户的公开留言——使用心得、问题反馈与功能建议，全部公开展示。",
@@ -1083,6 +1084,7 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "fb.close": "Close",
     "fb.qqTitle": "Scan to join the community",
     "fb.qqNote": "GenePad user group (QQ: 483242380)",
+    "fb.viewAll": "View all feedback",
     "fbw.eyebrow": "MESSAGE BOARD",
     "fbw.title": "Messages & Feedback",
     "fbw.lead":

@@ -258,6 +258,7 @@ const ja: Record<TKey, ReactNode> = {
   "fb.close": "閉じる",
   "fb.qqTitle": "QRコードで交流グループに参加",
   "fb.qqNote": "GenePad ユーザーグループ（QQ 群：483242380）",
+  "fb.viewAll": "すべてのフィードバックを見る",
   "fbw.eyebrow": "公開メッセージ",
   "fbw.title": "ユーザーの声",
   "fbw.lead":

@@ -231,12 +231,20 @@ export function FeedbackModal() {
             <div className="px-5 py-12 text-center md:px-6">
               <p className="font-mono text-[26px] text-gfp-deep">✓</p>
               <p className="mt-4 text-[14px] leading-7 text-ink/80">{t("fb.success")}</p>
-              <button
-                onClick={close}
-                className="mt-8 bg-ink px-6 py-3 font-mono text-[12px] tracking-[0.14em] text-paper transition-colors hover:bg-gfp-deep"
-              >
-                {t("fb.close")}
-              </button>
+              <div className="mt-8 flex items-center justify-center gap-3">
+                <a
+                  href="feedback"
+                  className="border border-line px-6 py-3 font-mono text-[12px] tracking-[0.14em] text-ink/70 transition-colors hover:border-gfp-deep hover:text-gfp-deep"
+                >
+                  {t("fb.viewAll")}
+                </a>
+                <button
+                  onClick={close}
+                  className="bg-ink px-6 py-3 font-mono text-[12px] tracking-[0.14em] text-paper transition-colors hover:bg-gfp-deep"
+                >
+                  {t("fb.close")}
+                </button>
+              </div>
             </div>
           ) : (
             <div className="md:flex">
@@ -292,13 +300,21 @@ export function FeedbackModal() {
                   <p className="text-[11px] leading-5 text-ink/40">
                     {text.trim().length}/{MAX_TEXT}
                   </p>
-                  <button
-                    onClick={submit}
-                    disabled={!text.trim() || !token || !captchaReady || captchaFailed}
-                    className="bg-ink px-6 py-3 font-mono text-[12px] tracking-[0.14em] text-paper transition-colors hover:bg-gfp-deep disabled:cursor-not-allowed disabled:opacity-40"
-                  >
-                    {phase === "sending" ? (t("fb.sending") as string) : (t("fb.submit") as string)}
-                  </button>
+                  <div className="flex items-center gap-3">
+                    <a
+                      href="feedback"
+                      className="border border-line px-5 py-3 font-mono text-[12px] tracking-[0.14em] text-ink/70 transition-colors hover:border-gfp-deep hover:text-gfp-deep"
+                    >
+                      {t("fb.viewAll")}
+                    </a>
+                    <button
+                      onClick={submit}
+                      disabled={!text.trim() || !token || !captchaReady || captchaFailed}
+                      className="bg-ink px-6 py-3 font-mono text-[12px] tracking-[0.14em] text-paper transition-colors hover:bg-gfp-deep disabled:cursor-not-allowed disabled:opacity-40"
+                    >
+                      {phase === "sending" ? (t("fb.sending") as string) : (t("fb.submit") as string)}
+                    </button>
+                  </div>
                 </div>
               </div>
 
