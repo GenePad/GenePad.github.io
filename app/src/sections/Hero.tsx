@@ -8,6 +8,7 @@ import {
   AppleIcon,
   LinuxIcon,
   AndroidIcon,
+  QqIcon,
 } from "./shared";
 import { useLang } from "../i18n";
 import { openFeedback } from "../feedback";
@@ -113,7 +114,11 @@ export default function Hero() {
                   className="inline-flex items-center gap-2.5 border border-line-strong px-6 py-3.5 text-[14px] font-medium text-ink transition-colors hover:border-gfp-deep hover:text-gfp-deep"
                 >
                   {t("fb.entry")}
-                  <span className="font-mono text-xs">✉</span>
+                  {/* 信封 + QQ 企鹅成对排列：与按钮文案同色，悬停一起变绿 */}
+                  <span className="inline-flex items-center gap-1.5">
+                    <span className="font-mono text-xs">✉</span>
+                    <QqIcon className="h-[13px] w-[13px]" />
+                  </span>
                 </button>
                 {/* de/ru/ja/ko/fr 镜像首页：直达「设置界面语言」教程（zh/en 主站与 en/cn 镜像不显示） */}
                 {(() => {

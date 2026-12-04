@@ -1,12 +1,14 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { Reveal, SectionHead, ArrowRight } from "./shared";
 import { useLang } from "../i18n";
 import { feedbackApiUrl, openFeedback } from "../feedback";
 
-/* ── 主页「用户反馈」分节（07，位于下载区之上）：留言卡片轮播 ──
-   数据来自公开 list 接口（contact 服务端已脱敏）；每 6 秒自动翻页，
-   悬停暂停，prefers-reduced-motion 时不自动播放；箭头/圆点可手动切换。
-   无留言时展示空态引导。样式与全站分节(SectionHead + Reveal + mono)一致。 */
+/* ── 主页「用户反馈」分节（07，位于下载区之上）：留言卡片跑马灯 ──
+   数据来自公开 list 接口（contact 服务端已脱敏）；单行卡片无缝循环滚动
+   （复用 index.css 的 gp-marquee：复制一份数组整体平移 -50% 首尾相接，
+   条数过少时先加倍再复制保证铺满一屏），滚动时长随条数自适应；
+   悬停暂停；prefers-reduced-motion 时静止平铺。无留言时展示空态引导。
+   样式与全站分节(SectionHead + Reveal + mono)一致。 */
 
 interface FeedbackItem {
   id: string;
@@ -15,32 +17,11 @@ interface FeedbackItem {
   createdAt: number;
 }
 
-const ROTATE_MS = 6000;
-
-function usePerView(): number {
-  const [per, setPer] = useState(1);
-  useEffect(() => {
-    const lgs = window.matchMedia("(min-width: 1024px)");
-    const sm = window.matchMedia("(min-width: 640px)");
-    const update = () => setPer(lgs.matches ? 3 : sm.matches ? 2 : 1);
-    update();
-    lgs.addEventListener("change", update);
-    sm.addEventListener("change", update);
-    return () => {
-      lgs.removeEventListener("change", update);
-      sm.removeEventListener("change", update);
-    };
-  }, []);
-  return per;
-}
-
 export default function FeedbackSection({ index }: { index: string }) {
   const { t, lang } = useLang();
   const [items, setItems] = useState<FeedbackItem[] | null>(null);
   const [failed, setFailed] = useState(false);
-  const [page, setPage] = useState(0);
   const [paused, setPaused] = useState(false);
-  const per = usePerView();
 
   useEffect(() => {
     let cancelled = false;
@@ -67,22 +48,17 @@ export default function FeedbackSection({ index }: { index: string }) {
     };
   }, []);
 
-  const pages = Math.max(1, Math.ceil((items?.length ?? 0) / per));
-  const cur = Math.min(page, pages - 1);
-  const visible = useMemo(
-    () => (items ?? []).slice(cur * per, cur * per + per),
-    [items, cur, per],
+  /* 无缝循环：条数过少时先加倍，保证 track 平移 -50% 时首尾相接且铺满一屏 */
+  const half =
+    items && items.length > 0 && items.length < 5 ? [...items, ...items] : (items ?? []);
+  const row = [...half, ...half];
+  /* 滚动时长随条数增长，长列表不至于滚太快 */
+  const duration = Math.min(300, Math.max(30, (items?.length ?? 1) * 10));
+
+  /* 系统偏好减少动态：静止平铺（不滚动） */
+  const [reduceMotion] = useState(
+    () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
   );
-
-  useEffect(() => setPage(0), [per]);
-
-  /* 自动翻页：悬停暂停；系统偏好减少动态时不自动播 */
-  useEffect(() => {
-    if (paused || pages <= 1) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const timer = window.setInterval(() => setPage((p) => (p + 1) % pages), ROTATE_MS);
-    return () => window.clearInterval(timer);
-  }, [paused, pages]);
 
   const locale = lang === "zh" ? "zh-CN" : "en-US";
   const fmtDate = (ms: number) =>
@@ -143,17 +119,23 @@ export default function FeedbackSection({ index }: { index: string }) {
           </div>
         ) : (
           <Reveal delay={140}>
-            {/* 卡片区：悬停暂停自动播放 */}
+            {/* 留言跑马灯：悬停暂停，系统偏好减少动态时静止 */}
             <div
-              className="mt-12"
+              className="mt-12 overflow-hidden border-y border-line"
               onMouseEnter={() => setPaused(true)}
               onMouseLeave={() => setPaused(false)}
             >
-              <div key={cur} className="gp-fade-in grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
-                {visible.map((item) => (
+              <div
+                className="gp-marquee-track flex w-max items-stretch gap-px bg-line"
+                style={{
+                  animationDuration: `${duration}s`,
+                  animationPlayState: paused || reduceMotion ? "paused" : "running",
+                }}
+              >
+                {row.map((item, i) => (
                   <article
-                    key={item.id}
-                    className="flex min-h-[220px] flex-col bg-paper p-6 md:p-7"
+                    key={`${item.id}-${i}`}
+                    className="flex min-h-[220px] w-[300px] shrink-0 flex-col bg-paper p-6 sm:w-[360px] md:p-7"
                   >
                     <span className="font-mono text-[20px] leading-none text-gfp-deep/60">“</span>
                     <p className="mt-3 flex-1 overflow-hidden text-[13.5px] leading-7 text-ink/85 [display:-webkit-box] [-webkit-box-orient:vertical] [-webkit-line-clamp:6]">
@@ -168,41 +150,6 @@ export default function FeedbackSection({ index }: { index: string }) {
                   </article>
                 ))}
               </div>
-
-              {/* 轮播控制：圆点 + 箭头 */}
-              {pages > 1 && (
-                <div className="mt-6 flex items-center justify-between">
-                  <div className="flex items-center gap-2" role="tablist" aria-label={t("fbw.title") as string}>
-                    {Array.from({ length: pages }).map((_, i) => (
-                      <button
-                        key={i}
-                        onClick={() => setPage(i)}
-                        aria-label={`${i + 1} / ${pages}`}
-                        aria-current={i === cur}
-                        className={`h-1.5 w-6 transition-colors ${
-                          i === cur ? "bg-gfp-deep" : "bg-ink/15 hover:bg-ink/30"
-                        }`}
-                      />
-                    ))}
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <button
-                      onClick={() => setPage((cur - 1 + pages) % pages)}
-                      aria-label={t("fbw.prev") as string}
-                      className="flex h-10 w-10 items-center justify-center border border-line font-mono text-ink/60 transition-colors hover:border-gfp-deep hover:text-gfp-deep"
-                    >
-                      ←
-                    </button>
-                    <button
-                      onClick={() => setPage((cur + 1) % pages)}
-                      aria-label={t("fbw.next") as string}
-                      className="flex h-10 w-10 items-center justify-center border border-line font-mono text-ink/60 transition-colors hover:border-gfp-deep hover:text-gfp-deep"
-                    >
-                      →
-                    </button>
-                  </div>
-                </div>
-              )}
             </div>
           </Reveal>
         )}
