@@ -8,7 +8,7 @@
       "url": "https://genepad.pages.dev/release/windows/GenePad_0.7.15_Windows_amd64.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK20xNzladkFOWkU1SWRuT0dDUk5FTjdNZ0o3cmpxQ1dFWGEvZGN0TzJGV1ovMnlSSFB1MUtRUjFZYndJWkpNb3dqWUdnTVNrSlN2Umx5RndPZ2tLamdMK1dHRno5REFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ2NzQ0CWZpbGU6R2VuZVBhZC5hcHAudGFyLmd6Ckp5clRIdjhFUzluY1NOWnZKeGJ6MDltM255dkhFQzF3cHFtQldXMEJUUk5NS2VnQk5udGxlQXJaUWgzNG8wbnZndHdxLzlLY0xGbHUvUnZHcWpTNUJ3PT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK20xNzladkFOWklKeUxlM1c3Ky9nV1ZhNUFoaFU0Tk1LVHpxWFJsOS9DVWY0blFTdnk2TGxMMnRKSDJrcnlHbksyLzVCTCtOcm5BK0trdFJQTmlxTWlXLzdRQzRZRUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU2ODU3CWZpbGU6R2VuZVBhZC5hcHAudGFyLmd6ClVKK28wdk9FOTAzVGFHaW1QN2twR2FjaEhzTTVlNk1IS3IxZkdUcklNeFEvck0vZUJvQlFlT01IYW05UjJoVW5iNklhU0xScmtIZUkrY0JrajFqT0RnPT0K",
       "url": "https://genepad.pages.dev/release/mac/GenePad_0.7.15_Darwin_arm64.app.tar.gz"
     },
     "linux-x86_64-deb": {
