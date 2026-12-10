@@ -45,6 +45,7 @@ const zhDict = {
     "title.tutorial.lang": "配置任意语言教程 - GenePad | AI 翻译生成语言包",
     "title.tutorial.langpack": "设置界面语言教程 - GenePad | 内置语言与官方语言包导入",
     "title.tutorial.primers": "导入已有引物教程 - GenePad | 把打开过的质粒里的引物复用到当前选区",
+    "title.tutorial.add-primer": "添加引物教程 - GenePad | 选中一段序列，直接加为引物",
     "title.projects": "生态项目 - GenePad | 质粒元件库与密码子图谱",
     "title.tech": "开发者技术文档 - GenePad",
     "title.stats": "实时数据 - GenePad | 公开使用统计",
@@ -591,6 +592,10 @@ const zhDict = {
     "tut.toc.primers.desc":
       "选中区域、右键「添加已有引物」，从打开过的所有质粒中勾选——能结合到选区的引物一键入列，不必再翻旧文件找引物。",
     "tut.toc.primers.en": "REUSE PRIMERS",
+    "tut.toc.add-primer.name": "添加新引物",
+    "tut.toc.add-primer.desc":
+      "选中一段序列，长度、GC 含量与 Tm 值随手可见；工具栏、右键菜单或 Ctrl+R 调出对话框，确认后即加为引物并标注到图上。",
+    "tut.toc.add-primer.en": "ADD PRIMERS",
 
     // 教程分类（目录页分区 + 侧边导航）
     "tut.cat.switch.name": "迁移指南",
@@ -762,6 +767,35 @@ const zhDict = {
     "tut.primers.note":
       "列表只收录打开过的质粒里的引物：想让某个引物出现在这里，先用 GenePad 打开它所在的质粒文件即可。",
 
+    // 教程八：添加新引物（分子克隆分类）
+    "tut.add-primer.head": "教程八 · 添加新引物",
+    "tut.add-primer.headEn": "TUTORIAL 8 · ADD A PRIMER",
+    "tut.add-primer.title": "选中一段序列，直接加为引物",
+    "tut.add-primer.lead":
+      "设计突变、组装或菌检引物时，不必先想好名字再去填表——在序列视图选中目标区域，长度、GC 含量与 Tm 值随手可见，用工具栏按钮、右键菜单或 Ctrl+R 调出对话框确认一下，这段序列就成了质粒图上标注好的引物。",
+    "tut.add-primer.1.name": "先选中一段序列",
+    "tut.add-primer.1.desc":
+      "在序列视图拖选目标区域，选择框上方即时显示位置、长度、GC 含量与 Tm 值（本例为 2804–2830 的 27 bp 片段，GC 63.0%，Tm 68.0 ℃），可据此微调选区直到参数合适。",
+    "tut.add-primer.1.shot": "序列视图选中 27 bp 区域 — 选择框显示长度、GC 含量与 Tm 值",
+    "tut.add-primer.2.name": "三种方式调出「添加引物」",
+    "tut.add-primer.2.desc":
+      "选中区域后，点击工具栏的「Add Primer」按钮、在右键菜单选择「Add Primer」，或直接按快捷键 Ctrl+R，三种方式都会打开添加引物对话框。",
+    "tut.add-primer.2.shot": "工具栏「Add Primer」按钮与右键菜单「Add Primer」入口",
+    "tut.add-primer.3.name": "选择以上链或下链作为引物",
+    "tut.add-primer.3.desc":
+      "程序询问用哪条链的选中序列作引物：上链（5'→3'）或下链（5'→3'）。按引物延伸方向选择其一，序列会以 5'→3' 方向写入引物。",
+    "tut.add-primer.3.shot": "Select Strand 对话框 — 选择使用上链或下链序列",
+    "tut.add-primer.4.name": "确认引物信息后添加",
+    "tut.add-primer.4.desc":
+      "对话框已自动填入序列，并给出 Tm 值、GC 含量与结合位点详情（评分、一致性、未配对碱基）。按需修改名称（默认 Primer 3）、补充描述，点击「Add Primer」完成。",
+    "tut.add-primer.4.shot": "Add Primer 对话框 — 自动填入序列并显示 Tm、GC 与结合位点详情",
+    "tut.add-primer.5.name": "引物已标注到质粒图上",
+    "tut.add-primer.5.desc":
+      "完成——新增引物 Primer 3 按结合位置标注在图谱与序列视图上，同时自动收录于引物库，供日后随时复用。",
+    "tut.add-primer.5.shot": "新增引物 Primer 3 已标注在质粒图与序列视图上",
+    "tut.add-primer.note":
+      "这里添加的是全新引物；要复用旧质粒里已经设计好的引物，请看教程七「导入已有引物」——打开过的质粒与创建过的引物都会自动进入引物库。",
+
     // 教程一：SnapGene 替代方案（迁移指南分类，目录页置顶推荐）
     "title.tutorial.snapgene": "SnapGene 替代方案：免费的跨平台质粒图谱软件 GenePad",
     "tut.toc.snapgene.name": "SnapGene 替代方案",
@@ -890,6 +924,7 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "title.tutorial.lang": "Any-Language Tutorial - GenePad | Translate Language Packs with AI",
     "title.tutorial.langpack": "UI Language Tutorial - GenePad | Built-in Languages & Official Language Packs",
     "title.tutorial.primers": "Primer Import Tutorial - GenePad | Reuse Primers from Plasmids You've Opened",
+    "title.tutorial.add-primer": "Add Primer Tutorial - GenePad | Turn a Selected Sequence into a Primer",
     "title.projects": "Projects - GenePad | Plasmid Part Libraries & Codon Maps",
     "title.tech": "Developer Documentation - GenePad",
     "title.stats": "Live Stats - GenePad | Public Usage Statistics",
@@ -1437,6 +1472,10 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "tut.toc.primers.desc":
       "Select a region, right-click \"Add existing primer\", tick candidates from every plasmid you've opened — the ones that bind the selection land on it in one click.",
     "tut.toc.primers.en": "REUSE PRIMERS",
+    "tut.toc.add-primer.name": "Add a new primer",
+    "tut.toc.add-primer.desc":
+      "Select a sequence — length, GC content and Tm are shown as you drag. Open the dialog from the toolbar, the context menu or Ctrl+R, confirm, and it lands on the map as a primer.",
+    "tut.toc.add-primer.en": "ADD PRIMERS",
 
     // Tutorial categories (hub sections + sidebar navigation)
     "tut.cat.switch.name": "Switching guides",
@@ -1607,6 +1646,35 @@ const dict: Record<Lang, Record<TKey, ReactNode>> = {
     "tut.primers.3.shot": "Primers that bind the selected region have been added onto the selection",
     "tut.primers.note":
       "The list only includes primers from plasmids you've opened in GenePad — to make a primer available here, open the plasmid file that contains it once.",
+
+    // Tutorial 8: add a new primer (molecular cloning category)
+    "tut.add-primer.head": "Tutorial 8 · Add a new primer",
+    "tut.add-primer.headEn": "TUTORIAL 8 · ADD A PRIMER",
+    "tut.add-primer.title": "Turn the selected sequence into a primer",
+    "tut.add-primer.lead":
+      "When designing a mutagenesis, assembly, or colony-check primer, don't start from a blank form — select the target region in the sequence view and length, GC content and Tm are shown on the fly. Open the Add Primer dialog from the toolbar button, the context menu, or Ctrl+R, confirm, and the selection becomes an annotated primer on the plasmid map.",
+    "tut.add-primer.1.name": "Select a sequence first",
+    "tut.add-primer.1.desc":
+      "Drag-select the target region in the sequence view — the selection box instantly shows position, length, GC content and Tm (a 27 bp segment at 2804–2830 in this example, GC 63.0%, Tm 68.0 °C). Fine-tune the selection until the numbers look right.",
+    "tut.add-primer.1.shot": "27 bp region selected in the sequence view — the selection box shows length, GC content and Tm",
+    "tut.add-primer.2.name": "Three ways to open \"Add Primer\"",
+    "tut.add-primer.2.desc":
+      "With the region selected, click the \"Add Primer\" toolbar button, choose \"Add Primer\" in the right-click context menu, or simply press Ctrl+R — all three open the Add Primer dialog.",
+    "tut.add-primer.2.shot": "The \"Add Primer\" toolbar button and the \"Add Primer\" entry in the context menu",
+    "tut.add-primer.3.name": "Use the top or bottom strand",
+    "tut.add-primer.3.desc":
+      "The app asks which strand supplies the primer sequence: the top strand (5'→3') or the bottom strand (5'→3'). Pick the one that matches the primer's direction — the sequence is written 5'→3' either way.",
+    "tut.add-primer.3.shot": "The Select Strand dialog — use the top or bottom strand sequence",
+    "tut.add-primer.4.name": "Confirm the primer details",
+    "tut.add-primer.4.desc":
+      "The dialog fills in the sequence automatically and reports Tm, GC content and binding-site details (score, identity, unpaired bases). Adjust the name (\"Primer 3\" by default) or add a description, then click \"Add Primer\".",
+    "tut.add-primer.4.shot": "The Add Primer dialog — sequence filled in, with Tm, GC and binding-site details",
+    "tut.add-primer.5.name": "The primer is annotated on the map",
+    "tut.add-primer.5.desc":
+      "Done — the new primer \"Primer 3\" is annotated at its binding position on both the map and the sequence view, and it is collected into the primer library for reuse later.",
+    "tut.add-primer.5.shot": "The new primer \"Primer 3\" annotated on the plasmid map and sequence view",
+    "tut.add-primer.note":
+      "This adds a brand-new primer; to reuse one designed in an old plasmid, see Tutorial 7 \"Import existing primers\" — primers from opened plasmids and ones you created are collected into the primer library automatically.",
 
     // Tutorial 1: switch from SnapGene (migration category, featured first on the hub)
     "title.tutorial.snapgene": "SnapGene Alternative: Free Cross-platform Plasmid Map Software | GenePad",

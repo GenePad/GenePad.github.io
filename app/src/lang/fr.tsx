@@ -38,6 +38,8 @@ const fr: Record<TKey, ReactNode> = {
   "title.tutorial.langpack": "Tutoriel langue de l’interface - GenePad | Langues intégrées et paquets officiels",
   "title.tutorial.primers":
     "Tutoriel d’import de primers - GenePad | Réutiliser les primers des plasmides déjà ouverts",
+  "title.tutorial.add-primer":
+    "Tutoriel d’ajout de primers - GenePad | Transformer la séquence sélectionnée en primer",
   "title.projects":
     "Projets - GenePad | Bibliothèques d’éléments plasmidiques et cartes de codons",
   "title.tech": "Documentation développeur - GenePad",
@@ -605,6 +607,10 @@ const fr: Record<TKey, ReactNode> = {
   "tut.toc.primers.desc":
     "Sélectionnez une zone, clic droit → « Ajouter un primer existant », cochez les candidates parmi tous les plasmides déjà ouverts — ceux qui peuvent se lier à la sélection s’y posent en un clic.",
   "tut.toc.primers.en": "REUSE PRIMERS",
+  "tut.toc.add-primer.name": "Ajouter un nouveau primer",
+  "tut.toc.add-primer.desc":
+    "Sélectionnez une séquence — longueur, teneur en GC et Tm s’affichent au fur et à mesure. Ouvrez la boîte de dialogue depuis la barre d’outils, le menu contextuel ou Ctrl+R, confirmez : le primer apparaît annoté sur la carte.",
+  "tut.toc.add-primer.en": "ADD PRIMERS",
   "tut.cat.switch.name": "Migration",
   "tut.cat.switch.en": "SWITCHING GUIDES",
   "tut.cat.switch.desc": "Transférer votre flux de travail SnapGene vers GenePad : fichiers interopérables, quotidien repris — pas besoin de choisir",
@@ -779,6 +785,35 @@ const fr: Record<TKey, ReactNode> = {
   "tut.primers.3.shot": "Les primers capables de se lier à la zone sélectionnée ont été ajoutés sur la sélection",
   "tut.primers.note":
     "La liste ne contient que les primers des plasmides déjà ouverts dans GenePad : ouvrez une fois le plasmide concerné et ses primers apparaîtront ici.",
+
+  // Tutoriel 8 : ajouter un nouveau primer (catégorie clonage moléculaire)
+  "tut.add-primer.head": "Tutoriel 8 · Ajouter un nouveau primer",
+  "tut.add-primer.headEn": "TUTORIAL 8 · ADD A PRIMER",
+  "tut.add-primer.title": "Transformer la séquence sélectionnée en primer",
+  "tut.add-primer.lead":
+    "Pour concevoir un primer de mutagenèse, d’assemblage ou de contrôle colony PCR, inutile de partir d’un formulaire vide — sélectionnez la zone cible dans la vue séquence : la longueur, la teneur en GC et le Tm s’affichent au fil de la sélection. Ouvrez la boîte de dialogue depuis le bouton de la barre d’outils, le menu contextuel ou Ctrl+R, confirmez, et la sélection devient un primer annoté sur la carte du plasmide.",
+  "tut.add-primer.1.name": "D’abord, sélectionnez une séquence",
+  "tut.add-primer.1.desc":
+    "Tracez une sélection sur la zone cible dans la vue séquence — la boîte de sélection affiche aussitôt la position, la longueur, la teneur en GC et le Tm (un fragment de 27 pb en 2804–2830 dans cet exemple, GC 63,0 %, Tm 68,0 °C). Ajustez la sélection jusqu’à ce que les valeurs conviennent.",
+  "tut.add-primer.1.shot": "Fragment de 27 pb sélectionné dans la vue séquence — la boîte affiche longueur, teneur en GC et Tm",
+  "tut.add-primer.2.name": "Trois moyens d’ouvrir « Add Primer »",
+  "tut.add-primer.2.desc":
+    "La zone étant sélectionnée, le bouton « Add Primer » de la barre d’outils, l’entrée « Add Primer » du menu contextuel ou simplement le raccourci Ctrl+R ouvrent tous trois la boîte de dialogue d’ajout de primer.",
+  "tut.add-primer.2.shot": "Le bouton « Add Primer » de la barre d’outils et l’entrée « Add Primer » du menu contextuel",
+  "tut.add-primer.3.name": "Utiliser le brin supérieur ou inférieur",
+  "tut.add-primer.3.desc":
+    "L’application demande quel brin fournit la séquence du primer : le brin supérieur (5'→3') ou le brin inférieur (5'→3'). Choisissez selon l’orientation voulue du primer — la séquence est de toute façon écrite en 5'→3'.",
+  "tut.add-primer.3.shot": "La boîte de dialogue « Select Strand » — utiliser la séquence du brin supérieur ou inférieur",
+  "tut.add-primer.4.name": "Vérifiez les informations du primer",
+  "tut.add-primer.4.desc":
+    "La boîte de dialogue remplit la séquence automatiquement et indique le Tm, la teneur en GC et le détail des sites de liaison (score, identité, bases non appariées). Modifiez le nom au besoin (« Primer 3 » par défaut), ajoutez une description, puis cliquez sur « Add Primer ».",
+  "tut.add-primer.4.shot": "La boîte de dialogue « Add Primer » — séquence remplie, avec Tm, GC et détail des sites de liaison",
+  "tut.add-primer.5.name": "Le primer apparaît annoté sur la carte",
+  "tut.add-primer.5.desc":
+    "Voilà — le nouveau primer « Primer 3 » est annoté à sa position de liaison sur la carte comme dans la vue séquence, et il est automatiquement versé dans la bibliothèque de primers pour une réutilisation ultérieure.",
+  "tut.add-primer.5.shot": "Le nouveau primer « Primer 3 » annoté sur la carte du plasmide et dans la vue séquence",
+  "tut.add-primer.note":
+    "Ceci ajoute un primer tout neuf ; pour réutiliser un primer conçu dans un vieux plasmide, voir le Tutoriel 7 « Importer des primers existants » — les primers des plasmides ouverts et ceux que vous créez sont collectés automatiquement dans la bibliothèque de primers.",
 
   // Tutoriel 1 : alternative à SnapGene (catégorie migration, en tête de la page tutoriels)
   "title.tutorial.snapgene": "Alternative à SnapGene - GenePad | Éditeur de cartes plasmidiques gratuit et multiplateforme",

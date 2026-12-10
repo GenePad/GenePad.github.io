@@ -365,6 +365,47 @@ export const TUTORIALS: TutorialEntry[] = [
     ],
     note: "tut.primers.note",
   },
+  {
+    id: "add-primer",
+    pageTitle: "title.tutorial.add-primer",
+    toc: {
+      name: "tut.toc.add-primer.name",
+      desc: "tut.toc.add-primer.desc",
+      en: "tut.toc.add-primer.en",
+    },
+    head: "tut.add-primer.head",
+    headEn: "tut.add-primer.headEn",
+    title: "tut.add-primer.title",
+    lead: "tut.add-primer.lead",
+    steps: [
+      {
+        name: "tut.add-primer.1.name",
+        desc: "tut.add-primer.1.desc",
+        shots: [{ src: "shots/primer-add-01.webp", shot: "tut.add-primer.1.shot" }],
+      },
+      {
+        name: "tut.add-primer.2.name",
+        desc: "tut.add-primer.2.desc",
+        shots: [{ src: "shots/primer-add-02.webp", shot: "tut.add-primer.2.shot" }],
+      },
+      {
+        name: "tut.add-primer.3.name",
+        desc: "tut.add-primer.3.desc",
+        shots: [{ src: "shots/primer-add-03.webp", shot: "tut.add-primer.3.shot" }],
+      },
+      {
+        name: "tut.add-primer.4.name",
+        desc: "tut.add-primer.4.desc",
+        shots: [{ src: "shots/primer-add-04.webp", shot: "tut.add-primer.4.shot" }],
+      },
+      {
+        name: "tut.add-primer.5.name",
+        desc: "tut.add-primer.5.desc",
+        shots: [{ src: "shots/primer-add-05.webp", shot: "tut.add-primer.5.shot" }],
+      },
+    ],
+    note: "tut.add-primer.note",
+  },
 ];
 
 /** 教程详情页地址（相对链接，中文主机 / en 镜像 / GitHub Pages 均适用；
@@ -405,7 +446,7 @@ export const TUTORIAL_CATEGORIES: TutorialCategory[] = [
     name: "tut.cat.cloning.name",
     en: "tut.cat.cloning.en",
     desc: "tut.cat.cloning.desc",
-    tutorials: ["primers"],
+    tutorials: ["primers", "add-primer"],
   },
   {
     id: "analysis",

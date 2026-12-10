@@ -29,6 +29,7 @@ const ko: Record<TKey, ReactNode> = {
   "title.tutorial.lang": "원하는 언어 사용 튜토리얼 - GenePad | AI로 언어 팩 번역하기",
   "title.tutorial.langpack": "UI 언어 설정 튜토리얼 - GenePad | 내장 언어와 공식 언어 팩",
   "title.tutorial.primers": "기존 프라이머 가져오기 튜토리얼 - GenePad | 열었던 플라스미드의 프라이머 재활용",
+  "title.tutorial.add-primer": "프라이머 추가 튜토리얼 - GenePad | 선택한 서열을 그대로 프라이머로",
   "title.projects": "프로젝트 - GenePad | 플라스미드 파트 라이브러리 및 코돈 지도",
   "title.tech": "개발자 문서 - GenePad",
   "title.stats": "실시간 통계 - GenePad | 공개 사용 통계",
@@ -579,6 +580,10 @@ const ko: Record<TKey, ReactNode> = {
   "tut.toc.primers.desc":
     "영역을 선택하고 우클릭 → 「기존 프라이머 추가」. 열었던 모든 플라스미드에서 후보에 체크하면 — 선택 영역에 결합할 수 있는 프라이머가 한 번의 클릭으로 추가됩니다.",
   "tut.toc.primers.en": "REUSE PRIMERS",
+  "tut.toc.add-primer.name": "새 프라이머 추가",
+  "tut.toc.add-primer.desc":
+    "서열을 선택하기만 해도 길이·GC 함량·Tm 값이 바로 표시됩니다. 툴바·우클릭 메뉴·Ctrl+R 어느 쪽으로든 대화상자를 열고 확인하기만 하면 프라이머로서 지도에 올라갑니다.",
+  "tut.toc.add-primer.en": "ADD PRIMERS",
   "tut.cat.switch.name": "전환 가이드",
   "tut.cat.switch.en": "SWITCHING GUIDES",
   "tut.cat.switch.desc": "SnapGene 등에서 GenePad로 워크플로를 옮기는 방법: 파일이 호환되고 일상 작업도 그대로 — 둘 중 하나만 쓸 필요는 없습니다",
@@ -747,6 +752,35 @@ const ko: Record<TKey, ReactNode> = {
   "tut.primers.3.shot": "선택 영역에 결합할 수 있는 프라이머가 선택 영역에 추가된 모습",
   "tut.primers.note":
     "목록에는 GenePad에서 열었던 플라스미드의 프라이머만 들어 있습니다. 어떤 프라이머를 쓰고 싶다면 그 프라이머가 들어 있는 플라스미드 파일을 한 번만 열면 됩니다.",
+
+  // 튜토리얼 8: 새 프라이머 추가 (분자 클로닝 카테고리)
+  "tut.add-primer.head": "튜토리얼 8 · 새 프라이머 추가",
+  "tut.add-primer.headEn": "TUTORIAL 8 · ADD A PRIMER",
+  "tut.add-primer.title": "선택한 서열을 그대로 프라이머로",
+  "tut.add-primer.lead":
+    "점돌연변이·어셈블리·콜론 확인용 프라이머를 설계할 때 빈 폼부터 채울 필요가 없습니다. 서열 뷰에서 목표 영역을 선택하면 길이·GC 함량·Tm 값이 그 자리에서 보입니다. 툴바 버튼, 우클릭 메뉴, Ctrl+R 중 편한 방법으로 대화상자를 열어 확인하기만 하면 — 선택한 영역이 플라스미드 지도 위에 표시된 프라이머가 됩니다.",
+  "tut.add-primer.1.name": "먼저 서열을 선택합니다",
+  "tut.add-primer.1.desc":
+    "서열 뷰에서 목표 영역을 드래그로 선택하면 선택 상자 위에 위치·길이·GC 함량·Tm 값이 즉시 표시됩니다(예: 2804–2830의 27 bp 구간, GC 63.0%, Tm 68.0 °C). 수치를 보며 선택 범위를 미세 조정할 수 있습니다.",
+  "tut.add-primer.1.shot": "서열 뷰에서 27 bp 영역 선택 — 선택 상자에 길이·GC 함량·Tm 값 표시",
+  "tut.add-primer.2.name": "「프라이머 추가」를 여는 세 가지 방법",
+  "tut.add-primer.2.desc":
+    "영역을 선택한 상태에서 툴바의 「Add Primer」 버튼, 우클릭 메뉴의 「Add Primer」, 또는 단축키 Ctrl+R — 세 가지 중 무엇으로든 프라이머 추가 대화상자가 열립니다.",
+  "tut.add-primer.2.shot": "툴바의 「Add Primer」 버튼과 우클릭 메뉴의 「Add Primer」 항목",
+  "tut.add-primer.3.name": "위쪽 가닥 또는 아래쪽 가닥 선택",
+  "tut.add-primer.3.desc":
+    "어느 가닥의 선택 서열을 프라이머로 쓸지 묻습니다: 위쪽 가닥(5'→3') 또는 아래쪽 가닥(5'→3'). 프라이머 방향에 맞게 고르세요. 어느 쪽이든 서열은 5'→3' 방향으로 들어갑니다.",
+  "tut.add-primer.3.shot": "「Select Strand」 대화상자 — 위쪽 또는 아래쪽 가닥의 서열 사용",
+  "tut.add-primer.4.name": "프라이머 정보를 확인하고 추가",
+  "tut.add-primer.4.desc":
+    "대화상자에는 서열이 자동으로 채워지고 Tm 값·GC 함량·결합 부위 상세(점수·일치율·미짝 쌍 염기)가 표시됩니다. 필요하면 이름(기본값 Primer 3)을 바꾸고 설명을 덧붙인 뒤 「Add Primer」를 누르면 됩니다.",
+  "tut.add-primer.4.shot": "「Add Primer」 대화상자 — 서열 자동 입력, Tm·GC·결합 부위 상세 표시",
+  "tut.add-primer.5.name": "프라이머가 지도에 표시됩니다",
+  "tut.add-primer.5.desc":
+    "완료 — 새 프라이머 Primer 3가 결합 위치 그대로 지도와 서열 뷰에 표시되고, 프라이머 라이브러리에도 자동 수집되어 나중에 언제든 재활용할 수 있습니다.",
+  "tut.add-primer.5.shot": "새 프라이머 Primer 3가 플라스미드 지도와 서열 뷰에 표시된 모습",
+  "tut.add-primer.note":
+    "여기서 추가하는 것은 완전히 새로운 프라이머입니다. 오래된 플라스미드에서 설계한 프라이머를 재활용하려면 튜토리얼 7 「기존 프라이머 가져오기」를 참고하세요. 열었던 플라스미드의 프라이머와 직접 만든 프라이머는 모두 프라이머 라이브러리에 자동 수집됩니다.",
 
   // 튜토리얼 1: SnapGene에서 전환 (마이그레이션 카테고리, 허브 페이지 최상단)
   "title.tutorial.snapgene": "SnapGene 대안 - GenePad | 무료 크로스플랫폼 플라스미드 지도 편집기",

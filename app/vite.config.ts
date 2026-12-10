@@ -35,6 +35,7 @@ export default defineConfig({
         "tutorial-lang": path.resolve(__dirname, "tutorial-lang.html"),
         "tutorial-langpack": path.resolve(__dirname, "tutorial-langpack.html"),
         "tutorial-primers": path.resolve(__dirname, "tutorial-primers.html"),
+        "tutorial-add-primer": path.resolve(__dirname, "tutorial-add-primer.html"),
         stats: path.resolve(__dirname, "stats.html"),
         feedback: path.resolve(__dirname, "feedback.html"),
         // 各纯语言镜像壳页：app/<dir>/*.html → docs/<dir>/*.html，与中文页共用同一套 /src 模块
@@ -56,6 +57,7 @@ export default defineConfig({
               ["tutorial-lang", "tutorial-lang.html"],
               ["tutorial-langpack", "tutorial-langpack.html"],
               ["tutorial-primers", "tutorial-primers.html"],
+              ["tutorial-add-primer", "tutorial-add-primer.html"],
               ["stats", "stats.html"],
               ["feedback", "feedback.html"],
             ].map(([key, file]) => [`${dir}-${key}`, path.resolve(__dirname, dir, file)]),

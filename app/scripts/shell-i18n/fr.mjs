@@ -80,6 +80,11 @@ export default {
       description:
         "Tutoriel GenePad pas à pas : sélectionnez une zone dans la vue séquence, clic droit → « Ajouter un primer existant », cochez des primers parmi tous les plasmides déjà ouverts — ceux qui peuvent se lier à la sélection s’y posent à leur site de liaison. Chaque étape est illustrée avec de vraies captures d’écran.",
     },
+    "tutorial-add-primer": {
+      title: "Tutoriel d’ajout de primers - GenePad | Transformer la séquence sélectionnée en primer",
+      description:
+        "Tutoriel GenePad pas à pas : sélectionnez une séquence — longueur, teneur en GC et Tm s’affichent au fur et à mesure ; ouvrez la boîte de dialogue depuis la barre d’outils, le menu contextuel ou Ctrl+R, choisissez le brin supérieur ou inférieur, confirmez — le primer est annoté à son site de liaison sur la carte du plasmide et versé automatiquement dans la bibliothèque de primers. Chaque étape est illustrée avec de vraies captures d’écran.",
+    },
     "feedback": {
       title: "Messages et feedback - GenePad | Messages publics des utilisateurs",
       description:

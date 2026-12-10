@@ -80,6 +80,11 @@ export default {
       description:
         "GenePad-Tutorial Schritt für Schritt: einen Bereich in der Sequenzansicht markieren, per Rechtsklick „Vorhandenen Primer hinzufügen“ wählen und Primer aus allen geöffneten Plasmiden abhaken — die den Bereich binden können, werden an ihren Bindestellen auf der Auswahl annotiert. Jeder Schritt mit echten Screenshots illustriert.",
     },
+    "tutorial-add-primer": {
+      title: "Primer-hinzufügen-Tutorial - GenePad | Aus der markierten Sequenz einen Primer machen",
+      description:
+        "GenePad-Tutorial Schritt für Schritt: eine Sequenz in der Sequenzansicht markieren — Länge, GC-Gehalt und Tm werden beim Markieren gleich mit angezeigt; den Dialog über Toolbar, Kontextmenü oder Strg+R öffnen, Ober- oder Unterstrang wählen, bestätigen — der Primer wird an seiner Bindungsstelle auf der Plasmidkarte annotiert und automatisch in der Primerbibliothek gesammelt. Jeder Schritt mit echten Screenshots illustriert.",
+    },
     "feedback": {
       title: "Nachrichten & Feedback - GenePad | Öffentliche Nutzernachrichten",
       description:

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1c3a13" media="(prefers-color-scheme: dark)" />
+    <meta
+      name="description"
+      content="GenePad 添加引物图文教程：选中一段序列即可查看长度、GC 含量与 Tm 值，通过工具栏按钮、右键菜单或 Ctrl+R 打开添加引物对话框，选择上链或下链，确认后引物自动标注在质粒图上并收录于引物库。每步均配实际界面截图。"
+    />
+    <title>添加引物教程 - GenePad | 选中一段序列，直接加为引物</title>
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://genepad.cn/tutorial-add-primer" />
+    <link rel="alternate" hreflang="zh-CN" href="https://cn.genepad.cn/tutorial-add-primer" />
+    <link rel="alternate" hreflang="en" href="https://en.genepad.cn/tutorial-add-primer" />
+    <link rel="alternate" hreflang="de" href="https://de.genepad.cn/tutorial-add-primer" />
+    <link rel="alternate" hreflang="ru" href="https://ru.genepad.cn/tutorial-add-primer" />
+    <link rel="alternate" hreflang="ja" href="https://jp.genepad.cn/tutorial-add-primer" />
+    <link rel="alternate" hreflang="ko" href="https://kr.genepad.cn/tutorial-add-primer" />
+    <link rel="alternate" hreflang="fr" href="https://fr.genepad.cn/tutorial-add-primer" />
+    <link rel="alternate" hreflang="x-default" href="https://genepad.cn/tutorial-add-primer" />
+    <!-- Open Graph / Twitter 卡片 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="GenePad" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="添加引物教程 - GenePad | 选中一段序列，直接加为引物" />
+    <meta
+      property="og:description"
+      content="选中一段序列，长度、GC 含量与 Tm 值随手可见——工具栏、右键菜单或 Ctrl+R 调出对话框，确认后引物自动标注在质粒图上。GenePad 添加引物按步图解教程。"
+    />
+    <meta property="og:url" content="https://genepad.cn/tutorial-add-primer" />
+    <meta property="og:image" content="https://genepad.cn/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://genepad.cn/og.png" />
+    <meta name="twitter:title" content="添加引物教程 - GenePad | 选中一段序列，直接加为引物" />
+    <meta
+      name="twitter:description"
+      content="选中一段序列，确认后直接加为引物——GenePad 添加引物按步图解教程。"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "GenePad 添加引物教程",
+        "description": "选中一段序列即可查看长度、GC 含量与 Tm 值，通过工具栏按钮、右键菜单或 Ctrl+R 打开添加引物对话框，选择上链或下链，确认后引物自动标注在质粒图上并收录于引物库。",
+        "url": "https://genepad.cn/tutorial-add-primer",
+        "isPartOf": { "@type": "WebSite", "name": "GenePad", "url": "https://genepad.cn/" },
+        "about": {
+          "@type": "SoftwareApplication",
+          "name": "GenePad",
+          "applicationCategory": "ScienceApplication",
+          "operatingSystem": "Windows, macOS, Linux, Android",
+          "url": "https://genepad.cn/",
+          "featureList": "添加引物, 选区长度与 GC 含量, Tm 值实时显示, 上链/下链选择, 结合位点标注, 引物库"
+        },
+        "keywords": ["添加引物教程", "引物设计", "Add Primer", "引物 GC 含量", "GenePad 教程"]
+      }
+    </script>
+    <!-- 手绘 SVG 导出图，暂不启用 <link rel="icon" type="image/png" href="/icon.png" /> -->
+    <link rel="icon" href="./icon.ico" sizes="any" />
+    <style>
+      /* 首屏骨架：JS 与样式表就绪前先出文字；React 挂载后淡出移除（见 src/boot.ts） */
+      html { background: #f6f6f4; }
+      #boot {
+        position: fixed; inset: 0; z-index: 9999;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 16px; padding: 24px; text-align: center;
+        background: #f6f6f4; color: #1c3a13;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+          "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      }
+      #boot .bt { font-size: clamp(2.2rem, 7vw, 4.2rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
+      #boot .bt small { display: block; margin-top: 10px; font-size: clamp(1rem, 2.4vw, 1.5rem); font-weight: 700; letter-spacing: 0.1em; color: #2f9a10; }
+      #boot .bd { max-width: 620px; font-size: 14.5px; line-height: 1.9; color: rgba(28, 58, 19, 0.72); }
+      #boot .sp { width: 26px; height: 26px; margin-top: 6px; border: 2.5px solid rgba(28, 58, 19, 0.2); border-top-color: #2f9a10; border-radius: 50%; animation: gp-spin 0.9s linear infinite; }
+      @keyframes gp-spin { to { transform: rotate(360deg); } }
+      @media (prefers-color-scheme: dark) {
+        html { background: #101a0c; }
+        #boot { background: #101a0c; color: #f6f6f4; }
+        #boot .bd { color: rgba(246, 246, 244, 0.72); }
+        #boot .sp { border-color: rgba(246, 246, 244, 0.22); border-top-color: #45c51f; }
+      }
+    </style>
+  </head>
+  <body data-tutorial="add-primer">
+    <div id="boot">
+      <div class="bt">添加引物教程<small>ADD PRIMERS</small></div>
+      <p class="bd">选中一段序列、确认上/下链、点击添加——引物按结合位置自动标注在质粒图上。</p>
+      <div class="sp" role="status" aria-label="加载中"></div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/tutorial-detail-main.tsx"></script>
+  </body>
+</html>

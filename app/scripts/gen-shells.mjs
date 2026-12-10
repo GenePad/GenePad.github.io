@@ -49,6 +49,7 @@ const PAGES = [
   { key: "tutorial-lang", file: "tutorial-lang.html", sitePath: "/tutorial-lang" },
   { key: "tutorial-langpack", file: "tutorial-langpack.html", sitePath: "/tutorial-langpack" },
   { key: "tutorial-primers", file: "tutorial-primers.html", sitePath: "/tutorial-primers" },
+  { key: "tutorial-add-primer", file: "tutorial-add-primer.html", sitePath: "/tutorial-add-primer" },
   { key: "feedback", file: "feedback.html", sitePath: "/feedback" },
   { key: "stats", file: "stats.html", sitePath: "/stats" },
 ];
@@ -216,6 +217,7 @@ const SITEMAP_PRIORITY = {
   "tutorial-lang": "0.7",
   "tutorial-langpack": "0.7",
   "tutorial-primers": "0.7",
+  "tutorial-add-primer": "0.7",
   feedback: "0.7",
 };
 const today = () => new Date().toISOString().slice(0, 10);

@@ -29,6 +29,7 @@ const de: Record<TKey, ReactNode> = {
   "title.tutorial.lang": "Sprach-Tutorial - GenePad | Sprachpakete mit KI übersetzen",
   "title.tutorial.langpack": "Sprache der Oberfläche einstellen - GenePad | Eingebaute Sprachen & offizielle Sprachpakete",
   "title.tutorial.primers": "Primer-Import-Tutorial - GenePad | Primer aus geöffneten Plasmiden wiederverwenden",
+  "title.tutorial.add-primer": "Primer-hinzufügen-Tutorial - GenePad | Aus der markierten Sequenz einen Primer machen",
   "title.projects": "Projekte - GenePad | Plasmid-Element-Bibliotheken & Codon-Karten",
   "title.tech": "Entwicklerdokumentation - GenePad",
   "title.stats": "Live-Statistiken - GenePad | Öffentliche Nutzungsstatistiken",
@@ -582,6 +583,10 @@ const de: Record<TKey, ReactNode> = {
   "tut.toc.primers.desc":
     "Bereich markieren, Rechtsklick → „Vorhandenen Primer hinzufügen“, Kandidaten aus allen geöffneten Plasmiden abhaken — die passenden landen mit einem Klick auf der Auswahl.",
   "tut.toc.primers.en": "REUSE PRIMERS",
+  "tut.toc.add-primer.name": "Neuen Primer hinzufügen",
+  "tut.toc.add-primer.desc":
+    "Sequenz markieren — Länge, GC-Gehalt und Tm werden beim Markieren gleich mit angezeigt. Dialog über Toolbar, Kontextmenü oder Strg+R öffnen, bestätigen — und der Primer landet annotiert auf der Karte.",
+  "tut.toc.add-primer.en": "ADD PRIMERS",
   "tut.cat.switch.name": "Umstieg",
   "tut.cat.switch.en": "SWITCHING GUIDES",
   "tut.cat.switch.desc": "Bestehende SnapGene-Workflows zu GenePad übertragen: Dateien interoperabel, Alltag übernommen, kein Entweder-oder",
@@ -750,6 +755,35 @@ const de: Record<TKey, ReactNode> = {
   "tut.primers.3.shot": "Primer, die den markierten Bereich binden, wurden auf der Auswahl platziert",
   "tut.primers.note":
     "Die Liste enthält nur Primer aus Plasmiden, die in GenePad geöffnet waren: Öffnen Sie das Plasmid einmal in GenePad, erscheinen seine Primer hier.",
+
+  // Tutorial 8: Neuen Primer hinzufügen (Klonierungskategorie)
+  "tut.add-primer.head": "Tutorial 8 · Neuen Primer hinzufügen",
+  "tut.add-primer.headEn": "TUTORIAL 8 · PRIMER HINZUFÜGEN",
+  "tut.add-primer.title": "Die markierte Sequenz zum Primer machen",
+  "tut.add-primer.lead":
+    "Wer einen Primer für Mutagenese, Assembly oder Kolonie-Checks entwirft, muss nicht mit leerem Formular starten — den Zielbereich in der Sequenzansicht markieren, und Länge, GC-Gehalt und Tm werden sofort angezeigt. Über den Toolbar-Button, das Kontextmenü oder Strg+R den Dialog öffnen, bestätigen — schon ist die Markierung ein annotierter Primer auf der Plasmidkarte.",
+  "tut.add-primer.1.name": "Zuerst eine Sequenz markieren",
+  "tut.add-primer.1.desc":
+    "In der Sequenzansicht den Zielbereich aufziehen — die Auswahlbox zeigt sofort Position, Länge, GC-Gehalt und Tm (im Beispiel ein 27-bp-Abschnitt bei 2804–2830, GC 63,0 %, Tm 68,0 °C). Die Markierung feinjustieren, bis die Werte passen.",
+  "tut.add-primer.1.shot": "27-bp-Bereich in der Sequenzansicht markiert — die Auswahlbox zeigt Länge, GC-Gehalt und Tm",
+  "tut.add-primer.2.name": "Drei Wege zu „Primer hinzufügen“",
+  "tut.add-primer.2.desc":
+    "Bei markiertem Bereich öffnen der Toolbar-Button „Add Primer“, der Menüpunkt „Add Primer“ im Rechtsklickmenü oder einfach die Tastenkombination Strg+R denselben Dialog zum Primer-Hinzufügen.",
+  "tut.add-primer.2.shot": "Toolbar-Button „Add Primer“ und der Menüpunkt „Add Primer“ im Kontextmenü",
+  "tut.add-primer.3.name": "Ober- oder Unterstrang verwenden",
+  "tut.add-primer.3.desc":
+    "Die App fragt, welcher Strang die Primersequenz liefert: der obere Strang (5'→3') oder der untere Strang (5'→3'). Je nach gewünschter Richtung wählen — die Sequenz wird in jedem Fall in 5'→3'-Richtung übernommen.",
+  "tut.add-primer.3.shot": "Dialog „Select Strand“ — Sequenz des oberen oder unteren Strangs verwenden",
+  "tut.add-primer.4.name": "Primer-Details bestätigen",
+  "tut.add-primer.4.desc":
+    "Der Dialog trägt die Sequenz automatisch ein und zeigt Tm, GC-Gehalt und Details der Bindungsstellen (Score, Identität, ungepaarte Basen). Namen bei Bedarf anpassen (Standard: „Primer 3“), Beschreibung ergänzen, dann auf „Add Primer“ klicken.",
+  "tut.add-primer.4.shot": "Dialog „Add Primer“ — Sequenz eingetragen, mit Tm-, GC- und Bindungsstellen-Details",
+  "tut.add-primer.5.name": "Der Primer ist auf der Karte annotiert",
+  "tut.add-primer.5.desc":
+    "Fertig — der neue Primer „Primer 3“ ist an seiner Bindungsposition auf der Karte und in der Sequenzansicht annotiert und liegt automatisch in der Primerbibliothek für die spätere Wiederverwendung.",
+  "tut.add-primer.5.shot": "Der neue Primer „Primer 3“ auf der Plasmidkarte und in der Sequenzansicht annotiert",
+  "tut.add-primer.note":
+    "Hier fügen Sie einen brandneuen Primer hinzu; soll ein in einem alten Plasmid entworfener Primer wiederverwendet werden, siehe Tutorial 7 „Vorhandene Primer importieren“ — Primer aus geöffneten Plasmiden und selbst erstellte landen automatisch in der Primerbibliothek.",
 
   // Tutorial 1: Von SnapGene wechseln (Migrationskategorie, auf der Hub-Seite zuerst)
   "title.tutorial.snapgene": "SnapGene-Alternative - GenePad | Kostenloser Plasmidkarten-Editor für alle Plattformen",

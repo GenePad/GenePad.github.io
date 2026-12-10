@@ -33,6 +33,7 @@ const ja: Record<TKey, ReactNode> = {
   "title.tutorial.lang": "任意の言語を設定する手順 - GenePad | AI 翻訳で言語パックを生成",
   "title.tutorial.langpack": "UI 言語を設定する手順 - GenePad | 内蔵言語と公式言語パック",
   "title.tutorial.primers": "既存プライマー取り込みの手順 - GenePad | 開いたことのあるプラスミドからプライマーを再利用",
+  "title.tutorial.add-primer": "プライマー追加の手順 - GenePad | 選択した配列をそのままプライマーに",
   "title.projects": "関連プロジェクト - GenePad | プラスミッド汎用要素ライブラリとコドンアトラス",
   "title.tech": "開発者向け技術文書 - GenePad",
   "title.stats": "最新統計 - GenePad | 公開利用統計",
@@ -583,6 +584,10 @@ const ja: Record<TKey, ReactNode> = {
   "tut.toc.primers.desc":
     "領域を選択して右クリック →「既存プライマーを追加」。開いたことのあるすべてのプラスミドから候補にチェックを入れると、選択領域に結合できるプライマーがワンクリックで追加されます。",
   "tut.toc.primers.en": "REUSE PRIMERS",
+  "tut.toc.add-primer.name": "新しいプライマーの追加",
+  "tut.toc.add-primer.desc":
+    "配列を選択するだけで、長さ・GC 含量・Tm 値がその場で表示されます。ツールバー・右クリックメニュー・Ctrl+R のいずれかでダイアログを開き、確認して確定すればプライマーとしてマップに載ります。",
+  "tut.toc.add-primer.en": "ADD PRIMERS",
   "tut.cat.switch.name": "移行ガイド",
   "tut.cat.switch.en": "SWITCHING GUIDES",
   "tut.cat.switch.desc": "SnapGene などからの移行を解説：ファイルは相互運用、日々の作業もそのまま。どちらか一方だけを選ぶ必要はありません",
@@ -751,6 +756,35 @@ const ja: Record<TKey, ReactNode> = {
   "tut.primers.3.shot": "選択領域に結合できるプライマーが選択領域へ追加されたところ",
   "tut.primers.note":
     "リストに載るのは、GenePad で開いたことのあるプラスミドのプライマーだけです。使いたいプライマーがあるなら、それが含まれるプラスミドのファイルを一度開けばここに現れます。",
+
+  // 解説 8：新しいプライマーの追加（分子クローニングカテゴリー）
+  "tut.add-primer.head": "解説 8 · 新しいプライマーの追加",
+  "tut.add-primer.headEn": "TUTORIAL 8 · ADD A PRIMER",
+  "tut.add-primer.title": "選択した配列を、そのままプライマーに",
+  "tut.add-primer.lead":
+    "サイトディレクション変異・アセンブリ・コロニーチェック用のプライマーを設計するときも、空のフォームに書き込むところから始める必要はありません。配列ビューで目的の領域を選択すれば、長さ・GC 含量・Tm 値がその場で表示されます。ツールバーのボタン、右クリックメニュー、Ctrl+R のいずれかでダイアログを開いて確認すれば、選択した配列がそのままプラスミッドマップに注釈付きのプライマーとして載ります。",
+  "tut.add-primer.1.name": "まず配列を選択",
+  "tut.add-primer.1.desc":
+    "配列ビューで目的の領域をドラッグで選択すると、選択枠の上に位置・長さ・GC 含量・Tm 値が即座に表示されます（例では 2804–2830 の 27 bp、GC 63.0%、Tm 68.0 °C）。数値を見ながら選択範囲を微調整できます。",
+  "tut.add-primer.1.shot": "配列ビューで 27 bp を選択 — 選択枠に長さ・GC 含量・Tm 値を表示",
+  "tut.add-primer.2.name": "「プライマーを追加」を開く 3 つの方法",
+  "tut.add-primer.2.desc":
+    "領域を選択した状態で、ツールバーの「Add Primer」ボタン、右クリックメニューの「Add Primer」、ショートカットの Ctrl+R — いずれからでもプライマー追加ダイアログを開けます。",
+  "tut.add-primer.2.shot": "ツールバーの「Add Primer」ボタンと右クリックメニューの「Add Primer」",
+  "tut.add-primer.3.name": "上鎖・下鎖のどちらを使うか選ぶ",
+  "tut.add-primer.3.desc":
+    "どちらの鎖の選択配列をプライマーにするかを尋ねられます：上鎖（5'→3'）か下鎖（5'→3'）。プライマーの方向に合わせて選んでください。どちらを選んでも配列は 5'→3' 方向で取り込まれます。",
+  "tut.add-primer.3.shot": "「Select Strand」ダイアログ — 上鎖または下鎖の配列を使用",
+  "tut.add-primer.4.name": "プライマー情報を確認して追加",
+  "tut.add-primer.4.desc":
+    "ダイアログには配列が自動入力され、Tm 値・GC 含量・結合部位の詳細（スコア・一致率・未対合塩基）が表示されます。必要なら名前（既定は Primer 3）を変え、説明を書き添えて、「Add Primer」をクリックすれば完了です。",
+  "tut.add-primer.4.shot": "「Add Primer」ダイアログ — 配列の自動入力と Tm・GC・結合部位の詳細",
+  "tut.add-primer.5.name": "プライマーがマップに注釈として載る",
+  "tut.add-primer.5.desc":
+    "完了 — 新しいプライマー「Primer 3」が結合位置のままマップと配列ビューに注釈表示されます。プライマーライブラリにも自動登録され、後からいつでも再利用できます。",
+  "tut.add-primer.5.shot": "新しいプライマー「Primer 3」がプラスミッドマップと配列ビューに注釈表示されたところ",
+  "tut.add-primer.note":
+    "ここで追加するのは新しいプライマーです。古いプラスミドで設計済みのプライマーを再利用したい場合は、解説 7「既存プライマーの取り込み」へ。開いたことのあるプラスミドのプライマーも、自分で作成したプライマーも、プライマーライブラリに自動で収集されます。",
 
   // チュートリアル 1：SnapGene の代替（移行カテゴリー、ハブページの先頭）
   "title.tutorial.snapgene": "SnapGene の代替 - GenePad | 無料・複数 OS 対応のプラスミッドマップ編集ツール",
