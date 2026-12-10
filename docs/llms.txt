@@ -12,7 +12,7 @@
 - [首页（产品介绍与下载）](https://genepad.cn/): 功能总览、工具箱与全平台下载面板（本站直链 / Gitee / GitHub 三个下载源）
 - [基因文件库](https://genepad.cn/library): 质粒文件检索与管理：项目分类、性质标签、AI 自动标注与自然语言检索
 - [NGS 数据查看](https://genepad.cn/ngs): FASTQ 测序数据本地查看：双端自动配对拼接、Phred 质量着色、氨基酸检索、锚点裁切、文库丰度报告
-- [使用教程](https://genepad.cn/tutorial): 教程中心，下列各篇教程的入口
+- [使用教程](https://genepad.cn/tutorial): 教程中心，下列各篇教程的入口；末尾「开发者文档」节收录 .gen、.gjson 文件定义、.dna 转换方案与 Rust 读取示例
 - [开发者技术文档](https://genepad.cn/tech-support): 开发者文档入口：.gen、.gjson 文件定义、Rust 读取示例与 .dna 转换方案
 - [生态项目](https://genepad.cn/projects): 配套资源：Zotero AI 插件、质粒元件库、密码子图谱与 AAV 文献助手
 - [dsh-in-zotero · Zotero AI 插件](https://genepad.cn/dsh-in-zotero): 将 DeepSeek（dsh）接入 Zotero 的开源插件：内嵌 AI 会话窗、阅读器助手、划词流式翻译、AI 重新获取元数据、AI 生成带引文的 Word 文档；底部含 xpi 直链下载
@@ -29,6 +29,7 @@
 - [配置任意语言](https://genepad.cn/tutorial-lang): 用 AI 翻译生成自定义界面语言包
 - [设置界面语言](https://genepad.cn/tutorial-langpack): 内置语言与官方语言包（de/fr/ja/ko/ru）安装
 - [导入已有引物](https://genepad.cn/tutorial-primers): 选中区域、右键「添加已有引物」，从打开过的质粒中一键复用引物
+- [添加新引物](https://genepad.cn/tutorial-add-primer): 选中一段序列查看长度/GC/Tm，工具栏、右键菜单或 Ctrl+R 调出对话框，确认后加为引物
 
 ## 开发者文档 Developer docs
 

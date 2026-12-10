@@ -69,12 +69,6 @@ export default function Nav() {
             {t("nav.tutorial")}
           </a>
           <a
-            href="tech-support"
-            className="font-mono text-[12px] tracking-[0.12em] text-ink/70 transition-colors hover:text-gfp-deep"
-          >
-            {t("nav.docs")}
-          </a>
-          <a
             href="projects"
             className="hidden font-mono text-[12px] tracking-[0.12em] text-ink/70 transition-colors hover:text-gfp-deep lg:inline"
           >
