@@ -52,7 +52,8 @@
                 <button class="doc-toc-toggle" type="button">目录</button>
                 <a class="doc-toc-home" href="/">← 返回首页</a>
                 <p class="doc-toc-group">版本</p>
-                <a class="current" href="#v0-7-15">v0.7.15</a>
+                <a class="current" href="#v0-7-16">v0.7.16</a>
+                <a href="#v0-7-15">v0.7.15</a>
                 <a href="#v0-7-14">v0.7.14</a>
                 <a href="#v0-7-13">v0.7.13</a>
                 <a href="#v0-7-12">v0.7.12</a>
@@ -81,6 +82,43 @@
                         记录 GenePad 每个版本的新功能、缺陷修复与维护变更。版本按发布时间倒序排列。
                     </p>
                 </div>
+
+                <section class="doc-section" id="v0-7-16">
+                    <div class="section-heading">
+                        <p class="eyebrow">2026-12-14</p>
+                        <h2>v0.7.16</h2>
+                    </div>
+                    <p>本次更新为<strong>多标签模式</strong>带来跨窗口拖拽：标签可拖出成新窗口、在窗口间自由移动；<strong>序列比对</strong>全面支持简并碱基（IUPAC）；同时修复多处细节问题。</p>
+
+                    <h3>✨ 新功能</h3>
+                    <ul>
+                        <li><strong>多标签</strong>：
+                            <ul>
+                                <li>标签可拖出成独立新窗口，也可在多个标签窗口之间拖动；拖动时有跟随指针的标签标题悬浮提示</li>
+                                <li>标签右键菜单新增「在新窗口中显示」「在文件夹中显示」，以及「关闭本标签 / 关闭左侧 / 关闭右侧 / 关闭其它」批量关闭</li>
+                                <li>基因文件库与引物库在多标签模式下默认作为标签页打开，不再弹出独立窗口</li>
+                                <li>同一文档已在其它标签窗口打开时，再次打开会直接聚焦过去，不再重复打开两份</li>
+                                <li>标签标题过长时，悬停自动滚动展示全文</li>
+                            </ul>
+                        </li>
+                        <li><strong>序列比对</strong>：全面支持 IUPAC 简并碱基：R、Y、N 等混合碱基按其涵盖的碱基正确匹配（如 R 可匹配 A 或 G），含简并码的测序读段不再被误判为错配；通用元件检测对共识序列的识别灵敏度同步恢复</li>
+                        <li><strong>其它改进</strong>：
+                            <ul>
+                                <li>新安装默认启用多标签模式；老用户保持原有界面习惯不变</li>
+                                <li>基因文件库搜索框移至工具栏第二行，布局更紧凑</li>
+                                <li>更新说明按界面语言展示（中文界面看中文，其它语言看英文）</li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <h3>🐛 问题修复</h3>
+                    <ul>
+                        <li>修复安装版中保存成功/失败等轻提示（toast）不显示的问题</li>
+                        <li>修复多标签模式欢迎页（无标签）点击关闭按钮无法退出的问题</li>
+                        <li>修复向比对面板拖入文件时，文件被误加入隐藏标签里已打开比对面板的问题</li>
+                        <li>修复部分临时文件清理失败造成的残留</li>
+                    </ul>
+                </section>
 
                 <section class="doc-section" id="v0-7-15">
                     <div class="section-heading">
