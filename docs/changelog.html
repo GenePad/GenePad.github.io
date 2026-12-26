@@ -52,7 +52,8 @@
                 <button class="doc-toc-toggle" type="button">目录</button>
                 <a class="doc-toc-home" href="/">← 返回首页</a>
                 <p class="doc-toc-group">版本</p>
-                <a class="current" href="#v0-7-16">v0.7.16</a>
+                <a class="current" href="#v0-7-17">v0.7.17</a>
+                <a href="#v0-7-16">v0.7.16</a>
                 <a href="#v0-7-15">v0.7.15</a>
                 <a href="#v0-7-14">v0.7.14</a>
                 <a href="#v0-7-13">v0.7.13</a>
@@ -82,6 +83,55 @@
                         记录 GenePad 每个版本的新功能、缺陷修复与维护变更。版本按发布时间倒序排列。
                     </p>
                 </div>
+
+                <section class="doc-section" id="v0-7-17">
+                    <div class="section-heading">
+                        <p class="eyebrow">2026-12-26</p>
+                        <h2>v0.7.17</h2>
+                    </div>
+                    <p>本次更新带来序列视图的<strong>大幅性能优化</strong>：CDS 翻译渲染、氨基酸悬停、比对回看的滚动与跳转都更流畅；<strong>AI 助手</strong>支持附加文件并可将对话导出为 Markdown；通用元件库新增 49 条常用元件；引物对话框与电泳模拟也有多项改进。</p>
+
+                    <h3>✨ 新功能</h3>
+                    <ul>
+                        <li><strong>AI 助手</strong>：
+                            <ul>
+                                <li>支持附加文件：发送按钮上方的回形针可选择文件，或直接拖拽到窗口——测序文件、图谱、序列、文本等，AI 直接读取分析</li>
+                                <li>对话可一键导出为 Markdown 文件</li>
+                                <li>自动化接口（MCP）新增：Sanger 测序比对核验（逐错配质量值）、批量肽段插入、批量点变异、构建产物嵌验证导出</li>
+                            </ul>
+                        </li>
+                        <li><strong>引物</strong>：
+                            <ul>
+                                <li>添加引物对话框的结合位点预览新增「序列视图」方式：与主界面序列视图同款渲染（标尺/引物轨/互补链/feature 标注），可与原「文本对齐」方式切换，选择会被记住</li>
+                                <li>添加引物后自动把结合位点滚动带入视图（完全在可视区域外时最近边最小滚动）</li>
+                                <li>引物与 feature 对话框的名称输入框打开即全选，并新增一键清空按钮</li>
+                                <li>电泳：序列与条带长度录入支持逗号分隔多条，同落一条泳道、各成一条带；区间泳道支持多段；模板视图选区动作新增「并入当前泳道」</li>
+                                <li>修复引物 5′ 端短悬空片段被误判为远距离桥接结合的问题，结合位点检测更准确</li>
+                            </ul>
+                        </li>
+                        <li><strong>通用元件库</strong>：新增 49 条常用元件——信号肽（IgG kappa leader、DsbA、TorA 等）、Fc 与共价偶联标签（IgG4-Fc / IgG2-Fc、SpyCatcher / SnoopCatcher）、表位标签（E-tag、AU1/AU5、C-tag 等）、定位基序（PTS1、CAAX 脂化尾段、Su9 线粒体导肽）与 DNA 调控元件（PiggyBac / Sleeping Beauty / Tol2 转座子臂、HIV-1 PBS、miniUCOE 等），全部按原始记录核实</li>
+                        <li><strong>其它改进</strong>：
+                            <ul>
+                                <li>窗口尺寸记忆：手动调整过大小的窗口（主窗口与各工具窗口）会记住尺寸，下次打开自动恢复</li>
+                                <li>裸 .gz 文件打开前先解压嗅探：不是 FASTQ 时弹「选择打开方式」，可交给外部应用处理</li>
+                                <li>「检测到更新」与「查看最近更新」合并为同一窗体同一标题</li>
+                                <li>欢迎页「最近打开」新增「在基因文件库中查看更多」入口</li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <h3>🚀 性能提升</h3>
+                    <ul>
+                        <li><strong>序列视图</strong>：CDS 翻译氨基酸改为整段文本渲染、轴刻度合并绘制，页面元素明显减少；悬停与拖选只重建受影响的行——重叠 CDS 密集区（如同跨度多条 CDS）滚动与悬停不再掉帧</li>
+                        <li><strong>比对回看</strong>（单行比对分屏）：泳道内容按内容签名缓存复用，横向滚动更顺滑；点击图谱总览或跳转时目的地带预烘焙，到达即完整呈现，途中不再长段空白</li>
+                    </ul>
+
+                    <h3>🐛 问题修复</h3>
+                    <ul>
+                        <li>修复英文界面「查看最近更新」误发起 AI 翻译的问题</li>
+                        <li>修复 headless MCP 模式下界面操作类工具不响应的问题</li>
+                    </ul>
+                </section>
 
                 <section class="doc-section" id="v0-7-16">
                     <div class="section-heading">
