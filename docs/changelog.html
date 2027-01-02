@@ -52,7 +52,8 @@
                 <button class="doc-toc-toggle" type="button">目录</button>
                 <a class="doc-toc-home" href="/">← 返回首页</a>
                 <p class="doc-toc-group">版本</p>
-                <a class="current" href="#v0-7-17">v0.7.17</a>
+                <a class="current" href="#v0-7-18">v0.7.18</a>
+                <a href="#v0-7-17">v0.7.17</a>
                 <a href="#v0-7-16">v0.7.16</a>
                 <a href="#v0-7-15">v0.7.15</a>
                 <a href="#v0-7-14">v0.7.14</a>
@@ -83,6 +84,57 @@
                         记录 GenePad 每个版本的新功能、缺陷修复与维护变更。版本按发布时间倒序排列。
                     </p>
                 </div>
+
+                <section class="doc-section" id="v0-7-18">
+                    <div class="section-heading">
+                        <p class="eyebrow">2027-01-02</p>
+                        <h2>v0.7.18</h2>
+                    </div>
+                    <p>本次更新以<strong>引物库</strong>为中心：排序与拼音首字母快速定位、来源文件管理与 AI 辅助整理；序列视图底部新增实时选区信息徽标；<strong>分子克隆</strong>支持从已打开文档导入并修复多项引擎问题；<strong>AI 助手</strong>接入 Responses API 并优化对话体验。</p>
+
+                    <h3>✨ 新功能</h3>
+                    <ul>
+                        <li><strong>引物库</strong>：
+                            <ul>
+                                <li>列表新增排序方式（最近使用/名称 A-Z/名称 Z-A/添加时间）与通讯录式首字母快速定位（中文按拼音首字母），长列表找引物更快</li>
+                                <li>支持按来源文件删除库记录，或从所有已登记文件批量清理；引物保存与库扫描自动清理失效引物</li>
+                                <li>引物描述支持编辑并保存到该文件或所有引用文件；配置 AI 后可生成/批量刷新描述（自动化接口新增描述更新工具）</li>
+                                <li>属性面板显示完全结合态 Tm</li>
+                            </ul>
+                        </li>
+                        <li><strong>序列视图</strong>：
+                            <ul>
+                                <li>底部信息条新增实时选区徽标：选中序列即显示长度、范围、GC 含量与 Tm，与选区气泡同源数据</li>
+                                <li>打开 .gen/.gjson 文件即按当前算法与参数重算引物结合位点；位点因算法修订而变动时右下角提示</li>
+                            </ul>
+                        </li>
+                        <li><strong>分子克隆</strong>：
+                            <ul>
+                                <li>支持「从已打开文档导入」：直接引用当前打开的文档（含未保存修改）作为克隆模板或片段</li>
+                                <li>新增引物自环化反向 PCR（特异正向 + 通用反向）、零长度纯插入与同源重组自环化</li>
+                                <li>连接产物自动旋转到载体原始来源 1 号碱基，多段 feature 随旋转逐段同步</li>
+                            </ul>
+                        </li>
+                        <li><strong>AI 助手</strong>：
+                            <ul>
+                                <li>模型接入支持 Responses API，新增 OpenCode Go 提供商预设</li>
+                                <li>AI 打开文档默认后台进行，不再打断当前工作（仅按要求置顶）</li>
+                                <li>对话样式优化：宽表格横向滚动、消息列随窗口宽度自适应、思考块折叠更紧凑</li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <h3>🚀 性能提升</h3>
+                    <ul>
+                        <li><strong>Linux（WebKitGTK）</strong>：滚轮滚动即时响应，修复滚动动画被慢帧拖慢的爬行问题</li>
+                    </ul>
+
+                    <h3>🐛 问题修复</h3>
+                    <ul>
+                        <li>修复引物对话框名称输入框全选后点击无法塌缩的问题</li>
+                        <li>分子克隆引擎修复：连接端点按实际突出序列判定兼容（PaqCI 等同名酶不同突出端不再误连）；片段「序列方向翻转」改为反向互补；连接产物无可用来源起点时回退到环上片段的原始起点</li>
+                    </ul>
+                </section>
 
                 <section class="doc-section" id="v0-7-17">
                     <div class="section-heading">

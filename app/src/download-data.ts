@@ -1,7 +1,7 @@
 /* 安装包下载数据：三个来源 = 本站直链 / Gitee / GitHub
    发新版本时只需更新 VERSION 与各文件的 name/size（size 单位 MB） */
 
-export const VERSION = "0.7.17";
+export const VERSION = "0.7.18";
 
 const GITHUB_LATEST =
   "https://github.com/GenePad/GenePad.github.io/releases/latest/download/";
@@ -42,33 +42,33 @@ export const PLATFORMS: (Omit<PlatformDownloads, "files"> & {
   {
     id: "windows",
     files: [
-      { name: `GenePad_${VERSION}_Windows_amd64.zip`, size: "9.6 MB" },
+      { name: `GenePad_${VERSION}_Windows_amd64.zip`, size: "9.8 MB" },
     ].map(withSources),
   },
   {
     id: "mac",
     files: [
-      { name: `GenePad_${VERSION}_Darwin_arm64.dmg`, size: "12.0 MB" },
+      { name: `GenePad_${VERSION}_Darwin_arm64.dmg`, size: "12.2 MB" },
     ].map(withSources),
   },
   {
     id: "linux-x64",
     files: [
-      { name: `GenePad_${VERSION}_Linux_amd64.deb`, size: "12.6 MB" },
+      { name: `GenePad_${VERSION}_Linux_amd64.deb`, size: "12.9 MB" },
     ].map(withSources),
     sparkStore: true,
   },
   {
     id: "android",
     files: [
-      { name: `GenePad-v${VERSION}-android-universal-release.apk`, size: "18.2 MB" },
+      { name: `GenePad-v${VERSION}-android-universal-release.apk`, size: "18.4 MB" },
     ].map(withSources),
     sparkStore: true,
   },
   {
     id: "android",
     files: [
-      { name: `GenePad-v${VERSION}-android-universal-release.apk`, size: "18.2 MB" },
+      { name: `GenePad-v${VERSION}-android-universal-release.apk`, size: "18.4 MB" },
     ].map(withSources),
   },
 ];
